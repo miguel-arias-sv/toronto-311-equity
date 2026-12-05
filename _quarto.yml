@@ -10,12 +10,18 @@ project:
     - outputs/*.csv
     - outputs/*.json
     - outputs/figures/*.png
+    - assets/social-card.png
 
 website:
   title: "Who asks the city for help?"
   description: "Toronto 311 service requests and neighbourhood income, ward by ward: an interactive look at 1.4 million requests using only public open data."
   site-url: https://miguel-arias-sv.github.io/toronto-311-equity/
   repo-url: https://github.com/miguel-arias-sv/toronto-311-equity
+  image: assets/social-card.png
+  image-alt: "Map of Toronto's 25 wards coloured by 311 public-space reports per resident"
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   page-navigation: true
   navbar:
     left:

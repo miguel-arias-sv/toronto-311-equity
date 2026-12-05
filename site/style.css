@@ -7,3 +7,18 @@
 .small-note { font-size: 0.85rem; color: #666; }
 .ward-card { background: #f3f7fb; padding: 1rem 1.2rem; border-radius: 6px; margin: 1rem 0; }
 .ward-card h3 { margin-top: 0; }
+
+/* Credits always visible: the footer stays pinned to the bottom of the window while reading */
+footer.footer {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 1030;
+  background: rgba(255, 255, 255, 0.96); border-top: 1px solid #dde3ea;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.04);
+}
+footer.footer .nav-footer { min-height: 0; padding: 0.35rem 1rem; font-size: 0.8rem; }
+footer.footer .nav-footer p { margin: 0; }
+body { padding-bottom: 3.2rem; }
+@media (max-width: 767px) {
+  footer.footer .nav-footer { flex-direction: column; gap: 0.1rem; text-align: center; font-size: 0.72rem; }
+  body { padding-bottom: 4.5rem; }
+}
+footer.footer .nav-footer-left, footer.footer .nav-footer-right { flex: 1 1 auto; max-width: none; }

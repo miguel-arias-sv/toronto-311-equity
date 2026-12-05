@@ -30,7 +30,7 @@ website:
         href: https://github.com/miguel-arias-sv/toronto-311-equity
         aria-label: GitHub repository
   page-footer:
-    left: "Miguel Arias Rodas · Data: City of Toronto Open Data (Open Government Licence - Toronto)"
+    left: "Built by **Miguel Arias Rodas** · Data: City of Toronto Open Data (Open Government Licence - Toronto)"
     right: "Code: MIT · Text and figures: CC BY 4.0"
 
 format:

@@ -1,0 +1,626 @@
+ward,grp,request_type,n
+1,animals,Injured - Wildlife,1032
+1,animals,Pick up Dead Wildlife,670
+1,animals,Cadaver - Wildlife,425
+1,animals,Stray - Confined,134
+1,animals,Stray - At Large,122
+1,household,Residential Bin Lid Damaged,1032
+1,household,General Pruning,839
+1,household,Residential: Bin: Repair or Replace Lid,766
+1,household,Residential Bin Body or Handle Damaged,459
+1,household,Sewer Service Line-Blocked,399
+1,neighbour_bylaw,Property Standards and Maintenance Violations,636
+1,neighbour_bylaw,Property Standards,600
+1,neighbour_bylaw,Zoning,309
+1,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,302
+1,neighbour_bylaw,Amplified Sound,301
+1,other,Publication Request - Solid Waste,316
+1,other,Outcome of Service - Complaint - Road Operations,72
+1,other,Unknown - TS-STFURN-REQ,53
+1,other,Dispute SR Status/Collections Curb Day,47
+1,other,Timeliness - Complaint - Toronto Water,42
+1,public_space,Road Pothole / Road Damage,499
+1,public_space,Road - Pot hole,338
+1,public_space,Traffic Signal Repair,291
+1,public_space,Boulevards-Grass Cutting,216
+1,public_space,Clean up Debris on Road,215
+2,animals,Injured - Wildlife,1349
+2,animals,Pick up Dead Wildlife,835
+2,animals,Cadaver - Wildlife,788
+2,animals,Stray - Confined,91
+2,animals,Animal Noise,81
+2,household,General Pruning,1665
+2,household,Residential Bin Lid Damaged,1009
+2,household,Residential: Bin: Repair or Replace Lid,901
+2,household,Sewer Service Line-Blocked,829
+2,household,Tree Emergency Clean-Up,577
+2,neighbour_bylaw,Property Standards,541
+2,neighbour_bylaw,Property Standards and Maintenance Violations,480
+2,neighbour_bylaw,Construction Noise,275
+2,neighbour_bylaw,Long Grass and Weeds,239
+2,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,201
+2,other,Publication Request - Solid Waste,488
+2,other,Outcome of Service - Complaint - Road Operations,213
+2,other,Staff Service - Complaint - Road Operations,100
+2,other,District Operations-Timeliness,95
+2,other,Curb Day Collection Staff - Complaint - Solid Waste Management,95
+2,public_space,Road Plowing Request,502
+2,public_space,Road Pothole / Road Damage,447
+2,public_space,Sidewalk Snow Clearing Required,444
+2,public_space,Catch Basin - Blocked / Flooding,375
+2,public_space,Road - Pot hole,355
+3,animals,Injured - Wildlife,2273
+3,animals,Pick up Dead Wildlife,1066
+3,animals,Cadaver - Wildlife,731
+3,animals,Stray - Confined,117
+3,animals,Animal Noise,114
+3,household,General Pruning,1910
+3,household,Sewer Service Line-Blocked,1235
+3,household,Residential Bin Lid Damaged,1082
+3,household,Residential: Bin: Repair or Replace Lid,908
+3,household,Res / Garbage / Not Picked Up,794
+3,neighbour_bylaw,Property Standards,715
+3,neighbour_bylaw,Property Standards and Maintenance Violations,702
+3,neighbour_bylaw,Construction Noise,435
+3,neighbour_bylaw,Long Grass and Weeds,411
+3,neighbour_bylaw,Amplified Sound,284
+3,other,Publication Request - Solid Waste,523
+3,other,Outcome of Service - Complaint - Road Operations,209
+3,other,District Operations-Timeliness,106
+3,other,Unknown - TS-STFURN-REQ,105
+3,other,Staff Service - Complaint - Road Operations,83
+3,public_space,Road Pothole / Road Damage,755
+3,public_space,Sidewalk Snow Clearing Required,608
+3,public_space,Road - Pot hole,490
+3,public_space,Missing/Damaged Signs,348
+3,public_space,Missing / Damaged Street or Traffic Signs,329
+4,animals,Injured - Wildlife,2223
+4,animals,Pick up Dead Wildlife,1037
+4,animals,Cadaver - Wildlife,796
+4,animals,Animal Noise,114
+4,animals,Stray - Confined,112
+4,household,Residential Bin Lid Damaged,1569
+4,household,Residential: Bin: Repair or Replace Lid,1465
+4,household,General Pruning,1246
+4,household,Residential Bin Body or Handle Damaged,791
+4,household,Residential: Recycle Bin: Missing,756
+4,neighbour_bylaw,Property Standards and Maintenance Violations,1025
+4,neighbour_bylaw,Property Standards,939
+4,neighbour_bylaw,Construction Noise,437
+4,neighbour_bylaw,Amplified Sound,318
+4,neighbour_bylaw,Unreasonable and Persistent Noise,246
+4,other,Publication Request - Solid Waste,511
+4,other,Dispute SR Status/Collections Curb Day,172
+4,other,Curb Day Collection - Complaint - Solid Waste Management,165
+4,other,Bins - Complaint - Solid Waste Management,121
+4,other,Unknown - TS-STFURN-REQ,110
+4,public_space,Sidewalk Snow Clearing Required,663
+4,public_space,Road Pothole / Road Damage,380
+4,public_space,Report an Encroachment on City Property,372
+4,public_space,Clean up Illegal Dumping on City Road Allowance,367
+4,public_space,Road - Sinking,347
+5,animals,Injured - Wildlife,1192
+5,animals,Pick up Dead Wildlife,663
+5,animals,Cadaver - Wildlife,528
+5,animals,Stray - Confined,167
+5,animals,Injured - Domestic,143
+5,household,Residential Bin Lid Damaged,1293
+5,household,Residential: Bin: Repair or Replace Lid,1131
+5,household,General Pruning,1105
+5,household,Sewer Service Line-Blocked,1027
+5,household,Residential Bin Body or Handle Damaged,585
+5,neighbour_bylaw,Property Standards and Maintenance Violations,999
+5,neighbour_bylaw,Property Standards,917
+5,neighbour_bylaw,Amplified Sound,418
+5,neighbour_bylaw,Amplified Sound or Instrument Sound,274
+5,neighbour_bylaw,Zoning,268
+5,other,Publication Request - Solid Waste,398
+5,other,Dispute SR Status/Collections Curb Day,157
+5,other,Curb Day Collection - Complaint - Solid Waste Management,148
+5,other,Curb Day Collection Staff - Complaint - Solid Waste Management,100
+5,other,Staff Conduct/Collections Curb Day,90
+5,public_space,Sidewalk Snow Clearing Required,511
+5,public_space,Road Pothole / Road Damage,407
+5,public_space,Catch Basin - Blocked / Flooding,311
+5,public_space,Clean up Debris on Road,261
+5,public_space,Missing/Damaged Signs,252
+6,animals,Injured - Wildlife,940
+6,animals,Pick up Dead Wildlife,608
+6,animals,Cadaver - Wildlife,568
+6,animals,Stray - Confined,85
+6,animals,Stray - At Large,85
+6,household,Residential: Bin: Repair or Replace Lid,947
+6,household,Residential Bin Lid Damaged,916
+6,household,General Pruning,730
+6,household,Sewer Service Line-Blocked,666
+6,household,Res / Garbage / Not Picked Up,504
+6,neighbour_bylaw,Moving Motor Vehicle Noise,2106
+6,neighbour_bylaw,Property Standards and Maintenance Violations,526
+6,neighbour_bylaw,Property Standards,500
+6,neighbour_bylaw,Long Grass and Weeds,290
+6,neighbour_bylaw,Public Spaces Complaint,279
+6,other,Unknown - MLSBLEMMVN,1720
+6,other,Publication Request - Solid Waste,304
+6,other,Curb Day Collection - Complaint - Solid Waste Management,162
+6,other,Dispute SR Status/Collections Curb Day,158
+6,other,Outcome of Service - Complaint - Road Operations,128
+6,public_space,Road Pothole / Road Damage,491
+6,public_space,Clean up Debris on Road,291
+6,public_space,Road - Pot hole,284
+6,public_space,Litter / Illegal Dumping Cleanup,207
+6,public_space,Missing / Damaged Street or Traffic Signs,205
+7,animals,Injured - Wildlife,820
+7,animals,Pick up Dead Wildlife,330
+7,animals,Cadaver - Wildlife,285
+7,animals,Stray - Confined,156
+7,animals,Stray - At Large,126
+7,household,Residential Bin Lid Damaged,896
+7,household,Residential: Bin: Repair or Replace Lid,618
+7,household,General Pruning,534
+7,household,Sewer Service Line-Blocked,469
+7,household,Residential Bin Body or Handle Damaged,355
+7,neighbour_bylaw,Property Standards and Maintenance Violations,726
+7,neighbour_bylaw,Property Standards,645
+7,neighbour_bylaw,Amplified Sound,328
+7,neighbour_bylaw,Waste or Illegal Dumping on Private Property,308
+7,neighbour_bylaw,Zoning Regulations Violations,239
+7,other,Curb Day Collection - Complaint - Solid Waste Management,110
+7,other,Publication Request - Solid Waste,98
+7,other,Outcome of Service - Complaint - Road Operations,94
+7,other,Dispute SR Status/Collections Curb Day,88
+7,other,Curb Day Collection Staff - Complaint - Solid Waste Management,77
+7,public_space,Road Pothole / Road Damage,394
+7,public_space,Road - Pot hole,315
+7,public_space,Clean up Illegal Dumping on City Road Allowance,286
+7,public_space,Litter / Illegal Dumping Cleanup,243
+7,public_space,Traffic Signal Repair,208
+8,animals,Injured - Wildlife,1722
+8,animals,Cadaver - Wildlife,834
+8,animals,Pick up Dead Wildlife,773
+8,animals,Animal Noise,96
+8,animals,Stray - At Large,91
+8,household,Residential Bin Lid Damaged,1610
+8,household,Residential: Bin: Repair or Replace Lid,1469
+8,household,General Pruning,1441
+8,household,Sewer Service Line-Blocked,913
+8,household,Residential: Bin: Repair or Replace Body/Handle,741
+8,neighbour_bylaw,Property Standards,647
+8,neighbour_bylaw,Property Standards and Maintenance Violations,643
+8,neighbour_bylaw,Construction Noise,444
+8,neighbour_bylaw,Amplified Sound,271
+8,neighbour_bylaw,Signs,230
+8,other,Publication Request - Solid Waste,420
+8,other,Curb Day Collection - Complaint - Solid Waste Management,224
+8,other,Dispute SR Status/Collections Curb Day,197
+8,other,Outcome of Service - Complaint - Road Operations,167
+8,other,Unknown - TS-STFURN-REQ,112
+8,public_space,Sidewalk Snow Clearing Required,885
+8,public_space,Road Pothole / Road Damage,671
+8,public_space,Road - Pot hole,521
+8,public_space,Missing / Damaged Street or Traffic Signs,467
+8,public_space,Missing/Damaged Signs,412
+9,animals,Injured - Wildlife,1620
+9,animals,Cadaver - Wildlife,872
+9,animals,Pick up Dead Wildlife,714
+9,animals,Stray - Confined,177
+9,animals,Injured - Domestic,133
+9,household,Residential Bin Lid Damaged,1815
+9,household,Residential: Bin: Repair or Replace Lid,1687
+9,household,Residential: Recycle Bin: Missing,1150
+9,household,General Pruning,1135
+9,household,Residential Bin Body or Handle Damaged,1055
+9,neighbour_bylaw,Property Standards and Maintenance Violations,1096
+9,neighbour_bylaw,Property Standards,969
+9,neighbour_bylaw,Amplified Sound,610
+9,neighbour_bylaw,Construction Noise,526
+9,neighbour_bylaw,Amplified Sound or Instrument Sound,369
+9,other,Publication Request - Solid Waste,427
+9,other,Bins - Complaint - Solid Waste Management,148
+9,other,Registration - Toronto Water,147
+9,other,Curb Day Collection - Complaint - Solid Waste Management,144
+9,other,Dispute SR Status/Collections Curb Day,141
+9,public_space,Sidewalk Snow Clearing Required,785
+9,public_space,Road Plowing Request,642
+9,public_space,Litter / Illegal Dumping Cleanup,527
+9,public_space,Clean up Illegal Dumping on City Road Allowance,506
+9,public_space,Road Pothole / Road Damage,372
+10,animals,Injured - Wildlife,1285
+10,animals,Pick up Dead Wildlife,303
+10,animals,Cadaver - Wildlife,286
+10,animals,Stray - Confined,99
+10,animals,Investigate - Animal Care,91
+10,household,General Pruning,370
+10,household,Residential: Garbage Bin: Missing,322
+10,household,Residential: Recycle Bin: Missing,296
+10,household,Residential Bin Lid Damaged,295
+10,household,Sewer Service Line-Blocked,224
+10,neighbour_bylaw,Amplified Sound,1062
+10,neighbour_bylaw,Construction Noise,654
+10,neighbour_bylaw,Amplified Sound or Instrument Sound,587
+10,neighbour_bylaw,Business Complaint,534
+10,neighbour_bylaw,Amplified or Musical Instrument Noise,516
+10,other,Staff Service Complaint,846
+10,other,Staff Service - Complaint - 311 Toronto,752
+10,other,Staff Service Compliment,388
+10,other,Staff Service - Compliment - 311 Toronto,355
+10,other,Comment / Suggestion,176
+10,public_space,Sidewalk - Cleaning,1157
+10,public_space,Postering City Property / Structures,666
+10,public_space,Clean up Illegal Dumping on City Road Allowance,617
+10,public_space,Missing/Damaged Signs,555
+10,public_space,Litter / Illegal Dumping Cleanup,545
+11,animals,Injured - Wildlife,1966
+11,animals,Cadaver - Wildlife,842
+11,animals,Pick up Dead Wildlife,790
+11,animals,Stray - Confined,118
+11,animals,Investigate - Animal Care,83
+11,household,Residential Bin Lid Damaged,1322
+11,household,Residential: Bin: Repair or Replace Lid,1225
+11,household,General Pruning,1131
+11,household,Residential: Recycle Bin: Missing,1071
+11,household,Residential: Garbage Bin: Missing,920
+11,neighbour_bylaw,Property Standards and Maintenance Violations,974
+11,neighbour_bylaw,Property Standards,851
+11,neighbour_bylaw,Construction Noise,674
+11,neighbour_bylaw,Amplified Sound,614
+11,neighbour_bylaw,Amplified Sound or Instrument Sound,361
+11,other,Publication Request - Solid Waste,316
+11,other,Curb Day Collection - Complaint - Solid Waste Management,184
+11,other,Unknown - TS-STFURN-REQ,156
+11,other,Bins - Complaint - Solid Waste Management,142
+11,other,Dispute SR Status/Collections Curb Day,142
+11,public_space,Sidewalk Snow Clearing Required,621
+11,public_space,Clean up Illegal Dumping on City Road Allowance,603
+11,public_space,Missing / Damaged Street or Traffic Signs,557
+11,public_space,Litter / Illegal Dumping Cleanup,514
+11,public_space,Road Plowing Request,418
+12,animals,Injured - Wildlife,1508
+12,animals,Cadaver - Wildlife,832
+12,animals,Pick up Dead Wildlife,651
+12,animals,Stray - Confined,111
+12,animals,Animal Noise,98
+12,household,Residential: Bin: Repair or Replace Lid,1602
+12,household,Residential Bin Lid Damaged,1271
+12,household,General Pruning,1157
+12,household,Residential: Bin: Repair or Replace Body/Handle,781
+12,household,Residential Bin Body or Handle Damaged,666
+12,neighbour_bylaw,Property Standards and Maintenance Violations,892
+12,neighbour_bylaw,Construction Noise,768
+12,neighbour_bylaw,Property Standards,752
+12,neighbour_bylaw,Adequate Heat,329
+12,neighbour_bylaw,Amplified Sound,297
+12,other,Publication Request - Solid Waste,250
+12,other,Curb Day Collection - Complaint - Solid Waste Management,148
+12,other,Dispute SR Status/Collections Curb Day,119
+12,other,Registration - Toronto Water,102
+12,other,Outcome of Service - Complaint - Road Operations,97
+12,public_space,Road Pothole / Road Damage,751
+12,public_space,Sidewalk Snow Clearing Required,656
+12,public_space,Missing / Damaged Street or Traffic Signs,465
+12,public_space,Missing/Damaged Signs,457
+12,public_space,Road Plowing Request,390
+13,animals,Injured - Wildlife,1072
+13,animals,Pick up Dead Wildlife,291
+13,animals,Cadaver - Wildlife,287
+13,animals,Animal Noise,148
+13,animals,Investigate - Animal Care,146
+13,household,Residential: Garbage Bin: Missing,438
+13,household,Residential: Recycle Bin: Missing,433
+13,household,General Pruning,386
+13,household,Multi-residential Front End Loaded Oversized Items Not Picked Up,315
+13,household,Res / Recycle / Not Picked Up,301
+13,neighbour_bylaw,Property Standards and Maintenance Violations,1064
+13,neighbour_bylaw,Property Standards,947
+13,neighbour_bylaw,Construction Noise,665
+13,neighbour_bylaw,Amplified Sound,445
+13,neighbour_bylaw,Public Spaces Complaint,390
+13,other,Unknown - TS-STFURN-REQ,160
+13,other,Unknown - CSROBKL-01,73
+13,other,Curb Day Collection - Complaint - Solid Waste Management,71
+13,other,Publication Request - Solid Waste,65
+13,other,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,61
+13,public_space,Sidewalk - Cleaning,1172
+13,public_space,Clean up Illegal Dumping on City Road Allowance,789
+13,public_space,Litter / Illegal Dumping Cleanup,660
+13,public_space,Litter / Bin / Overflow or Not Picked Up,477
+13,public_space,Missing/Damaged Signs,416
+14,animals,Injured - Wildlife,2616
+14,animals,Cadaver - Wildlife,1522
+14,animals,Pick up Dead Wildlife,1012
+14,animals,Animal Noise,455
+14,animals,Investigate - No Leash,152
+14,household,General Pruning,1615
+14,household,Res / Garbage / Not Picked Up,1536
+14,household,Res / Recycle / Not Picked Up,1388
+14,household,Residential Furniture / Not Picked Up,1303
+14,household,Res / Organic Green Bin / Not Picked Up,1214
+14,neighbour_bylaw,Property Standards and Maintenance Violations,1012
+14,neighbour_bylaw,Property Standards,811
+14,neighbour_bylaw,Construction Noise,391
+14,neighbour_bylaw,Unreasonable and Persistent Noise,378
+14,neighbour_bylaw,Amplified Sound,376
+14,other,Publication Request - Solid Waste,322
+14,other,Curb Day Collection - Complaint - Solid Waste Management,299
+14,other,Curb Day Collection Staff - Complaint - Solid Waste Management,242
+14,other,Staff Conduct/Collections Curb Day,205
+14,other,Dispute SR Status/Collections Curb Day,196
+14,public_space,Sidewalk Snow Clearing Required,760
+14,public_space,Road Pothole / Road Damage,622
+14,public_space,Road Plowing Request,519
+14,public_space,Litter / Illegal Dumping Cleanup,516
+14,public_space,Clean up Illegal Dumping on City Road Allowance,495
+15,animals,Injured - Wildlife,1524
+15,animals,Cadaver - Wildlife,841
+15,animals,Pick up Dead Wildlife,707
+15,animals,Stray - Confined,74
+15,animals,Investigate - Noise,58
+15,household,General Pruning,1291
+15,household,Residential Furniture / Not Picked Up,1202
+15,household,Res / Garbage / Not Picked Up,1155
+15,household,Res / Organic Green Bin / Not Picked Up,1081
+15,household,Res / Recycle / Not Picked Up,828
+15,neighbour_bylaw,Property Standards and Maintenance Violations,666
+15,neighbour_bylaw,Property Standards,605
+15,neighbour_bylaw,Construction Noise,401
+15,neighbour_bylaw,Adequate Heat,256
+15,neighbour_bylaw,Long Grass and Weeds,231
+15,other,Publication Request - Solid Waste,423
+15,other,Curb Day Collection Staff - Complaint - Solid Waste Management,167
+15,other,Curb Day Collection - Complaint - Solid Waste Management,151
+15,other,Dispute SR Status/Collections Curb Day,140
+15,other,Outcome of Service - Complaint - Road Operations,119
+15,public_space,Road Pothole / Road Damage,538
+15,public_space,Sidewalk Snow Clearing Required,535
+15,public_space,Road - Pot hole,413
+15,public_space,Missing / Damaged Street or Traffic Signs,383
+15,public_space,Missing/Damaged Signs,287
+16,animals,Injured - Wildlife,1173
+16,animals,Cadaver - Wildlife,440
+16,animals,Pick up Dead Wildlife,397
+16,animals,Stray - At Large,83
+16,animals,Stray - Confined,70
+16,household,Residential Furniture / Not Picked Up,649
+16,household,Res / Organic Green Bin / Not Picked Up,502
+16,household,General Pruning,485
+16,household,Residential Bin Lid Damaged,464
+16,household,Res / Garbage / Not Picked Up,447
+16,neighbour_bylaw,Property Standards,506
+16,neighbour_bylaw,Property Standards and Maintenance Violations,494
+16,neighbour_bylaw,Construction Noise,180
+16,neighbour_bylaw,Adequate Heat,154
+16,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,151
+16,other,Publication Request - Solid Waste,254
+16,other,Curb Day Collection Staff - Complaint - Solid Waste Management,119
+16,other,Staff Conduct/Collections Curb Day,84
+16,other,Dispute SR Status/Collections Curb Day,71
+16,other,Curb Day Collection - Complaint - Solid Waste Management,59
+16,public_space,Road Pothole / Road Damage,257
+16,public_space,Sidewalk Snow Clearing Required,239
+16,public_space,Traffic Signal Repair,234
+16,public_space,Road - Pot hole,197
+16,public_space,Traffic Signal Maintenance,189
+17,animals,Injured - Wildlife,652
+17,animals,Cadaver - Wildlife,417
+17,animals,Pick up Dead Wildlife,410
+17,animals,Stray - Confined,60
+17,animals,Stray - At Large,56
+17,household,Residential Furniture / Not Picked Up,839
+17,household,Residential Bin Lid Damaged,827
+17,household,General Pruning,739
+17,household,Res / Garbage / Not Picked Up,689
+17,household,Res / Organic Green Bin / Not Picked Up,672
+17,neighbour_bylaw,Property Standards and Maintenance Violations,369
+17,neighbour_bylaw,Property Standards,337
+17,neighbour_bylaw,Long Grass and Weeds,300
+17,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,245
+17,neighbour_bylaw,Signs,192
+17,other,Publication Request - Solid Waste,396
+17,other,Curb Day Collection Staff - Complaint - Solid Waste Management,115
+17,other,Staff Conduct/Collections Curb Day,88
+17,other,Dispute SR Status/Collections Curb Day,86
+17,other,Curb Day Collection - Complaint - Solid Waste Management,80
+17,public_space,Road Pothole / Road Damage,337
+17,public_space,Road - Pot hole,230
+17,public_space,Traffic Signal Repair,180
+17,public_space,Traffic Signal Maintenance,160
+17,public_space,Sidewalk Snow Clearing Required,152
+18,animals,Injured - Wildlife,925
+18,animals,Cadaver - Wildlife,699
+18,animals,Pick up Dead Wildlife,581
+18,animals,Stray - Confined,70
+18,animals,Stray - At Large,69
+18,household,General Pruning,822
+18,household,Residential Bin Lid Damaged,763
+18,household,Residential: Bin: Repair or Replace Lid,666
+18,household,Res / Garbage / Not Picked Up,534
+18,household,Residential Furniture / Not Picked Up,495
+18,neighbour_bylaw,Long Grass and Weeds,431
+18,neighbour_bylaw,Property Standards and Maintenance Violations,405
+18,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,339
+18,neighbour_bylaw,Property Standards,318
+18,neighbour_bylaw,Construction Noise,290
+18,other,Publication Request - Solid Waste,499
+18,other,Dispute SR Status/Collections Curb Day,123
+18,other,Curb Day Collection - Complaint - Solid Waste Management,110
+18,other,Staff Conduct/Collections Curb Day,79
+18,other,Curb Day Collection Staff - Complaint - Solid Waste Management,77
+18,public_space,Road Pothole / Road Damage,370
+18,public_space,Postering City Property / Structures,335
+18,public_space,Damaged Concrete Sidewalk,281
+18,public_space,Clean up Illegal Dumping on City Road Allowance,269
+18,public_space,Sidewalk - Cleaning,250
+19,animals,Injured - Wildlife,2484
+19,animals,Cadaver - Wildlife,1149
+19,animals,Pick up Dead Wildlife,881
+19,animals,Stray - Confined,138
+19,animals,Animal Noise,104
+19,household,Res / Garbage / Not Picked Up,1727
+19,household,General Pruning,1451
+19,household,Res / Recycle / Not Picked Up,1412
+19,household,Res / Organic Green Bin / Not Picked Up,1409
+19,household,Residential Furniture / Not Picked Up,1394
+19,neighbour_bylaw,Property Standards,936
+19,neighbour_bylaw,Property Standards and Maintenance Violations,868
+19,neighbour_bylaw,Construction Noise,376
+19,neighbour_bylaw,Amplified Sound,293
+19,neighbour_bylaw,Dangerous Private Tree Investigation,245
+19,other,Publication Request - Solid Waste,399
+19,other,Curb Day Collection Staff - Complaint - Solid Waste Management,273
+19,other,Curb Day Collection - Complaint - Solid Waste Management,272
+19,other,Dispute SR Status/Collections Curb Day,230
+19,other,Staff Conduct/Collections Curb Day,182
+19,public_space,Road Plowing Request,716
+19,public_space,Sidewalk Snow Clearing Required,583
+19,public_space,Road Pothole / Road Damage,492
+19,public_space,Road - Sinking,366
+19,public_space,Catch Basin - Blocked / Flooding,332
+20,animals,Injured - Wildlife,1530
+20,animals,Cadaver - Wildlife,751
+20,animals,Pick up Dead Wildlife,620
+20,animals,Stray - Confined,137
+20,animals,Injured - Domestic,124
+20,household,Res / Garbage / Not Picked Up,1687
+20,household,Residential Furniture / Not Picked Up,1446
+20,household,Res / Recycle / Not Picked Up,1156
+20,household,Residential Bin Lid Damaged,1062
+20,household,Res / Organic Green Bin / Not Picked Up,1002
+20,neighbour_bylaw,Property Standards and Maintenance Violations,873
+20,neighbour_bylaw,Property Standards,839
+20,neighbour_bylaw,Waste or Illegal Dumping on Private Property,515
+20,neighbour_bylaw,Long Grass and Weeds,480
+20,neighbour_bylaw,Waste,458
+20,other,Publication Request - Solid Waste,549
+20,other,Staff Conduct/Collections Curb Day,155
+20,other,Dispute SR Status/Collections Curb Day,154
+20,other,Curb Day Collection Staff - Complaint - Solid Waste Management,144
+20,other,Curb Day Collection - Complaint - Solid Waste Management,141
+20,public_space,Sidewalk Snow Clearing Required,504
+20,public_space,Clean up Illegal Dumping on City Road Allowance,356
+20,public_space,Road Pothole / Road Damage,326
+20,public_space,Litter / Illegal Dumping Cleanup,296
+20,public_space,Traffic Signal Repair,271
+21,animals,Injured - Wildlife,1256
+21,animals,Cadaver - Wildlife,633
+21,animals,Pick up Dead Wildlife,520
+21,animals,Stray - At Large,124
+21,animals,Stray - Confined,123
+21,household,Residential Bin Lid Damaged,1117
+21,household,Res / Organic Green Bin / Not Picked Up,1113
+21,household,Residential: Bin: Repair or Replace Lid,1094
+21,household,Res / Garbage / Not Picked Up,870
+21,household,Residential Furniture / Not Picked Up,854
+21,neighbour_bylaw,Property Standards and Maintenance Violations,647
+21,neighbour_bylaw,Property Standards,592
+21,neighbour_bylaw,Long Grass and Weeds,426
+21,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,406
+21,neighbour_bylaw,Zoning Regulations Violations,316
+21,other,Publication Request - Solid Waste,431
+21,other,Outcome of Service - Complaint - Road Operations,126
+21,other,Curb Day Collection - Complaint - Solid Waste Management,114
+21,other,Curb Day Collection Staff - Complaint - Solid Waste Management,99
+21,other,Staff Conduct/Collections Curb Day,95
+21,public_space,Road Pothole / Road Damage,509
+21,public_space,Traffic Signal Repair,404
+21,public_space,Sidewalk Snow Clearing Required,378
+21,public_space,Traffic Signal Maintenance,339
+21,public_space,Road - Pot hole,286
+22,animals,Injured - Wildlife,593
+22,animals,Pick up Dead Wildlife,321
+22,animals,Cadaver - Wildlife,275
+22,animals,Stray - At Large,89
+22,animals,Stray - Confined,73
+22,household,General Pruning,846
+22,household,Residential Bin Lid Damaged,767
+22,household,Residential: Bin: Repair or Replace Lid,645
+22,household,Res / Organic Green Bin / Not Picked Up,626
+22,household,Residential Furniture / Not Picked Up,620
+22,neighbour_bylaw,Property Standards and Maintenance Violations,377
+22,neighbour_bylaw,Property Standards,266
+22,neighbour_bylaw,Zoning,255
+22,neighbour_bylaw,Zoning Regulations Violations,241
+22,neighbour_bylaw,Long Grass and Weeds,175
+22,other,Publication Request - Solid Waste,410
+22,other,Dispute SR Status/Collections Curb Day,66
+22,other,Outcome of Service - Complaint - Road Operations,65
+22,other,Curb Day Collection Staff - Complaint - Solid Waste Management,63
+22,other,Curb Day Collection - Complaint - Solid Waste Management,59
+22,public_space,Road Pothole / Road Damage,385
+22,public_space,Traffic Signal Repair,281
+22,public_space,Traffic Signal Maintenance,229
+22,public_space,Road - Pot hole,217
+22,public_space,Sidewalk Snow Clearing Required,185
+23,animals,Injured - Wildlife,464
+23,animals,Pick up Dead Wildlife,325
+23,animals,Cadaver - Wildlife,283
+23,animals,Stray - At Large,68
+23,animals,Injured - Domestic,53
+23,household,Res / Organic Green Bin / Not Picked Up,879
+23,household,General Pruning,860
+23,household,Residential Bin Lid Damaged,857
+23,household,Residential: Bin: Repair or Replace Lid,751
+23,household,Res / Garbage / Not Picked Up,657
+23,neighbour_bylaw,Signs,221
+23,neighbour_bylaw,Property Standards and Maintenance Violations,208
+23,neighbour_bylaw,Long Grass and Weeds,193
+23,neighbour_bylaw,Zoning,181
+23,neighbour_bylaw,Zoning Regulations Violations,179
+23,other,Publication Request - Solid Waste,397
+23,other,Dispute SR Status/Collections Curb Day,73
+23,other,Outcome of Service - Complaint - Road Operations,70
+23,other,Curb Day Collection - Complaint - Solid Waste Management,67
+23,other,Staff Conduct/Collections Curb Day,62
+23,public_space,Road Pothole / Road Damage,460
+23,public_space,Road - Pot hole,193
+23,public_space,Traffic Signal Repair,192
+23,public_space,Clean up Debris on Road,180
+23,public_space,Road Plowing Request,180
+24,animals,Injured - Wildlife,984
+24,animals,Pick up Dead Wildlife,487
+24,animals,Cadaver - Wildlife,451
+24,animals,Stray - At Large,79
+24,animals,Stray - Confined,67
+24,household,Residential Furniture / Not Picked Up,895
+24,household,Residential Bin Lid Damaged,879
+24,household,General Pruning,842
+24,household,Residential: Bin: Repair or Replace Lid,812
+24,household,Res / Garbage / Not Picked Up,685
+24,neighbour_bylaw,Property Standards,581
+24,neighbour_bylaw,Property Standards and Maintenance Violations,576
+24,neighbour_bylaw,Signs,361
+24,neighbour_bylaw,Long Grass and Weeds,344
+24,neighbour_bylaw,Zoning,288
+24,other,Publication Request - Solid Waste,583
+24,other,Staff Conduct/Collections Curb Day,116
+24,other,Curb Day Collection Staff - Complaint - Solid Waste Management,114
+24,other,Curb Day Collection - Complaint - Solid Waste Management,88
+24,other,Dispute SR Status/Collections Curb Day,83
+24,public_space,Road Pothole / Road Damage,240
+24,public_space,Sidewalk Snow Clearing Required,220
+24,public_space,Traffic Signal Repair,185
+24,public_space,Boulevard - Plough Damage,184
+24,public_space,Catch Basin - Blocked / Flooding,170
+25,animals,Injured - Wildlife,980
+25,animals,Pick up Dead Wildlife,521
+25,animals,Cadaver - Wildlife,495
+25,animals,Stray - Confined,93
+25,animals,Stray - At Large,91
+25,household,Res / Organic Green Bin / Not Picked Up,1612
+25,household,Residential Furniture / Not Picked Up,1466
+25,household,Res / Garbage / Not Picked Up,1447
+25,household,General Pruning,1357
+25,household,Res / Recycle / Not Picked Up,1305
+25,neighbour_bylaw,Property Standards and Maintenance Violations,357
+25,neighbour_bylaw,Property Standards,337
+25,neighbour_bylaw,Long Grass and Weeds,333
+25,neighbour_bylaw,Long Grass and Prohibited Plants on Private Property,300
+25,neighbour_bylaw,Zoning Regulations Violations,290
+25,other,Publication Request - Solid Waste,477
+25,other,Unknown - MLSBLEMMVN,184
+25,other,Curb Day Collection Staff - Complaint - Solid Waste Management,177
+25,other,Dispute SR Status/Collections Curb Day,152
+25,other,Outcome of Service - Complaint - Road Operations,140
+25,public_space,Road Pothole / Road Damage,388
+25,public_space,Report an Encroachment on City Property,279
+25,public_space,Road Plowing Request,257
+25,public_space,Sidewalk Snow Clearing Required,228
+25,public_space,Clean up Illegal Dumping on City Road Allowance,226

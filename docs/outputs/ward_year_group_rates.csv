@@ -1,0 +1,376 @@
+year,months,partial_year,ward,ward_name,grp,n_requests,population,per_1000_per_year
+2024,12,False,1,Etobicoke North,animals,1361,115120.0,11.82
+2024,12,False,1,Etobicoke North,household,5166,115120.0,44.87
+2024,12,False,1,Etobicoke North,neighbour_bylaw,2281,115120.0,19.81
+2024,12,False,1,Etobicoke North,other,561,115120.0,4.87
+2024,12,False,1,Etobicoke North,public_space,3084,115120.0,26.79
+2024,12,False,2,Etobicoke Centre,animals,1803,117200.0,15.38
+2024,12,False,2,Etobicoke Centre,household,8416,117200.0,71.81
+2024,12,False,2,Etobicoke Centre,neighbour_bylaw,2044,117200.0,17.44
+2024,12,False,2,Etobicoke Centre,other,923,117200.0,7.88
+2024,12,False,2,Etobicoke Centre,public_space,4637,117200.0,39.56
+2024,12,False,3,Etobicoke-Lakeshore,animals,2111,139920.0,15.09
+2024,12,False,3,Etobicoke-Lakeshore,household,9811,139920.0,70.12
+2024,12,False,3,Etobicoke-Lakeshore,neighbour_bylaw,2915,139920.0,20.83
+2024,12,False,3,Etobicoke-Lakeshore,other,1210,139920.0,8.65
+2024,12,False,3,Etobicoke-Lakeshore,public_space,6347,139920.0,45.36
+2024,12,False,4,Parkdale-High Park,animals,2257,104715.0,21.55
+2024,12,False,4,Parkdale-High Park,household,9696,104715.0,92.59
+2024,12,False,4,Parkdale-High Park,neighbour_bylaw,2916,104715.0,27.85
+2024,12,False,4,Parkdale-High Park,other,1385,104715.0,13.23
+2024,12,False,4,Parkdale-High Park,public_space,5181,104715.0,49.48
+2024,12,False,5,York South-Weston,animals,1720,115675.0,14.87
+2024,12,False,5,York South-Weston,household,7845,115675.0,67.82
+2024,12,False,5,York South-Weston,neighbour_bylaw,2939,115675.0,25.41
+2024,12,False,5,York South-Weston,other,987,115675.0,8.53
+2024,12,False,5,York South-Weston,public_space,3872,115675.0,33.47
+2024,12,False,6,York Centre,animals,1563,107355.0,14.56
+2024,12,False,6,York Centre,household,6258,107355.0,58.29
+2024,12,False,6,York Centre,neighbour_bylaw,2252,107355.0,20.98
+2024,12,False,6,York Centre,other,2568,107355.0,23.92
+2024,12,False,6,York Centre,public_space,3638,107355.0,33.89
+2024,12,False,7,Humber River-Black Creek,animals,1145,111200.0,10.3
+2024,12,False,7,Humber River-Black Creek,household,4838,111200.0,43.51
+2024,12,False,7,Humber River-Black Creek,neighbour_bylaw,2239,111200.0,20.13
+2024,12,False,7,Humber River-Black Creek,other,529,111200.0,4.76
+2024,12,False,7,Humber River-Black Creek,public_space,2701,111200.0,24.29
+2024,12,False,8,Eglinton-Lawrence,animals,2455,114820.0,21.38
+2024,12,False,8,Eglinton-Lawrence,household,9954,114820.0,86.69
+2024,12,False,8,Eglinton-Lawrence,neighbour_bylaw,2528,114820.0,22.02
+2024,12,False,8,Eglinton-Lawrence,other,1230,114820.0,10.71
+2024,12,False,8,Eglinton-Lawrence,public_space,5423,114820.0,47.23
+2024,12,False,9,Davenport,animals,2542,104730.0,24.27
+2024,12,False,9,Davenport,household,10808,104730.0,103.2
+2024,12,False,9,Davenport,neighbour_bylaw,3589,104730.0,34.27
+2024,12,False,9,Davenport,other,1439,104730.0,13.74
+2024,12,False,9,Davenport,public_space,5291,104730.0,50.52
+2024,12,False,10,Spadina-Fort York,animals,1456,135400.0,10.75
+2024,12,False,10,Spadina-Fort York,household,3245,135400.0,23.97
+2024,12,False,10,Spadina-Fort York,neighbour_bylaw,3755,135400.0,27.73
+2024,12,False,10,Spadina-Fort York,other,2449,135400.0,18.09
+2024,12,False,10,Spadina-Fort York,public_space,8534,135400.0,63.03
+2024,12,False,11,University-Rosedale,animals,2394,102385.0,23.38
+2024,12,False,11,University-Rosedale,household,9886,102385.0,96.56
+2024,12,False,11,University-Rosedale,neighbour_bylaw,3808,102385.0,37.19
+2024,12,False,11,University-Rosedale,other,1488,102385.0,14.53
+2024,12,False,11,University-Rosedale,public_space,5711,102385.0,55.78
+2024,12,False,12,Toronto-St. Paul’s,animals,2291,114095.0,20.08
+2024,12,False,12,Toronto-St. Paul’s,household,8687,114095.0,76.14
+2024,12,False,12,Toronto-St. Paul’s,neighbour_bylaw,3104,114095.0,27.21
+2024,12,False,12,Toronto-St. Paul’s,other,1093,114095.0,9.58
+2024,12,False,12,Toronto-St. Paul’s,public_space,4438,114095.0,38.9
+2024,12,False,13,Toronto Centre,animals,1572,116930.0,13.44
+2024,12,False,13,Toronto Centre,household,3580,116930.0,30.62
+2024,12,False,13,Toronto Centre,neighbour_bylaw,3382,116930.0,28.92
+2024,12,False,13,Toronto Centre,other,839,116930.0,7.18
+2024,12,False,13,Toronto Centre,public_space,6846,116930.0,58.55
+2024,12,False,14,Toronto-Danforth,animals,4185,104555.0,40.03
+2024,12,False,14,Toronto-Danforth,household,12645,104555.0,120.94
+2024,12,False,14,Toronto-Danforth,neighbour_bylaw,3233,104555.0,30.92
+2024,12,False,14,Toronto-Danforth,other,1556,104555.0,14.88
+2024,12,False,14,Toronto-Danforth,public_space,5809,104555.0,55.56
+2024,12,False,15,Don Valley West,animals,2324,101025.0,23.0
+2024,12,False,15,Don Valley West,household,9060,101025.0,89.68
+2024,12,False,15,Don Valley West,neighbour_bylaw,2096,101025.0,20.75
+2024,12,False,15,Don Valley West,other,941,101025.0,9.31
+2024,12,False,15,Don Valley West,public_space,3900,101025.0,38.6
+2024,12,False,16,Don Valley East,animals,1433,94335.0,15.19
+2024,12,False,16,Don Valley East,household,4533,94335.0,48.05
+2024,12,False,16,Don Valley East,neighbour_bylaw,1410,94335.0,14.95
+2024,12,False,16,Don Valley East,other,655,94335.0,6.94
+2024,12,False,16,Don Valley East,public_space,2468,94335.0,26.16
+2024,12,False,17,Don Valley North,animals,1127,112590.0,10.01
+2024,12,False,17,Don Valley North,household,6147,112590.0,54.6
+2024,12,False,17,Don Valley North,neighbour_bylaw,1787,112590.0,15.87
+2024,12,False,17,Don Valley North,other,642,112590.0,5.7
+2024,12,False,17,Don Valley North,public_space,2427,112590.0,21.56
+2024,12,False,18,Willowdale,animals,1631,117130.0,13.92
+2024,12,False,18,Willowdale,household,6006,117130.0,51.28
+2024,12,False,18,Willowdale,neighbour_bylaw,2005,117130.0,17.12
+2024,12,False,18,Willowdale,other,678,117130.0,5.79
+2024,12,False,18,Willowdale,public_space,3608,117130.0,30.8
+2024,12,False,19,Beaches-East York,animals,3636,108500.0,33.51
+2024,12,False,19,Beaches-East York,household,12187,108500.0,112.32
+2024,12,False,19,Beaches-East York,neighbour_bylaw,2821,108500.0,26.0
+2024,12,False,19,Beaches-East York,other,1334,108500.0,12.29
+2024,12,False,19,Beaches-East York,public_space,4548,108500.0,41.92
+2024,12,False,20,Scarborough Southwest,animals,2522,110095.0,22.91
+2024,12,False,20,Scarborough Southwest,household,9174,110095.0,83.33
+2024,12,False,20,Scarborough Southwest,neighbour_bylaw,3597,110095.0,32.67
+2024,12,False,20,Scarborough Southwest,other,972,110095.0,8.83
+2024,12,False,20,Scarborough Southwest,public_space,3582,110095.0,32.54
+2024,12,False,21,Scarborough Centre,animals,1934,111560.0,17.34
+2024,12,False,21,Scarborough Centre,household,7952,111560.0,71.28
+2024,12,False,21,Scarborough Centre,neighbour_bylaw,2525,111560.0,22.63
+2024,12,False,21,Scarborough Centre,other,930,111560.0,8.34
+2024,12,False,21,Scarborough Centre,public_space,3403,111560.0,30.5
+2024,12,False,22,Scarborough-Agincourt,animals,907,103690.0,8.75
+2024,12,False,22,Scarborough-Agincourt,household,5207,103690.0,50.22
+2024,12,False,22,Scarborough-Agincourt,neighbour_bylaw,1435,103690.0,13.84
+2024,12,False,22,Scarborough-Agincourt,other,588,103690.0,5.67
+2024,12,False,22,Scarborough-Agincourt,public_space,2269,103690.0,21.88
+2024,12,False,23,Scarborough North,animals,759,94025.0,8.07
+2024,12,False,23,Scarborough North,household,5340,94025.0,56.79
+2024,12,False,23,Scarborough North,neighbour_bylaw,1351,94025.0,14.37
+2024,12,False,23,Scarborough North,other,529,94025.0,5.63
+2024,12,False,23,Scarborough North,public_space,2129,94025.0,22.64
+2024,12,False,24,Scarborough-Guildwood,animals,1416,102755.0,13.78
+2024,12,False,24,Scarborough-Guildwood,household,6339,102755.0,61.69
+2024,12,False,24,Scarborough-Guildwood,neighbour_bylaw,2506,102755.0,24.39
+2024,12,False,24,Scarborough-Guildwood,other,728,102755.0,7.08
+2024,12,False,24,Scarborough-Guildwood,public_space,2464,102755.0,23.98
+2024,12,False,25,Scarborough-Rouge Park,animals,1447,101485.0,14.26
+2024,12,False,25,Scarborough-Rouge Park,household,9092,101485.0,89.59
+2024,12,False,25,Scarborough-Rouge Park,neighbour_bylaw,2147,101485.0,21.16
+2024,12,False,25,Scarborough-Rouge Park,other,970,101485.0,9.56
+2024,12,False,25,Scarborough-Rouge Park,public_space,2972,101485.0,29.29
+2025,12,False,1,Etobicoke North,animals,1907,115120.0,16.57
+2025,12,False,1,Etobicoke North,household,6154,115120.0,53.46
+2025,12,False,1,Etobicoke North,neighbour_bylaw,2594,115120.0,22.53
+2025,12,False,1,Etobicoke North,other,565,115120.0,4.91
+2025,12,False,1,Etobicoke North,public_space,4186,115120.0,36.36
+2025,12,False,2,Etobicoke Centre,animals,2281,117200.0,19.46
+2025,12,False,2,Etobicoke Centre,household,9290,117200.0,79.27
+2025,12,False,2,Etobicoke Centre,neighbour_bylaw,2106,117200.0,17.97
+2025,12,False,2,Etobicoke Centre,other,1212,117200.0,10.34
+2025,12,False,2,Etobicoke Centre,public_space,6353,117200.0,54.21
+2025,12,False,3,Etobicoke-Lakeshore,animals,3223,139920.0,23.03
+2025,12,False,3,Etobicoke-Lakeshore,household,10110,139920.0,72.26
+2025,12,False,3,Etobicoke-Lakeshore,neighbour_bylaw,3058,139920.0,21.86
+2025,12,False,3,Etobicoke-Lakeshore,other,1263,139920.0,9.03
+2025,12,False,3,Etobicoke-Lakeshore,public_space,8220,139920.0,58.75
+2025,12,False,4,Parkdale-High Park,animals,3090,104715.0,29.51
+2025,12,False,4,Parkdale-High Park,household,10293,104715.0,98.3
+2025,12,False,4,Parkdale-High Park,neighbour_bylaw,3341,104715.0,31.91
+2025,12,False,4,Parkdale-High Park,other,1399,104715.0,13.36
+2025,12,False,4,Parkdale-High Park,public_space,7394,104715.0,70.61
+2025,12,False,5,York South-Weston,animals,2164,115675.0,18.71
+2025,12,False,5,York South-Weston,household,8541,115675.0,73.84
+2025,12,False,5,York South-Weston,neighbour_bylaw,3237,115675.0,27.98
+2025,12,False,5,York South-Weston,other,1095,115675.0,9.47
+2025,12,False,5,York South-Weston,public_space,5735,115675.0,49.58
+2025,12,False,6,York Centre,animals,1539,107355.0,14.34
+2025,12,False,6,York Centre,household,7072,107355.0,65.87
+2025,12,False,6,York Centre,neighbour_bylaw,4392,107355.0,40.91
+2025,12,False,6,York Centre,other,926,107355.0,8.63
+2025,12,False,6,York Centre,public_space,4923,107355.0,45.86
+2025,12,False,7,Humber River-Black Creek,animals,1318,111200.0,11.85
+2025,12,False,7,Humber River-Black Creek,household,5555,111200.0,49.96
+2025,12,False,7,Humber River-Black Creek,neighbour_bylaw,2481,111200.0,22.31
+2025,12,False,7,Humber River-Black Creek,other,593,111200.0,5.33
+2025,12,False,7,Humber River-Black Creek,public_space,3567,111200.0,32.08
+2025,12,False,8,Eglinton-Lawrence,animals,1843,114820.0,16.05
+2025,12,False,8,Eglinton-Lawrence,household,10824,114820.0,94.27
+2025,12,False,8,Eglinton-Lawrence,neighbour_bylaw,2776,114820.0,24.18
+2025,12,False,8,Eglinton-Lawrence,other,1359,114820.0,11.84
+2025,12,False,8,Eglinton-Lawrence,public_space,7419,114820.0,64.61
+2025,12,False,9,Davenport,animals,2274,104730.0,21.71
+2025,12,False,9,Davenport,household,11536,104730.0,110.15
+2025,12,False,9,Davenport,neighbour_bylaw,3783,104730.0,36.12
+2025,12,False,9,Davenport,other,1287,104730.0,12.29
+2025,12,False,9,Davenport,public_space,8244,104730.0,78.72
+2025,12,False,10,Spadina-Fort York,animals,1581,135400.0,11.68
+2025,12,False,10,Spadina-Fort York,household,3621,135400.0,26.74
+2025,12,False,10,Spadina-Fort York,neighbour_bylaw,3950,135400.0,29.17
+2025,12,False,10,Spadina-Fort York,other,1823,135400.0,13.46
+2025,12,False,10,Spadina-Fort York,public_space,10268,135400.0,75.83
+2025,12,False,11,University-Rosedale,animals,2138,102385.0,20.88
+2025,12,False,11,University-Rosedale,household,10889,102385.0,106.35
+2025,12,False,11,University-Rosedale,neighbour_bylaw,3988,102385.0,38.95
+2025,12,False,11,University-Rosedale,other,1354,102385.0,13.22
+2025,12,False,11,University-Rosedale,public_space,8753,102385.0,85.49
+2025,12,False,12,Toronto-St. Paul’s,animals,1725,114095.0,15.12
+2025,12,False,12,Toronto-St. Paul’s,household,9037,114095.0,79.21
+2025,12,False,12,Toronto-St. Paul’s,neighbour_bylaw,3248,114095.0,28.47
+2025,12,False,12,Toronto-St. Paul’s,other,1017,114095.0,8.91
+2025,12,False,12,Toronto-St. Paul’s,public_space,6720,114095.0,58.9
+2025,12,False,13,Toronto Centre,animals,1574,116930.0,13.46
+2025,12,False,13,Toronto Centre,household,4319,116930.0,36.94
+2025,12,False,13,Toronto Centre,neighbour_bylaw,3341,116930.0,28.57
+2025,12,False,13,Toronto Centre,other,623,116930.0,5.33
+2025,12,False,13,Toronto Centre,public_space,8861,116930.0,75.78
+2025,12,False,14,Toronto-Danforth,animals,2767,104555.0,26.46
+2025,12,False,14,Toronto-Danforth,household,13496,104555.0,129.08
+2025,12,False,14,Toronto-Danforth,neighbour_bylaw,3767,104555.0,36.03
+2025,12,False,14,Toronto-Danforth,other,1641,104555.0,15.7
+2025,12,False,14,Toronto-Danforth,public_space,8805,104555.0,84.21
+2025,12,False,15,Don Valley West,animals,1472,101025.0,14.57
+2025,12,False,15,Don Valley West,household,9363,101025.0,92.68
+2025,12,False,15,Don Valley West,neighbour_bylaw,2494,101025.0,24.69
+2025,12,False,15,Don Valley West,other,1090,101025.0,10.79
+2025,12,False,15,Don Valley West,public_space,5212,101025.0,51.59
+2025,12,False,16,Don Valley East,animals,1256,94335.0,13.31
+2025,12,False,16,Don Valley East,household,5005,94335.0,53.06
+2025,12,False,16,Don Valley East,neighbour_bylaw,1579,94335.0,16.74
+2025,12,False,16,Don Valley East,other,605,94335.0,6.41
+2025,12,False,16,Don Valley East,public_space,3183,94335.0,33.74
+2025,12,False,17,Don Valley North,animals,1035,112590.0,9.19
+2025,12,False,17,Don Valley North,household,7023,112590.0,62.38
+2025,12,False,17,Don Valley North,neighbour_bylaw,1912,112590.0,16.98
+2025,12,False,17,Don Valley North,other,777,112590.0,6.9
+2025,12,False,17,Don Valley North,public_space,2990,112590.0,26.56
+2025,12,False,18,Willowdale,animals,1264,117130.0,10.79
+2025,12,False,18,Willowdale,household,6621,117130.0,56.53
+2025,12,False,18,Willowdale,neighbour_bylaw,2092,117130.0,17.86
+2025,12,False,18,Willowdale,other,875,117130.0,7.47
+2025,12,False,18,Willowdale,public_space,4658,117130.0,39.77
+2025,12,False,19,Beaches-East York,animals,2144,108500.0,19.76
+2025,12,False,19,Beaches-East York,household,13012,108500.0,119.93
+2025,12,False,19,Beaches-East York,neighbour_bylaw,2900,108500.0,26.73
+2025,12,False,19,Beaches-East York,other,1635,108500.0,15.07
+2025,12,False,19,Beaches-East York,public_space,7327,108500.0,67.53
+2025,12,False,20,Scarborough Southwest,animals,1787,110095.0,16.23
+2025,12,False,20,Scarborough Southwest,household,10446,110095.0,94.88
+2025,12,False,20,Scarborough Southwest,neighbour_bylaw,3649,110095.0,33.14
+2025,12,False,20,Scarborough Southwest,other,1214,110095.0,11.03
+2025,12,False,20,Scarborough Southwest,public_space,5204,110095.0,47.27
+2025,12,False,21,Scarborough Centre,animals,1511,111560.0,13.54
+2025,12,False,21,Scarborough Centre,household,8609,111560.0,77.17
+2025,12,False,21,Scarborough Centre,neighbour_bylaw,2792,111560.0,25.03
+2025,12,False,21,Scarborough Centre,other,843,111560.0,7.56
+2025,12,False,21,Scarborough Centre,public_space,5022,111560.0,45.02
+2025,12,False,22,Scarborough-Agincourt,animals,1006,103690.0,9.7
+2025,12,False,22,Scarborough-Agincourt,household,6042,103690.0,58.27
+2025,12,False,22,Scarborough-Agincourt,neighbour_bylaw,1670,103690.0,16.11
+2025,12,False,22,Scarborough-Agincourt,other,553,103690.0,5.33
+2025,12,False,22,Scarborough-Agincourt,public_space,3419,103690.0,32.97
+2025,12,False,23,Scarborough North,animals,813,94025.0,8.65
+2025,12,False,23,Scarborough North,household,6427,94025.0,68.35
+2025,12,False,23,Scarborough North,neighbour_bylaw,1299,94025.0,13.82
+2025,12,False,23,Scarborough North,other,587,94025.0,6.24
+2025,12,False,23,Scarborough North,public_space,3182,94025.0,33.84
+2025,12,False,24,Scarborough-Guildwood,animals,1309,102755.0,12.74
+2025,12,False,24,Scarborough-Guildwood,household,7392,102755.0,71.94
+2025,12,False,24,Scarborough-Guildwood,neighbour_bylaw,2486,102755.0,24.19
+2025,12,False,24,Scarborough-Guildwood,other,913,102755.0,8.89
+2025,12,False,24,Scarborough-Guildwood,public_space,3339,102755.0,32.49
+2025,12,False,25,Scarborough-Rouge Park,animals,1390,101485.0,13.7
+2025,12,False,25,Scarborough-Rouge Park,household,10361,101485.0,102.09
+2025,12,False,25,Scarborough-Rouge Park,neighbour_bylaw,2244,101485.0,22.11
+2025,12,False,25,Scarborough-Rouge Park,other,1007,101485.0,9.92
+2025,12,False,25,Scarborough-Rouge Park,public_space,4394,101485.0,43.3
+2026,10,True,1,Etobicoke North,animals,1234,115120.0,12.86
+2026,10,True,1,Etobicoke North,household,5111,115120.0,53.28
+2026,10,True,1,Etobicoke North,neighbour_bylaw,2474,115120.0,25.79
+2026,10,True,1,Etobicoke North,other,615,115120.0,6.41
+2026,10,True,1,Etobicoke North,public_space,4535,115120.0,47.27
+2026,10,True,2,Etobicoke Centre,animals,1614,117200.0,16.53
+2026,10,True,2,Etobicoke Centre,household,7769,117200.0,79.55
+2026,10,True,2,Etobicoke Centre,neighbour_bylaw,2249,117200.0,23.03
+2026,10,True,2,Etobicoke Centre,other,1129,117200.0,11.56
+2026,10,True,2,Etobicoke Centre,public_space,7092,117200.0,72.61
+2026,10,True,3,Etobicoke-Lakeshore,animals,2086,139920.0,17.89
+2026,10,True,3,Etobicoke-Lakeshore,household,8363,139920.0,71.72
+2026,10,True,3,Etobicoke-Lakeshore,neighbour_bylaw,3171,139920.0,27.2
+2026,10,True,3,Etobicoke-Lakeshore,other,1208,139920.0,10.36
+2026,10,True,3,Etobicoke-Lakeshore,public_space,9194,139920.0,78.85
+2026,10,True,4,Parkdale-High Park,animals,2175,104715.0,24.92
+2026,10,True,4,Parkdale-High Park,household,8425,104715.0,96.55
+2026,10,True,4,Parkdale-High Park,neighbour_bylaw,3210,104715.0,36.79
+2026,10,True,4,Parkdale-High Park,other,1360,104715.0,15.59
+2026,10,True,4,Parkdale-High Park,public_space,8172,104715.0,93.65
+2026,10,True,5,York South-Weston,animals,1397,115675.0,14.49
+2026,10,True,5,York South-Weston,household,6776,115675.0,70.29
+2026,10,True,5,York South-Weston,neighbour_bylaw,2904,115675.0,30.13
+2026,10,True,5,York South-Weston,other,1086,115675.0,11.27
+2026,10,True,5,York South-Weston,public_space,7053,115675.0,73.17
+2026,10,True,6,York Centre,animals,1010,107355.0,11.29
+2026,10,True,6,York Centre,household,6243,107355.0,69.78
+2026,10,True,6,York Centre,neighbour_bylaw,5251,107355.0,58.69
+2026,10,True,6,York Centre,other,830,107355.0,9.28
+2026,10,True,6,York Centre,public_space,6354,107355.0,71.02
+2026,10,True,7,Humber River-Black Creek,animals,894,111200.0,9.65
+2026,10,True,7,Humber River-Black Creek,household,4368,111200.0,47.14
+2026,10,True,7,Humber River-Black Creek,neighbour_bylaw,2144,111200.0,23.14
+2026,10,True,7,Humber River-Black Creek,other,541,111200.0,5.84
+2026,10,True,7,Humber River-Black Creek,public_space,3963,111200.0,42.77
+2026,10,True,8,Eglinton-Lawrence,animals,1584,114820.0,16.55
+2026,10,True,8,Eglinton-Lawrence,household,9513,114820.0,99.42
+2026,10,True,8,Eglinton-Lawrence,neighbour_bylaw,2683,114820.0,28.04
+2026,10,True,8,Eglinton-Lawrence,other,1384,114820.0,14.46
+2026,10,True,8,Eglinton-Lawrence,public_space,8596,114820.0,89.84
+2026,10,True,9,Davenport,animals,2136,104730.0,24.47
+2026,10,True,9,Davenport,household,9285,104730.0,106.39
+2026,10,True,9,Davenport,neighbour_bylaw,4101,104730.0,46.99
+2026,10,True,9,Davenport,other,1404,104730.0,16.09
+2026,10,True,9,Davenport,public_space,9596,104730.0,109.95
+2026,10,True,10,Spadina-Fort York,animals,1422,135400.0,12.6
+2026,10,True,10,Spadina-Fort York,household,3057,135400.0,27.09
+2026,10,True,10,Spadina-Fort York,neighbour_bylaw,4015,135400.0,35.58
+2026,10,True,10,Spadina-Fort York,other,1544,135400.0,13.68
+2026,10,True,10,Spadina-Fort York,public_space,10843,135400.0,96.1
+2026,10,True,11,University-Rosedale,animals,1757,102385.0,20.59
+2026,10,True,11,University-Rosedale,household,8350,102385.0,97.87
+2026,10,True,11,University-Rosedale,neighbour_bylaw,4707,102385.0,55.17
+2026,10,True,11,University-Rosedale,other,1245,102385.0,14.59
+2026,10,True,11,University-Rosedale,public_space,9916,102385.0,116.22
+2026,10,True,12,Toronto-St. Paul’s,animals,1514,114095.0,15.92
+2026,10,True,12,Toronto-St. Paul’s,household,8212,114095.0,86.37
+2026,10,True,12,Toronto-St. Paul’s,neighbour_bylaw,2921,114095.0,30.72
+2026,10,True,12,Toronto-St. Paul’s,other,1142,114095.0,12.01
+2026,10,True,12,Toronto-St. Paul’s,public_space,8706,114095.0,91.57
+2026,10,True,13,Toronto Centre,animals,1597,116930.0,16.39
+2026,10,True,13,Toronto Centre,household,3058,116930.0,31.38
+2026,10,True,13,Toronto Centre,neighbour_bylaw,3883,116930.0,39.85
+2026,10,True,13,Toronto Centre,other,611,116930.0,6.27
+2026,10,True,13,Toronto Centre,public_space,10092,116930.0,103.57
+2026,10,True,14,Toronto-Danforth,animals,2813,104555.0,32.29
+2026,10,True,14,Toronto-Danforth,household,9604,104555.0,110.23
+2026,10,True,14,Toronto-Danforth,neighbour_bylaw,3774,104555.0,43.32
+2026,10,True,14,Toronto-Danforth,other,1517,104555.0,17.41
+2026,10,True,14,Toronto-Danforth,public_space,10921,104555.0,125.34
+2026,10,True,15,Don Valley West,animals,1229,101025.0,14.6
+2026,10,True,15,Don Valley West,household,7540,101025.0,89.56
+2026,10,True,15,Don Valley West,neighbour_bylaw,2326,101025.0,27.63
+2026,10,True,15,Don Valley West,other,944,101025.0,11.21
+2026,10,True,15,Don Valley West,public_space,6425,101025.0,76.32
+2026,10,True,16,Don Valley East,animals,1092,94335.0,13.89
+2026,10,True,16,Don Valley East,household,3565,94335.0,45.35
+2026,10,True,16,Don Valley East,neighbour_bylaw,1504,94335.0,19.13
+2026,10,True,16,Don Valley East,other,471,94335.0,5.99
+2026,10,True,16,Don Valley East,public_space,4165,94335.0,52.98
+2026,10,True,17,Don Valley North,animals,893,112590.0,9.52
+2026,10,True,17,Don Valley North,household,4838,112590.0,51.56
+2026,10,True,17,Don Valley North,neighbour_bylaw,1880,112590.0,20.04
+2026,10,True,17,Don Valley North,other,584,112590.0,6.22
+2026,10,True,17,Don Valley North,public_space,3841,112590.0,40.94
+2026,10,True,18,Willowdale,animals,1057,117130.0,10.83
+2026,10,True,18,Willowdale,household,5233,117130.0,53.61
+2026,10,True,18,Willowdale,neighbour_bylaw,2163,117130.0,22.16
+2026,10,True,18,Willowdale,other,598,117130.0,6.13
+2026,10,True,18,Willowdale,public_space,5274,117130.0,54.03
+2026,10,True,19,Beaches-East York,animals,1978,108500.0,21.88
+2026,10,True,19,Beaches-East York,household,9460,108500.0,104.63
+2026,10,True,19,Beaches-East York,neighbour_bylaw,3255,108500.0,36.0
+2026,10,True,19,Beaches-East York,other,1428,108500.0,15.79
+2026,10,True,19,Beaches-East York,public_space,8559,108500.0,94.66
+2026,10,True,20,Scarborough Southwest,animals,1694,110095.0,18.46
+2026,10,True,20,Scarborough Southwest,household,7409,110095.0,80.76
+2026,10,True,20,Scarborough Southwest,neighbour_bylaw,3729,110095.0,40.64
+2026,10,True,20,Scarborough Southwest,other,984,110095.0,10.73
+2026,10,True,20,Scarborough Southwest,public_space,6505,110095.0,70.9
+2026,10,True,21,Scarborough Centre,animals,1399,111560.0,15.05
+2026,10,True,21,Scarborough Centre,household,5883,111560.0,63.28
+2026,10,True,21,Scarborough Centre,neighbour_bylaw,2942,111560.0,31.65
+2026,10,True,21,Scarborough Centre,other,711,111560.0,7.65
+2026,10,True,21,Scarborough Centre,public_space,5536,111560.0,59.55
+2026,10,True,22,Scarborough-Agincourt,animals,753,103690.0,8.71
+2026,10,True,22,Scarborough-Agincourt,household,4153,103690.0,48.06
+2026,10,True,22,Scarborough-Agincourt,neighbour_bylaw,1709,103690.0,19.78
+2026,10,True,22,Scarborough-Agincourt,other,449,103690.0,5.2
+2026,10,True,22,Scarborough-Agincourt,public_space,4571,103690.0,52.9
+2026,10,True,23,Scarborough North,animals,696,94025.0,8.88
+2026,10,True,23,Scarborough North,household,4337,94025.0,55.35
+2026,10,True,23,Scarborough North,neighbour_bylaw,1344,94025.0,17.15
+2026,10,True,23,Scarborough North,other,446,94025.0,5.69
+2026,10,True,23,Scarborough North,public_space,4031,94025.0,51.45
+2026,10,True,24,Scarborough-Guildwood,animals,1278,102755.0,14.92
+2026,10,True,24,Scarborough-Guildwood,household,4980,102755.0,58.16
+2026,10,True,24,Scarborough-Guildwood,neighbour_bylaw,2890,102755.0,33.75
+2026,10,True,24,Scarborough-Guildwood,other,605,102755.0,7.07
+2026,10,True,24,Scarborough-Guildwood,public_space,4220,102755.0,49.28
+2026,10,True,25,Scarborough-Rouge Park,animals,1118,101485.0,13.22
+2026,10,True,25,Scarborough-Rouge Park,household,6836,101485.0,80.83
+2026,10,True,25,Scarborough-Rouge Park,neighbour_bylaw,2408,101485.0,28.47
+2026,10,True,25,Scarborough-Rouge Park,other,788,101485.0,9.32
+2026,10,True,25,Scarborough-Rouge Park,public_space,5502,101485.0,65.06

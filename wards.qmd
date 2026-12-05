@@ -1,0 +1,76 @@
+---
+title: "Explore your ward"
+subtitle: "How one ward compares with the rest of Toronto"
+---
+
+Pick a ward to see its profile, how often its residents use 311 compared with the typical ward, and what they
+ask for most.
+
+```{ojs}
+//| echo: false
+wards = FileAttachment("site/data/wards.csv").csv({typed: true})
+geo = FileAttachment("site/data/wards.geojson").json()
+top = FileAttachment("site/data/top_types.csv").csv({typed: true})
+fmt = d3.format(",")
+viewof wardNum = Inputs.select(new Map(wards.map(d => [`${d.ward}. ${d.ward_name}`, d.ward])),
+                               {label: "Ward", value: 7})
+w = wards.find(d => d.ward === wardNum)
+med = k => d3.median(wards, d => d[k])
+rank = k => wards.filter(d => d[k] > w[k]).length + 1
+```
+
+```{ojs}
+//| echo: false
+html`<div class="ward-card">
+  <h3>${w.ward_name} (Ward ${w.ward})</h3>
+  <p><b>${fmt(w.population)}</b> residents in 2021 · median household income <b>$${fmt(w.median_hh_income)}</b>
+  (Toronto's typical ward: $${fmt(med("median_hh_income"))}) · <b>${w.recent_immigrants_pct.toFixed(1)}%</b> arrived in
+  2016-2021 · <b>${w.houses_pct.toFixed(0)}%</b> of homes are houses · <b>${w.renters_pct.toFixed(0)}%</b> of households rent.</p>
+  <p>Public-space problems reported: <b>${w.public_space}</b> per 1,000 residents a year,
+  <b>${rank("public_space")}</b> of 25 wards (1 = most reports).</p>
+</div>`
+```
+
+```{ojs}
+//| echo: false
+Plot.plot({
+  width: 380, height: 380,
+  projection: {type: "mercator", domain: geo},
+  marks: [
+    Plot.geo(geo.features, {fill: d => d.properties.ward === wardNum ? "#c0392b" : "#d9e3ee", stroke: "white"}),
+  ]
+})
+```
+
+### Requests per 1,000 residents a year, compared with the typical ward
+
+```{ojs}
+//| echo: false
+groupNames = ({public_space: "Public space", household: "Household services", neighbour_bylaw: "Neighbour and bylaw",
+               animals: "Animals", other: "Other"})
+compare = Object.keys(groupNames).flatMap(k => [
+  {group: groupNames[k], who: w.ward_name, value: w[k]},
+  {group: groupNames[k], who: "Typical ward (median)", value: med(k)}
+])
+Plot.plot({
+  width: 760, height: 260, marginLeft: 150,
+  x: {label: "Requests per 1,000 residents a year", grid: true, domain: [0, d3.max(wards, d => d.household) * 1.05]},
+  y: {label: null, domain: Object.values(groupNames)},
+  color: {domain: [w.ward_name, "Typical ward (median)"], range: ["#c0392b", "#7f9cbf"], legend: true},
+  marks: [
+    Plot.link(Object.keys(groupNames), {y1: k => groupNames[k], y2: k => groupNames[k],
+              x1: k => w[k], x2: k => med(k), stroke: "#bbb", strokeWidth: 3}),
+    Plot.dot(compare, {y: "group", x: "value", fill: "who", r: 7, tip: true})
+  ]
+})
+```
+
+### What this ward asks for most (2024-2025)
+
+```{ojs}
+//| echo: false
+viewof grp = Inputs.radio(new Map(Object.entries(groupNames).map(([k, v]) => [v, k])),
+                          {label: "Kind of request", value: "public_space"})
+Inputs.table(top.filter(d => d.ward === wardNum && d.grp === grp).map(d => ({"Request type": d.request_type, "Requests": d.n})),
+             {sort: "Requests", reverse: true})
+```

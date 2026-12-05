@@ -1,0 +1,101 @@
+---
+title: "Data and method"
+subtitle: "Where the numbers come from, how they were cleaned, and how to rerun everything"
+---
+
+## Data
+
+| Source | What it gives | Period |
+| --- | --- | --- |
+| City of Toronto Open Data, *311 Service Requests - Customer Initiated* | one row per request: date, status, type, division, ward | Jan 2024 - Oct 2026 (1,407,036 requests) |
+| City of Toronto, *Ward Profiles (25-Ward Model)*, from Statistics Canada's 2021 Census | population, income, housing, tenure, immigration, language, by ward | 2021 (income: 2020) |
+| City of Toronto, *City Wards* | ward boundaries for the maps | 25-ward model |
+
+All three are published under the Open Government Licence - Toronto. The source data contains no names or
+addresses: locations are given only as the first three characters of a postal code or a street intersection, and
+this project keeps only the ward. Every download is logged with its address, date and a SHA-256 fingerprint in
+`data/sources.csv`.
+
+## Cleaning: repaired, not dropped
+
+The City's yearly files have two quirks:
+
+1. They are **Latin-1 encoded**, not UTF-8, so names like *CaféTO* break a default reader.
+2. **Three names contain an unquoted comma**: the divisions *Parks, Forestry & Recreation* and *Environment,
+   Climate & Forestry*, and the section *Transfer, Disposal & Operations*. This shifts the columns in about 8% of
+   rows, and a standard CSV reader either fails or silently misplaces the data.
+
+The SQL load step reads each row as one line of text, protects the commas inside those three names, and only then
+splits the line into its nine fields. **All 1,407,036 rows are kept**, and an automated check fails if any line
+does not end up with exactly nine fields.
+
+## Five kinds of requests
+
+About 900 request types were sorted with plain SQL rules (`pipeline/04_groups.sql`). The full list, with counts,
+is in [`outputs/request_groups.csv`](outputs/request_groups.csv).
+
+| Group | Share | Examples | Why it is separate |
+| --- | --- | --- | --- |
+| Public space | 30% | potholes, snow clearing, illegal dumping, litter, signals, hydrants, parks | anyone passing by can report it: the fairest test of reporting |
+| Household services | 40% | bins, missed pickup, water service line, tree in front of a home, driveway snowbank | depends on living in a house |
+| Neighbour and bylaw | 15% | noise, property standards, zoning, long grass | complaints about someone else |
+| Animals | 9% | injured or dead wildlife, strays | |
+| Other | 5.5% | 311 information, complaints about the City's own service, unknown division | |
+
+## Rates and models
+
+- **Rate** = requests in a ward in a year, per 1,000 residents (2021 Census population), averaged over 2024 and
+  2025. 2026 (January-October) is used only to check that the ward ranking holds: comparing the same months of
+  2025 and 2026, the rank correlation of public-space rates is 0.97.
+- **Models**: ordinary least squares across the 25 wards, with the log of the rate as the outcome and HC3 robust
+  standard errors (the safer choice with few observations). They are descriptive: they say which ward traits go
+  together with more or fewer requests, not what causes them.
+
+```{ojs}
+//| echo: false
+models = FileAttachment("outputs/model_results.csv").csv({typed: true})
+names = ({log_income: "Log of median household income", houses_pct: "Homes that are houses (%)",
+          core: "Downtown ward (10, 11, 13)", recent_immigrants_pct: "Recent immigrants, 2016-2021 (%)",
+          no_official_language_pct: "Speak neither English nor French (%)"})
+Inputs.table(models.filter(d => d.term !== "Intercept").map(d => ({
+  Model: d.model, Term: names[d.term] ?? d.term,
+  Coefficient: d.coef.toFixed(3), "Std. error (HC3)": d.se_hc3.toFixed(3),
+  "p-value": d.p_value < 0.001 ? "< 0.001" : d.p_value.toFixed(3), Wards: d.n, "R²": d.r2.toFixed(2)
+})), {rows: 30, layout: "auto"})
+```
+
+**How to read the main coefficients.** The outcome is in logs, so: an income coefficient of 1.6 means 10% higher
+income goes with about 16% more requests; a coefficient of -0.10 on recent immigrants means each extra percentage
+point goes with about 10% fewer requests, other things in the model being equal.
+
+## Limits
+
+- 25 wards is a small sample; traits like income, housing and immigration move together across wards.
+- Requests reflect real conditions as well as reporting habits (road length, traffic, weather, visitors).
+- One ward can hide very different neighbourhoods. A finer version would use postal-code areas (FSAs) with
+  Statistics Canada's census by FSA.
+
+## Run it yourself
+
+Needs Python (tested with 3.14); about 22 MB is downloaded the first time.
+
+```bash
+git clone https://github.com/miguel-arias-sv/toronto-311-equity
+cd toronto-311-equity
+pip install -r requirements.txt
+python pipeline/run_all.py     # download, load, clean, join, model, figures, website data
+python tests/run_checks.py     # automated checks
+quarto render                  # rebuild this website into docs/
+```
+
+| Step | File | Language |
+| --- | --- | --- |
+| Download, with source log and checksums | `pipeline/01_download.py` | Python |
+| Load and repair the 311 files | `pipeline/02_load.sql` | SQL (DuckDB) |
+| Ward census variables | `pipeline/03_census.py` | Python |
+| Group request types | `pipeline/04_groups.sql` | SQL |
+| Rates per 1,000 residents | `pipeline/05_rates.sql` | SQL |
+| Models, tables, figures | `pipeline/06_analysis.py` | Python |
+| Website data (map, ward explorer) | `pipeline/07_site_data.py` | Python |
+
+The tables in `outputs/` are plain CSV files that open directly in Excel or Power BI.

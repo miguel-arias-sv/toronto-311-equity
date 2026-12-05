@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - wards.qmd
+    - method.qmd
+  resources:
+    - site/data/*
+    - outputs/*.csv
+    - outputs/*.json
+    - outputs/figures/*.png
+
+website:
+  title: "Who asks the city for help?"
+  description: "Toronto 311 service requests and neighbourhood income, ward by ward: an interactive look at 1.4 million requests using only public open data."
+  site-url: https://miguel-arias-sv.github.io/toronto-311-equity/
+  repo-url: https://github.com/miguel-arias-sv/toronto-311-equity
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: The story
+      - href: wards.qmd
+        text: Explore your ward
+      - href: method.qmd
+        text: Data and method
+    right:
+      - icon: github
+        href: https://github.com/miguel-arias-sv/toronto-311-equity
+        aria-label: GitHub repository
+  page-footer:
+    left: "Miguel Arias Rodas · Data: City of Toronto Open Data (Open Government Licence - Toronto)"
+    right: "Code: MIT · Text and figures: CC BY 4.0"
+
+format:
+  html:
+    theme: cosmo
+    css: site/style.css
+    toc: false
+    page-layout: article
+    code-fold: true
+    code-summary: "Show the code"

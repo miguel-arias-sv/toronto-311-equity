@@ -1,0 +1,9 @@
+.lead-text { font-size: 1.2rem; line-height: 1.55; color: #333; }
+.stat-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.stat { flex: 1 1 180px; background: #f3f7fb; border-left: 4px solid #1f5f99; padding: 0.8rem 1rem; border-radius: 4px; }
+.stat .num { font-size: 1.9rem; font-weight: 700; color: #1f5f99; line-height: 1.1; }
+.stat .lbl { font-size: 0.9rem; color: #444; }
+.takeaway { background: #fff8e6; border-left: 4px solid #e0a800; padding: 0.7rem 1rem; margin: 1rem 0; border-radius: 4px; }
+.small-note { font-size: 0.85rem; color: #666; }
+.ward-card { background: #f3f7fb; padding: 1rem 1.2rem; border-radius: 6px; margin: 1rem 0; }
+.ward-card h3 { margin-top: 0; }

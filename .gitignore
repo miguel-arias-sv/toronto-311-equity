@@ -1,0 +1,29 @@
+# Raw downloads and local databases (re-created by the pipeline; never committed)
+data/raw/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Quarto (the rendered site in docs/ IS committed, for GitHub Pages)
+/.quarto/
+/*_files/
+*.knit.md
+/*.html
+**/*.quarto_ipynb
+
+# Secrets
+.env
+
+# System files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local Claude Code settings
+.claude/

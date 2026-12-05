@@ -1,0 +1,914 @@
+division,section,request_type,n_requests,grp
+Municipal Licensing & Standards,Toronto Animal Services,Injured - Wildlife,47230,animals
+Municipal Licensing & Standards,Toronto Animal Services,Pick up Dead Wildlife,26991,animals
+Municipal Licensing & Standards,Toronto Animal Services,Cadaver - Wildlife,16030,animals
+Municipal Licensing & Standards,Toronto Animal Services,Animal Noise,4400,animals
+Municipal Licensing & Standards,Toronto Animal Services,Stray - Confined,3666,animals
+Municipal Licensing & Standards,Toronto Animal Services,Stray - At Large,3022,animals
+Municipal Licensing & Standards,Toronto Animal Services,Injured - Domestic,2706,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Animal Care,2304,animals
+Municipal Licensing & Standards,Toronto Animal Services,Pick up Dead Domestic Animals,2163,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Animal to Human Bite,2059,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Noise,1753,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Menace,1743,animals
+Municipal Licensing & Standards,Toronto Animal Services,Dog Off-Leash,1428,animals
+Municipal Licensing & Standards,Toronto Animal Services,Cadaver - Domestic,1168,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Dog Frequently At Large,1116,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Animal to Animal Bite,1110,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Dog Excrement,982,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Attack to Human,975,animals
+Municipal Licensing & Standards,Toronto Animal Services,Protective Custody,861,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - No Leash,850,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Dangerous to Public Safety,718,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Attack to Animal,717,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Unsanitary Conditions,647,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Shelter,405,animals
+Municipal Licensing & Standards,Toronto Animal Services,Services - Protective Custody,389,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Prohibited Animal,351,animals
+Municipal Licensing & Standards,Toronto Animal Services,Dog Off-Leash on School Property,301,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Animal Extreme Condition,292,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Response - Danger to Public Safety,253,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Pit Bull,252,animals
+Municipal Licensing & Standards,Toronto Animal Services,Stray - Attack,235,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Too Many Animals,204,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Licence,172,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Nuisance Cat,148,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Too Many,143,animals
+Municipal Licensing & Standards,Toronto Animal Services,TAS Staff / Service Complaint,137,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Response - Animal Attack,136,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Response - Animal Bite,120,animals
+Municipal Licensing & Standards,Toronto Animal Services,Service - Protective Custody,89,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Pigeons,83,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Tied Excessive Time,69,animals
+Municipal Licensing & Standards,Toronto Animal Services,Stray - Menace,65,animals
+Municipal Licensing & Standards,Toronto Animal Services,Dangerous Dog Complaint,58,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Response - Human Attack,57,animals
+Municipal Licensing & Standards,Municipal Licensing & Standards - N/A,Coyote Sighting,32,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Muzzle,30,animals
+Municipal Licensing & Standards,Toronto Animal Services,Animal on Short Tether,27,animals
+Municipal Licensing & Standards,Toronto Animal Services,Service/Staff Comment - Toronto Animal Services,26,animals
+Municipal Licensing & Standards,Toronto Animal Services,Rabies Suspect,14,animals
+Municipal Licensing & Standards,Toronto Animal Services,Services - Rabies Suspect,12,animals
+Municipal Licensing & Standards,Toronto Animal Services,Coyote Response - Human Bite,12,animals
+Municipal Licensing & Standards,Toronto Animal Services,Services Wild Educ,11,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Tether,11,animals
+Municipal Licensing & Standards,Toronto Animal Services,Dog Harassing/Chasing Coyote,10,animals
+Municipal Licensing & Standards,Toronto Animal Services,TAS Comment / Suggestion,8,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Prohibited Collar,8,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Walking Too Many,8,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Dangerous Dog with no Warning Sign Displayed,4,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Tied Prohibited Collar,4,animals
+Municipal Licensing & Standards,Toronto Animal Services,Services - Wildlife Education,3,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Walking Too Many Dogs,2,animals
+Municipal Licensing & Standards,Toronto Animal Services,Owner Surr Deceased,1,animals
+Municipal Licensing & Standards,Toronto Animal Services,Services - Education Request,1,animals
+Municipal Licensing & Standards,Toronto Animal Services,Owner Surr Live,1,animals
+Municipal Licensing & Standards,Toronto Animal Services,Investigate - Dangerous Dog with no Dangerous Dog Tag,1,animals
+Solid Waste Management Services,Collections,Residential Bin Lid Damaged,40644,household
+"Environment, Climate & Forestry",Forestry Operations,General Pruning,24865,household
+Solid Waste Management Services,Collections,Residential: Bin: Repair or Replace Lid,22341,household
+Toronto Water,District Ops,Sewer Service Line-Blocked,21846,household
+Solid Waste Management Services,Collections,Res / Garbage / Not Picked Up,20410,household
+"Environment, Climate & Forestry",Forestry Operations,Tree Emergency Clean-Up,20082,household
+Solid Waste Management Services,Collections,Residential Furniture / Not Picked Up,18875,household
+Solid Waste Management Services,Collections,Residential Bin Body or Handle Damaged,17085,household
+Solid Waste Management Services,Collections,Res / Organic Green Bin / Not Picked Up,17081,household
+Solid Waste Management Services,Collections,Res / Recycle / Not Picked Up,15000,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Missing,13008,household
+Transportation Services,Road Operations,Driveway Blocked By Plowed Snowbank,12772,household
+"Parks, Forestry & Recreation",Forestry Operations,General Pruning,12749,household
+Solid Waste Management Services,Collections,Hazardous Waste Pick-up,10965,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Exchange to Medium,9746,household
+Solid Waste Management Services,Collections,Residential: Bin: Repair or Replace Body/Handle,9476,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Exchange to Large,9374,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Missing,9301,household
+Solid Waste Management Services,Collections,Replace Missing Residential Organic Bin,7917,household
+"Environment, Climate & Forestry",Forestry Operations,Residential or Park Tree Removal,7668,household
+Solid Waste Management Services,Collections,Bin Investigation Request,7619,household
+"Parks, Forestry & Recreation",Forestry Operations,Storm Clean Up,7278,household
+Toronto Water,District Ops,Water Service Line-Check Water Service Box,6827,household
+Solid Waste Management Services,Collections,Residential - Garbage Day Collection - Not Picked Up,6602,household
+Toronto Water,District Ops,Request Water Service Turn Off,6490,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Exchange to Extra Large,6070,household
+Solid Waste Management Services,Collections,Residential Oversized/Electronics Item Day Collection Not Picked Up,6057,household
+Solid Waste Management Services,Collections,Multi-residential Front End Loaded Oversized Items Not Picked Up,5917,household
+Solid Waste Management Services,Collections,All / Hazardous Waste / Pick Up Request,5834,household
+Solid Waste Management Services,Collections,Residential / Yard Waste / Not Picked Up,5820,household
+Toronto Water,District Ops,Water Service Line-Leaking,5528,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Exchange to Small,5238,household
+Toronto Water,District Ops,Water Service Line-No Water,5063,household
+Solid Waste Management Services,Collections,Residential Organics Not Picked Up,4975,household
+"Environment, Climate & Forestry",Forestry Operations,General Tree Maintenance,4812,household
+Toronto Water,District Ops,Request Water Service Turn On,4706,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Additional Extra Large,4459,household
+Solid Waste Management Services,Collections,Additional Residential Organic Bin,4362,household
+Solid Waste Management Services,Collections,Res / Organic Bin / Replace Missing,4333,household
+Solid Waste Management Services,Collections,Residential: Bin: Wrong Delivery or Bin Return,4165,household
+Toronto Water,District Ops,Water Service Line-Turn Off/Burst,4145,household
+Solid Waste Management Services,Collections,Res / Organic Green Bin / Multiple Addresses / Not Picked Up,3766,household
+Toronto Water,District Ops,Water Service Line-Turn Off,3581,household
+"Parks, Forestry & Recreation",Forestry Operations,Stemming,3325,household
+Solid Waste Management Services,Collections,Residential Bin Wheel Damaged,3313,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Exchange to Extra Large,3267,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Exchange to Large,3253,household
+Solid Waste Management Services,Collections,Residential:Recycle Bin:Exchange to Extra Large,2993,household
+Toronto Water,District Ops,Water Service Line-Turn On,2592,household
+Solid Waste Management Services,Collections,Multi-Res / Garbage Front-End / Not Picked Up,2574,household
+Solid Waste Management Services,Collections,Residential / Yard Waste / Missed,2482,household
+"Parks, Forestry & Recreation",Forestry Operations,General Tree Maintenance,2472,household
+Toronto Water,District Ops,Restoration Related,2465,household
+Toronto Water,District Ops,Water Service Line - Low Pressure|| Low Flow - Ongoing,2461,household
+Solid Waste Management Services,Collections,Res / Garbage / Multiple Addresses Not Picked Up,2454,household
+Solid Waste Management Services,Collections,Residential: Bin: Wrong Delivery,2427,household
+Solid Waste Management Services,Collections,Res / Organic Bin / Additional,2386,household
+Toronto Water,District Ops,Water Service Line - Low Pressure|| Low Flow Inspection - (Sudden),2196,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Exchange to Medium,2150,household
+Solid Waste Management Services,Collections,Res / Yard Waste Multiple Addresses / Not Picked Up,1953,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Additional Extra Large,1922,household
+Solid Waste Management Services,Collections,Res / Recycle / Multiple Addresses / Not Picked Up,1847,household
+Transportation Services,Road Operations,Driveway - Damaged / Ponding,1830,household
+Solid Waste Management Services,Collections,Residential / XMAS Tree / Not Picked Up,1785,household
+Solid Waste Management Services,Collections,Residential: Bin: Repair or Replace Wheel,1749,household
+Solid Waste Management Services,Collections,Res / Organic&Garbage / Not Picked Up,1650,household
+"Environment, Climate & Forestry",Forestry Operations,Commercial Tree - Emergency Clean-up,1560,household
+Solid Waste Management Services,Collections,Res / Organic&Recycle / Not Picked Up,1512,household
+Solid Waste Management Services,Collections,Spills/Cleanup/Collections Curb Day,1460,household
+Solid Waste Management Services,Collections,FEL Multi-Res Furniture / Not Picked Up,1338,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Additional Large,1322,household
+"Environment, Climate & Forestry",Forestry Operations,Bees/Wasp,1213,household
+"Environment, Climate & Forestry",Forestry Operations,Commercial Tree Pruning,1207,household
+Transportation Services,Road Operations,Driveway - Damaged,1196,household
+Toronto Water,District Ops,Water Meter Strong Leak or Burst,1182,household
+Solid Waste Management Services,Collections,Multi-Res / Furniture Pile / Not Picked Up,1180,household
+"Environment, Climate & Forestry",Forestry Operations,New Tree Planting,1174,household
+Toronto Water,District Ops,Water Quality-Discoloured (Rusty or dirty) Water,1132,household
+"Environment, Climate & Forestry",Forestry and Natural Environment Management,Integrated Pest Management Inspection,1102,household
+Solid Waste Management Services,Collections,Multi-Res / Recycle Front-End / Not Picked Up,1075,household
+Solid Waste Management Services,Collections,Residential Yard Waste Whole Street Not Picked Up,1020,household
+Solid Waste Management Services,Collections,Residential Organic Bin Whole Street Not Picked Up,988,household
+"Parks, Forestry & Recreation",Forestry Operations,Tree Planting,978,household
+Toronto Water,District Ops,Sewer Service Line-Cleanout Repair,973,household
+Solid Waste Management Services,Collections,Non-residential Front End Loaded Garbage Not Picked Up,944,household
+"Environment, Climate & Forestry",Forestry Operations,Stump Removal,877,household
+Solid Waste Management Services,Collections,Multi-residential Front-end Loaded Organics Not Picked Up,858,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Additional Large,844,household
+"Parks, Forestry & Recreation",Forestry Operations,Commercial Tree Pruning,835,household
+"Environment, Climate & Forestry",Forestry Operations,Tree Brush Pick-up,831,household
+Toronto Water,District Ops,District Operations-Process,828,household
+Solid Waste Management Services,Collections,Park Garbage Bin Overflowing,811,household
+Solid Waste Management Services,Collections,Residential Garbage Not Picked Up on the Whole Street,806,household
+"Parks, Forestry & Recreation",Forestry Operations,Bees/Wasp,723,household
+Solid Waste Management Services,Collections,Multi-Res / Garbage Cart / Not Picked Up,722,household
+Solid Waste Management Services,Collections,Residential New Account Organic Bin,706,household
+Solid Waste Management Services,Collections,Multi-residential Front End Loaded Garbage Not Picked Up,676,household
+Solid Waste Management Services,Collections,Res / Nite Garbage / Not Picked Up,626,household
+Solid Waste Management Services,Collections,Res / Garbage Front&Side / Not Picked Up,623,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Exchange to Small,613,household
+"Environment, Climate & Forestry",Forestry Operations,Tree Planting,598,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Additional Medium,592,household
+Solid Waste Management Services,Collections,Non-residential Garbage Bag/s Not Picked Up,572,household
+"Environment, Climate & Forestry",Forestry Operations,Commercial Tree Removal,547,household
+"Parks, Forestry & Recreation",Forestry Operations,Stumping,535,household
+Solid Waste Management Services,Collections,Non-residential Recycling Bin Not Picked Up,511,household
+Solid Waste Management Services,Collections,Residential Bin Metal Bar Damaged,479,household
+Solid Waste Management Services,Collections,Res / Org&Garbage Multiple Addresses / Not Picked Up,473,household
+"Parks, Forestry & Recreation",Forestry Operations,Commercial Tree Storm Clean Up,471,household
+Solid Waste Management Services,Collections,Multi-Res / Recycle Cart / Not Picked Up,460,household
+Solid Waste Management Services,Collections,Res / Organic Front&Side / Not Picked Up,460,household
+"Environment, Climate & Forestry",Forestry Operations,Pit Cover/Paver Maintenance,448,household
+Solid Waste Management Services,Collections,FEL Non-Res / Garbage / Not Picked Up,444,household
+Solid Waste Management Services,Collections,Res / Recycle Front&Side / Not Picked Up,433,household
+Solid Waste Management Services,Collections,Res / Org&Recycle Multiple Addresses / Not Picked Up,431,household
+Solid Waste Management Services,Collections,Res Above Comm / Nite Garbage / Not Picked Up,417,household
+Solid Waste Management Services,Collections,Multi-residential Front End Loaded Recycling Cart Not Picked Up,406,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Additional Medium,405,household
+Transportation Services,Road Operations,Driveway-Blocked By Windrow,397,household
+Toronto Water,District Ops,Lost Items in Catch Basin,391,household
+Solid Waste Management Services,Collections,Non-Residential - Recycling Bin Night Collection - Not Picked Up,389,household
+Solid Waste Management Services,Collections,Multi-residential Organic Bin Not Picked Up,386,household
+Solid Waste Management Services,Collections,Res / Org&Garbage Front&Side / Not Picked Up,380,household
+Solid Waste Management Services,Collections,Non-Residential - Garbage Bin Night Collection - Not Picked Up,378,household
+Solid Waste Management Services,Collections,All / Hazardous Waste / Not Picked Up,357,household
+Solid Waste Management Services,Collections,Res / Nite Recycle / Not Picked Up,346,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Overflow,341,household
+Toronto Water,District Ops,District Operations-Restoration,340,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: New Account Medium,339,household
+Solid Waste Management Services,Collections,Residential: Bin: Repair or Replace Metal Bar,338,household
+Toronto Water,District Ops,Water Meter-Leaking,336,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: New Account Large,330,household
+Solid Waste Management Services,Collections,Multi-Res / Organic FEL / Not Picked Up,327,household
+Solid Waste Management Services,Collections,Non-Residential - Organic Bin Night Collection - Not Picked Up,324,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: New Account Extra Large,318,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: New Account Extra Large,310,household
+Solid Waste Management Services,Collections,Res / Organic Bin / New Account,310,household
+Toronto Water,District Ops,New Large Water Service Turn-On,307,household
+Solid Waste Management Services,Collections,Property Damaged - Curbside Day Collection,305,household
+Solid Waste Management Services,Collections,Multi-Res / Garbage Pile / Not Picked Up,304,household
+Solid Waste Management Services,Collections,Non-residential Organic Bin Not Picked Up,297,household
+Toronto Water,District Ops,Water-Miscellaneous,293,household
+Solid Waste Management Services,Collections,Res / Nite Organic / Not Picked Up,290,household
+"Environment, Climate & Forestry",Forestry and Natural Environment Management,Spongy Moth Control Insp,287,household
+Solid Waste Management Services,Collections,Res / Org&Recycle Front&Side / Not Picked Up,279,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: Additional Small,277,household
+Solid Waste Management Services,Collections,Application Mail Out / Non-Res,269,household
+Solid Waste Management Services,Collections,FEL Multi-Res / Recycle Cart / Not Picked Up,266,household
+Toronto Water,District Ops,Sewer main-Backup,261,household
+Solid Waste Management Services,Collections,Residential Organic & Garbage Not Picked Up,260,household
+Solid Waste Management Services,Collections,Non-Res Garbage Bin / Not Picked Up,257,household
+Solid Waste Management Services,Collections,Multi-Residential Christmas Tree Pick Up,256,household
+Solid Waste Management Services,Collections,Non-Res Recycle Bin Nite / Not Picked Up,253,household
+Solid Waste Management Services,Collections,Multi-residential Oversized Itmes Not Picked Up,247,household
+"Environment, Climate & Forestry",Forestry and Natural Environment Management,Natural Area Maintenance,247,household
+"Parks, Forestry & Recreation",Forestry Operations,Hydro - Brush Pick-up,245,household
+Solid Waste Management Services,Collections,Multi-residential Garbage Cart Not Picked Up,241,household
+"Parks, Forestry & Recreation",Forestry Operations,Commercial Tree Removal,239,household
+Solid Waste Management Services,Collections,Non-residential Front End Loaded Recycling Not Picked Up,238,household
+Solid Waste Management Services,Collections,Residential Front & Side Door Garbage Not Picked Up,226,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: New Account Large,225,household
+Solid Waste Management Services,Collections,Res Above Comm / Nite Recycle / Not Picked Up,224,household
+Solid Waste Management Services,Collections,Non-Res Recycle Bin / Not Picked Up,223,household
+"Environment, Climate & Forestry",Forestry Operations,Commercial Tree Maint Req,223,household
+Toronto Water,District Ops,District Operations-Contractor Related,222,household
+Solid Waste Management Services,Collections,Residential / Nite Furniture / Not Picked Up,220,household
+Toronto Water,District Ops,Water Service Line - Low Pressure|| Low Flow - Ongoing - Non-residential,209,household
+Toronto Water,District Ops,Water Service Valve Leaking,206,household
+Solid Waste Management Services,Collections,Residential - Garbage Night Collection - Not Picked Up,203,household
+Solid Waste Management Services,Collections,Solid Waste Application Forms,203,household
+Solid Waste Management Services,Collections,FEL Non-Res Recycle FEL / Not Picked Up,198,household
+"Parks, Forestry & Recreation",Forestry and Natural Environment Management,Parks Ravine Safety Mtc FNEM,193,household
+Solid Waste Management Services,Collections,Residential Front & Side Collected Organics Not Picked Up,191,household
+Toronto Water,District Ops,Salting - Toronto Water Asset or Site,187,household
+Solid Waste Management Services,Collections,Non-Residential - Garbage Bag Night Collection - Not Picked Up,185,household
+Solid Waste Management Services,Collections,Multi-residential Organic Cart Not Picked Up,182,household
+Solid Waste Management Services,Collections,Property Damaged/Collections Curb Day,176,household
+Solid Waste Management Services,Collections,Non-Res Organic Bin Nite / Not Picked Up,168,household
+Solid Waste Management Services,Collections,Multi-Res / Nite Garbage Pile / Not Picked Up,163,household
+Solid Waste Management Services,Collections,Multi-Res / Organic Bin / Not Picked Up,158,household
+"Environment, Climate & Forestry",Forestry Operations,Commercial Tree Planting,154,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: New Account Medium,149,household
+Solid Waste Management Services,Collections,Non-Res Organic Bin / Not Picked Up,148,household
+Solid Waste Management Services,Collections,Multi-residential Oversized Items Not Picked Up,146,household
+Toronto Water,District Ops,Water Valve-Leaking,145,household
+Solid Waste Management Services,Collections,Non-Res Garbage Bin Nite / Not Picked Up,142,household
+Solid Waste Management Services,Collections,Apartment Above Business - Garbage Night Collection - Not Picked Up,142,household
+Solid Waste Management Services,Collections,Multi-Res / XMAS Tree / Pick Up,141,household
+Solid Waste Management Services,Collections,Residential: Garbage Bin: New Account Small,137,household
+Solid Waste Management Services,Collections,Application Status / Non-Res,134,household
+Toronto Water,District Ops,Watercourse Investigation,120,household
+"Parks, Forestry & Recreation",Forestry Operations,Pit Cover/Paver Maintenance,119,household
+Solid Waste Management Services,Collections,Non-residential Front End Loaded Organics Not Picked Up,119,household
+Toronto Water,District Ops,District Operations-Attitude and Behavior,118,household
+Solid Waste Management Services,Collections,Park Recycling Bin Overflowing,118,household
+Solid Waste Management Services,Collections,Non-residential Front End Loaded Recycling Cart Not Picked Up,115,household
+Solid Waste Management Services,Collections,Residential / Nite Yard Waste / Not Picked Up,104,household
+Solid Waste Management Services,Collections,Residential Front & Side Collected Garbage & Organics Not Picked Up,101,household
+"Parks, Forestry & Recreation",Forestry Operations,Commercial Tree Planting,100,household
+Solid Waste Management Services,Collections,Residential - Organic Night Collection - Not Picked Up,95,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: Additional Small,86,household
+Solid Waste Management Services,Collections,Multi-Res / Yard Waste / Not Picked Up,78,household
+Solid Waste Management Services,Collections,Multi-Res / Nite Recycle Cart / Not Picked Up,77,household
+Solid Waste Management Services,Collections,Non-residential Garbage Bin Not Picked Up,76,household
+Solid Waste Management Services,Collections,Non-Res Garbage Bag Nite / Not Picked Up,76,household
+Solid Waste Management Services,Collections,Park Garbage Bin Graffiti,68,household
+Solid Waste Management Services,Collections,Park Garbage Bin Installation,66,household
+Solid Waste Management Services,Collections,Residential Oversized/Electronics Item Night Collection Not Picked Up,66,household
+Solid Waste Management Services,Collections,Non-residential Front End Loaded Organic Cart Not Picked Up,66,household
+Solid Waste Management Services,Collections,Park Garbage Bin Damaged,64,household
+Toronto Water,District Ops,District Operations-Equipment/Untidy Const Site,64,household
+Solid Waste Management Services,Collections,FEL Non-Res Recycle Cart / Not Picked Up,63,household
+Toronto Water,District Ops,District Operations-Construction Site Unsafe,62,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Overflow,61,household
+Solid Waste Management Services,Collections,Non-Res Garbage Bag / Not Picked Up,56,household
+Solid Waste Management Services,Collections,Park Garbage Bin Missing,54,household
+Solid Waste Management Services,Collections,Multi-Res / XMAS Tree / Not Picked Up,51,household
+Solid Waste Management Services,Collections,FEL Non-Res Organic / Not Picked Up,50,household
+"Parks, Forestry & Recreation",Forestry Operations,Commercial Tree Maint Req,49,household
+Solid Waste Management Services,Collections,Residential: Recycle Bin: New Account Small,47,household
+Solid Waste Management Services,Collections,Residential Garbage & Organics Whole Street Not Picked Up,46,household
+Solid Waste Management Services,Collections,Res / Above Comm / Organic Green Bin / Not Picked Up,46,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Graffiti on Bin,45,household
+Solid Waste Management Services,Collections,Non-residential Garbage Bag/s Not PIcked Up,44,household
+Solid Waste Management Services,Collections,Multi-Res / Organic Cart / Not Picked Up,44,household
+Solid Waste Management Services,Collections,Hazardous Waste Not Picked Up,43,household
+Solid Waste Management Services,Collections,Front End Load Customer Property Damage,42,household
+"Parks, Forestry & Recreation",Forestry and Natural Environment Management,IPM Inspection,42,household
+Solid Waste Management Services,Collections,Res / Nite Organic&Garbage / Not Picked Up,42,household
+Solid Waste Management Services,Collections,Residential - Yard Waste Night Collection - Not Picked Up,42,household
+"Parks, Forestry & Recreation",Forestry and Natural Environment Management,Gypsy Moth Control Insp,40,household
+Solid Waste Management Services,Collections,Multi-residential Yard Waste Not Picked Up,39,household
+Solid Waste Management Services,Collections,Multi-Res / FEL / Bin Inventory,38,household
+Solid Waste Management Services,Collections,Multi-residential Front End Loaded Yard Waste Not Picked up,38,household
+Solid Waste Management Services,Collections,Res / Organic Bin / Replace Damaged,38,household
+Solid Waste Management Services,Collections,Property Damaged/Collections FEL,38,household
+Solid Waste Management Services,Collections,Multi-Res / Nite Furniture Pile / Not Picked Up,37,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Installation,37,household
+Solid Waste Management Services,Collections,Res / Nite Garbage / Multiple Addresses / Not Picked Up,37,household
+Solid Waste Management Services,Collections,Park Garbage Bin Relocate or Remove,36,household
+Solid Waste Management Services,Collections,Res / Nite Organic&Recycle / Not Picked Up,35,household
+Solid Waste Management Services,Collections,Multi-Residential - Garbage Pile Night Collection - Not Picked Up,35,household
+Solid Waste Management Services,Collections,Multi-residential Garbage Pile Not Picked Up,33,household
+Solid Waste Management Services,Collections,FEL Non-Res Organic Cart / Not Picked Up,32,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Missing,32,household
+Solid Waste Management Services,Collections,Spills/Cleanup/Collections Nights,31,household
+Solid Waste Management Services,Collections,Park Recycling Bin Graffiti,29,household
+Solid Waste Management Services,Collections,Res Above Comm / Nite Yard Waste / Not Picked Up,27,household
+Solid Waste Management Services,Collections,Multi-residential Front End Loaded Bin Inventory,27,household
+Solid Waste Management Services,Collections,Multi-Residential Front End Loaded Christmas Tree Not Picked Up,25,household
+Solid Waste Management Services,Collections,Park Recycling Bin Damaged,24,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Damaged,23,household
+Solid Waste Management Services,Collections,Apartment Above Business - Organic Night Collection - Not Picked Up,22,household
+Solid Waste Management Services,Collections,Park Recycling Bin Missing,20,household
+Toronto Water,District Ops,Emergency Watermain Turn-off,19,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Graffiti on Bin,19,household
+Solid Waste Management Services,Collections,Multi-Residential - Furniture Pile Night Collection - Not Picked Up,18,household
+Solid Waste Management Services,Collections,Residential Christmas Tree Not Picked Up,17,household
+Solid Waste Management Services,Collections,Residential - Organic and Garbage Night Collection - Not Picked Up,17,household
+Solid Waste Management Services,Collections,Application Status,16,household
+Solid Waste Management Services,Collections,Front End Loaded Bin Spills Clean-up,16,household
+Solid Waste Management Services,Collections,Park Recycling Bin Installation,16,household
+Solid Waste Management Services,Collections,Apartment Above Business - Organic Night Collection - Not Picked Up.,16,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Damaged,13,household
+Toronto Water,District Ops,Salting-Winter (WSL/HYDT/VALVE/Watermain Break Locations etc.),13,household
+Solid Waste Management Services,Collections,Residential - Garbage Night Collection - Whole Street Not Picked Up,13,household
+Solid Waste Management Services,Collections,FEL Multi-Res Yard Waste / Not Picked Up,13,household
+Solid Waste Management Services,Collections,Spills/Cleanup/Collections FEL,13,household
+Solid Waste Management Services,Collections,Residential / Nite XMAS Tree / Not Picked Up,13,household
+"Parks, Forestry & Recreation",Forestry and Natural Environment Management,Planting 11 Plus Trees FNEM,13,household
+Solid Waste Management Services,Collections,Park Recycling Bin Relocation or Removal,12,household
+Solid Waste Management Services,Collections,Garbage / Park / Bin Removal / Relocate,12,household
+Solid Waste Management Services,Collections,Multi-Res / Ewaste / Not Picked Up,12,household
+Solid Waste Management Services,Collections,FEL Multi-Res Xmas Tree / Not Picked Up,11,household
+Solid Waste Management Services,Collections,Res / Nite Recycle Multiple Addresses / Not Picked Up,10,household
+Solid Waste Management Services,Collections,Res / Nite Org&Garbage Front&Side / Not Picked Up,9,household
+Solid Waste Management Services,Collections,Res / Nite Yard Waste Multiple Addresses / Not Picked Up,9,household
+Toronto Water,District Ops,Sewer-See and Advise,9,household
+Solid Waste Management Services,Collections,Access/AODA Complaint,8,household
+Solid Waste Management Services,Collections,Res / Nite Org&Recycle Front&Side / Not Picked Up,8,household
+"Environment, Climate & Forestry",Forestry and Natural Environment Management,Planting 11 Plus Trees,8,household
+Solid Waste Management Services,Collections,Transfer Station Spill Cleanup,8,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Relocate / Removal,8,household
+Solid Waste Management Services,Collections,Res Above Comm / Nite XMAS Tree / Not Picked Up,7,household
+Solid Waste Management Services,Collections,Recycling Contamination Notice,7,household
+Solid Waste Management Services,Collections,Property Damaged/Collections Nights,7,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Missing,7,household
+Solid Waste Management Services,Collections,Apartment Above Business - Yard Waste Night Collection - Not Picked Up,6,household
+Solid Waste Management Services,Collections,Property Damaged - Night Collections,5,household
+Solid Waste Management Services,Collections,Residential - Organic Front and Side Night Collection - Not Picked Up,5,household
+Solid Waste Management Services,Collections,Res / Nite Recycle Front&Side / Not Picked Up,5,household
+Solid Waste Management Services,Collections,Multi-Res / Organic Bin / Missing,5,household
+Solid Waste Management Services,Collections,Dispute Recycling Contamination Notice,4,household
+Solid Waste Management Services,Collections,Res / Nite Org&Garbage Multiple Addresses / Not Picked Up,4,household
+Solid Waste Management Services,Collections,Recycle / Park / Bin Installation,4,household
+Solid Waste Management Services,Collections,Res / Nite Organic Front&Side / Not Picked Up,4,household
+Solid Waste Management Services,Collections,Residential - Organic and Garbage Night Collection -  Whole Street Not Picked Up,4,household
+Solid Waste Management Services,Collections,Property Damaged/PRM,3,household
+Solid Waste Management Services,Collections,Spills/Cleanup/PRM,3,household
+Solid Waste Management Services,Collections,Residential - Yard Waste Night Collection - Whole Street Not Picked Up,3,household
+Solid Waste Management Services,Collections,Multi-Res / Nite XMAS Tree / Not Picked Up,3,household
+"Environment, Climate & Forestry",Forestry Operations,Mulching,3,household
+Toronto Water,District Ops,Emergency Watermain Turn-On,3,household
+Solid Waste Management Services,Collections,Res / Nite Org&Recycle Multiple Addresses / Not Picked Up,3,household
+"Parks, Forestry & Recreation",Forestry Operations,Mulching,2,household
+Solid Waste Management Services,Collections,Residential - Organic and Garbage Front and Side Night Collection - Not Picked Up,2,household
+Solid Waste Management Services,Collections,Non-Res XMAS Tree Nite / Not Picked Up,2,household
+Solid Waste Management Services,Collections,Res / Organic Green Bin / Retrieval,2,household
+Solid Waste Management Services,Collections,Non Qualifying Service Request,2,household
+Solid Waste Management Services,Collections,Multi-residential Organic Bin Damaged,2,household
+Solid Waste Management Services,Collections,Multi-Residential Electronic Waste Not Picked Up,2,household
+Solid Waste Management Services,Collections,Property Damaged - Transfer Station,1,household
+"Parks, Forestry & Recreation",Forestry Operations,Misc: Non-Forestry Activity,1,household
+Solid Waste Management Services,Collections,Multi-Residential Christmas Tree Not Picked Up,1,household
+Solid Waste Management Services,Collections,Application Mail Out / Premium Organics,1,household
+Solid Waste Management Services,Collections,Residential - Organic Night Collection - Bin Inquiry,1,household
+Toronto Water,District Ops,Storm Event-Flooding,1,household
+Solid Waste Management Services,Collections,Residential - Organic Night Collection - Bin Retrieval,1,household
+Solid Waste Management Services,Collections,Non-Residential Christmas Tree Not Picked Up,1,household
+Solid Waste Management Services,Collections,Non-Residential - Christmas Tree Night Collection - Not Picked Up,1,household
+"Parks, Forestry & Recreation",Forestry Operations,General Tree Inspection,1,household
+Solid Waste Management Services,Collections,SW_Multi-Res / Organic Bin / Additional,1,household
+Municipal Licensing & Standards,Investigation Services,Property Standards and Maintenance Violations,34732,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Property Standards,15778,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Long Grass and Prohibited Plants on Private Property,11915,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Construction Noise,11426,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Amplified or Musical Instrument Noise,10530,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Zoning Regulations Violations,10293,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Waste or Illegal Dumping on Private Property,10215,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Amplified Sound,7898,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Unreasonable and Persistent Noise,7135,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Moving Motor Vehicle Noise,6441,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Long Grass and Weeds,5997,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Amplified Sound or Instrument Sound,5323,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Waste Set Out - Wrong Location / Time/ Day,5298,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Adequate Heat,5234,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Graffiti on Private Property,5191,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Zoning,5010,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Waste,4658,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,Unauthorized Tree Injury or Removal,4410,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,Dangerous Private Tree Investigation,4077,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Signs,3581,neighbour_bylaw
+Municipal Licensing & Standards,Business Licensing Enforcement,Business Complaint,3398,neighbour_bylaw
+Municipal Licensing & Standards,Business Licensing Enforcement,Public Spaces Complaint,3313,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Wrong Location/Time/Day,2429,neighbour_bylaw
+"Parks, Forestry & Recreation",Tree Protection and Plan Review,By-Law Contravention Invest,2216,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Election Signs,1916,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Fence,1894,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Stationary Source and Residential Air Conditioner Noise,1808,neighbour_bylaw
+"Parks, Forestry & Recreation",Tree Protection and Plan Review,Dangerous Private Tree Investigation,1577,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Multi-Tenant Houses Licensing and Violations,1408,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Graffiti,1369,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Power Device Noise,1163,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Waste Storage on a Multi-residential / Commercial Property,1064,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Permitted or Exempted Noise,1040,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Stationary Motor Vehicle Noise,1040,neighbour_bylaw
+Municipal Licensing & Standards,Business Licensing Enforcement,Taxi|| Limo Complaint,985,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Stationary Source Noise,979,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Illegal Dumping,804,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Rooming House,745,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Prohibited Waste,624,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Containers,562,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Contaminated Waste / Preparation,479,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Loading and Unloading Noise,471,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Waste Storage,421,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Excessive Heat in a Rental Unit,410,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Air Conditioning in a Rental Unit,364,neighbour_bylaw
+Municipal Licensing & Standards,Bylaw Enforcement,Motor Vehicle Noise,358,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Contaminated Waste/Preparation,309,neighbour_bylaw
+Municipal Licensing & Standards,District Enforcement,Feeding Wildlife on Private and Public Property,254,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,TPPR Request for Letter of Clearance,170,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Right of Entry,153,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,TPPR Request to Refund Guarantee Deposit,124,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Illegally Dumped Appliance with Doors On (Emergency),110,neighbour_bylaw
+Municipal Licensing & Standards,Business Licensing Enforcement,Private Transportation Company Complaint,90,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Appliance (Emergency),61,neighbour_bylaw
+Municipal Licensing & Standards,Business Licensing Enforcement,Trades Complaint,45,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Postering Kiosks,44,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,RNFP Request for Letter of Clearance,36,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Prohibited Acts / Pollicking,34,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,RNFP Request to Refund Guarantee Deposit,27,neighbour_bylaw
+Municipal Licensing & Standards,Waste Enforcement,Prohibited Acts/Pollicking,21,neighbour_bylaw
+Municipal Licensing & Standards,Investigation Services,Excessive Heat in a Rental Building Shared Space,18,neighbour_bylaw
+Municipal Licensing & Standards,Licensing Team,Non-compliance - Single-Use/Takeaway Items,5,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,RNFP Request to Withdraw Permit Application,2,neighbour_bylaw
+"Environment, Climate & Forestry",Tree Protection and Plan Review,TPPR Request to Withdraw Permit Application,2,neighbour_bylaw
+311,Operations,Publication Request - Solid Waste,11139,other
+Transportation Services,Road Operations,Outcome of Service - Complaint - Road Operations,6593,other
+Solid Waste Management Services,Collections,Curb Day Collection - Complaint - Solid Waste Management,5425,other
+Solid Waste Management Services,Collections,Curb Day Collection Staff - Complaint - Solid Waste Management,4318,other
+Toronto Water,District Ops,Timeliness - Complaint - Toronto Water,3367,other
+Solid Waste Management Services,Collections,Dispute SR Status/Collections Curb Day,2915,other
+Unknown,Unknown,Unknown - MLSBLEMMVN,2644,other
+Solid Waste Management Services,Collections,Staff Conduct/Collections Curb Day,2317,other
+Solid Waste Management Services,Collections,Bins - Complaint - Solid Waste Management,2128,other
+Transportation Services,Road Operations,Timeliness of Service - Complaint - Road Operations,2086,other
+Transportation Services,Road Operations,Process and Procedures - Complaint - Road Operations,2057,other
+Toronto Water,District Ops,Process or Procedure - Complaint - Toronto Water,2045,other
+Transportation Services,Road Operations,Staff Service - Complaint - Road Operations,1818,other
+Unknown,Unknown,Unknown - TS-STFURN-REQ,1817,other
+311,Operations,Lead Water Testing Kit Registration,1805,other
+Toronto Water,District Ops,District Operations-Timeliness,1321,other
+311,Operations,Staff Service - Complaint - 311 Toronto,1285,other
+Toronto Water,Business Operations Management,Toronto Water Service Card Request,1145,other
+311,Operations,Registration - Toronto Water,1116,other
+Toronto Water,Business Operations Management,Lead Water Pipes Record Search,1016,other
+Transportation Services,Traffic Safety,Complaint - Crossing Guard Conduct,1010,other
+Unknown,Unknown,Unknown - SRVCR,906,other
+Solid Waste Management Services,Collections,Dispute SR Status/Bins,887,other
+311,Operations,Staff Service Complaint,846,other
+Solid Waste Management Services,Collections,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,833,other
+Unknown,Unknown,Unknown - TSO-CMP04,761,other
+Toronto Water,District Ops,Contractor - Complaint - Toronto Water,714,other
+311,Operations,Staff Service - Compliment - 311 Toronto,667,other
+Toronto Water,District Ops,Restoration - Complaint - Toronto Water,586,other
+Toronto Water,Business Operations Management,Water Service Test for High Lead Content,523,other
+Unknown,Unknown,Unknown - AE-ASE02,502,other
+Transportation Services,Road Operations,Staff Service - Compliment - Road Operations,501,other
+Solid Waste Management Services,Collections,Large Apartment/Condo Building Collection Staff - Complaint - Solid Waste Management,453,other
+Solid Waste Management Services,Collections,Operator / Operations - Compliment - Solid Waste Management,413,other
+Unknown,Unknown,Unknown - CSROBKL-01,404,other
+Solid Waste Management Services,Collections,Dispute SR Status/Collections FEL,392,other
+311,Operations,Staff Service Compliment,388,other
+Solid Waste Management Services,Collections,Litter Operations - Complaint - Solid Waste Management,369,other
+Unknown,Unknown,Unknown - MLSBLENE,346,other
+311,Operations,Comment - 311 Toronto,307,other
+Unknown,Unknown,Unknown - TSO-VSOI,303,other
+Transportation Services,Right of Way (ROW),Complaint - Abandoned Bikes in Rideable Condition,302,other
+Unknown,Unknown,Unknown - TSO-CMP05,287,other
+Solid Waste Management Services,Collections,Operator / Operations Compliment,270,other
+Toronto Water,District Ops,Untidy Construction Site/ Equipment - Complaint - Toronto Water,238,other
+Unknown,Unknown,Unknown - TSO-CMP12,233,other
+Toronto Water,District Ops,Staff - Complaint - Toronto Water,216,other
+Solid Waste Management Services,Collections,Night Collection - Complaint - Solid Waste Management,210,other
+Solid Waste Management Services,Collections,Dispute SR Status/Litter Operations,190,other
+Unknown,Unknown,Unknown - TASTS,183,other
+Unknown,Unknown,Unknown - TSO-PSOI,180,other
+Unknown,Unknown,Unknown - TSO-VZ12,179,other
+311,Operations,Comment / Suggestion,176,other
+Toronto Water,District Ops,Staff - Compliment - Toronto Water,175,other
+Solid Waste Management Services,Collections,Litter Operations Staff - Complaint - Solid Waste Management,169,other
+Unknown,Unknown,Unknown - TSO-CMP09,159,other
+Unknown,Unknown,Unknown - TSO-CMP08,150,other
+Unknown,Unknown,Unknown - TSO-VZ08,147,other
+Toronto Water,District Ops,Unsafe Construction Site - Complaint - Toronto Water,143,other
+Unknown,Unknown,Unknown - TSO-CMP02,139,other
+Solid Waste Management Services,Collections,Staff Conduct/Collections FEL,135,other
+Unknown,Unknown,Unknown - WSLNT,131,other
+Municipal Licensing & Standards,Toronto Animal Services,Service/Staff - Complaint - Toronto Animal Services,126,other
+Unknown,Unknown,Unknown - CSROBKL-02,123,other
+Solid Waste Management Services,Collections,Night Collection Staff - Complaint - Solid Waste Management,119,other
+Solid Waste Management Services,Collections,Dispute SR Status/Collections Nights,114,other
+Unknown,Unknown,Unknown - CSROBKL-03,111,other
+Transportation Services,Road Operations,Compliment-Employee/Operation,109,other
+Unknown,Unknown,Unknown - SWLMALO-14,105,other
+Unknown,Unknown,Unknown - 30080-ROE,93,other
+Unknown,Unknown,Unknown - cotdrivercomplaint,91,other
+Solid Waste Management Services,Collections,Staff Conduct/Litter Operations,86,other
+311,Operations,Accessibility / Disability - Complaint - 311 Toronto,85,other
+Unknown,Unknown,Unknown - TSO-CMP01,84,other
+Unknown,Unknown,Unknown - 30080-EH,79,other
+Toronto Water,District Ops,District Operations-Compliment,76,other
+Solid Waste Management Services,Collections,Non-Collections Staff - Complaint - Solid Waste Management,71,other
+Unknown,Unknown,Unknown - TPROW-14,69,other
+Unknown,Unknown,Unknown - TSO-VZ14,68,other
+Transportation Services,Road Operations,Access - Complaint - Road Operations,61,other
+Solid Waste Management Services,Collections,Staff Conduct/Collections Nights,61,other
+Unknown,Unknown,Unknown - TSO-VZ13,57,other
+Transportation Services,Road Operations,Accessibility / Disability - Complaint - Transportation Services,56,other
+Transportation Services,Right of Way (ROW),Free-floating Car Share - Parking Complaint - Communauto Flex,46,other
+Unknown,Unknown,Unknown - TSO-VZ05,43,other
+Unknown,Unknown,Unknown - F--TPPR9,42,other
+Unknown,Unknown,Unknown - TAS57,42,other
+Solid Waste Management Services,Collections,Transfer Station/Drop-off Depot - Complaint - Solid Waste Management,35,other
+311,Operations,Accessibility Complaint,35,other
+Solid Waste Management Services,"Transfer, Disposal & Operations",Transfer Station Odour,35,other
+Unknown,Unknown,Unknown - TSO-VZ01,34,other
+Unknown,Unknown,Unknown - TAS56,34,other
+Unknown,Unknown,Unknown - F--TPPR15,33,other
+Unknown,Unknown,Unknown - TSO-CSOI,33,other
+Unknown,Unknown,Unknown - TSO-OTHERS,28,other
+Unknown,Unknown,Unknown - TSO-TSOI,27,other
+Unknown,Unknown,Unknown - TSO-CMP13,27,other
+Solid Waste Management Services,Collections,Staff Conduct/Non-Collections,24,other
+Unknown,Unknown,Unknown - TSO-VZ10,23,other
+Municipal Licensing & Standards,Toronto Animal Services,TAS Staff / Service Compliment,20,other
+Solid Waste Management Services,"Transfer, Disposal & Operations",Transfer Station Odour Complaint,16,other
+Solid Waste Management Services,Collections,Dispute SR Status/PRM,16,other
+Unknown,Unknown,Unknown - TSO-CMP10,15,other
+Solid Waste Management Services,Collections,Parks Collections Staff - Complaint - Solid Waste Management,15,other
+Unknown,Unknown,Unknown - TSO-CMP06,14,other
+Municipal Licensing & Standards,Toronto Animal Services,Service/Staff - Compliment - Toronto Animal Services,14,other
+Unknown,Unknown,Unknown - 30080-NEH,13,other
+Unknown,Unknown,Unknown - TSO-CMP17,11,other
+Unknown,Unknown,Unknown - F--RNFP14,9,other
+Unknown,Unknown,Unknown - SWM-SUTI-BylawNC,9,other
+Unknown,Unknown,Unknown - TSO-CMP03,9,other
+Unknown,Unknown,Unknown - TSO-VZ07,8,other
+Unknown,Unknown,Unknown - TSO-ST03,8,other
+Solid Waste Management Services,Collections,Accessibility / Disability - Complaint - Solid Waste Management,8,other
+Unknown,Unknown,Unknown - F--RNFP10,7,other
+Unknown,Unknown,Unknown - TSO-ST01,6,other
+Unknown,Unknown,Unknown - TSO-SCG01,5,other
+Unknown,Unknown,Unknown - TSO-VZ04,5,other
+Unknown,Unknown,Unknown - TSO-CMP07,5,other
+Unknown,Unknown,Unknown - TSO-VZ02,4,other
+Unknown,Unknown,Unknown - TSO-ST02,4,other
+Unknown,Unknown,Unknown - NRLPA,3,other
+Unknown,Unknown,Unknown - cotdrivercompliment,3,other
+Unknown,Unknown,Unknown - TSO-VZ06,3,other
+Solid Waste Management Services,Collections,Staff Conduct / Collections / Parks,3,other
+Unknown,Unknown,Unknown - TSO-CMP18,2,other
+Unknown,Unknown,Unknown - TSO-ST04,2,other
+Unknown,Unknown,Unknown - TSO-CMP14,1,other
+Unknown,Unknown,Unknown - TSO-ST05,1,other
+Transportation Services,Road Operations,Road Pothole / Road Damage,36337,public_space
+Transportation Services,Road Operations,Sidewalk Snow Clearing Required,21503,public_space
+Transportation Services,Road Operations,Road Plowing Request,17368,public_space
+Solid Waste Management Services,Collections,Clean up Illegal Dumping on City Road Allowance,13248,public_space
+Transportation Services,Road Operations,Clean up Debris on Road,12802,public_space
+Transportation Services,TMC,Traffic Signal Repair,11376,public_space
+Transportation Services,Road Operations,Catch Basin - Blocked / Flooding,10368,public_space
+Transportation Services,Right of Way (ROW),Report an Encroachment on City Property,9790,public_space
+Transportation Services,Road Operations,Road - Sinking,8102,public_space
+Transportation Services,Road Operations,Sidewalk - Cleaning,7892,public_space
+Transportation Services,Road Operations,Street Furniture Request,6878,public_space
+Transportation Services,Road Operations,Road - Pot hole,6720,public_space
+Transportation Services,Road Operations,Damaged Concrete Sidewalk,6344,public_space
+Solid Waste Management Services,Collections,Litter / Illegal Dumping Cleanup,6252,public_space
+Transportation Services,TMC,Missing/Damaged Signs,5941,public_space
+Transportation Services,TMC,Missing / Damaged Street or Traffic Signs,5921,public_space
+Transportation Services,Road Operations,Road - Cleaning/Debris,5685,public_space
+Toronto Water,District Ops,Watermain-Possible Break,5299,public_space
+Transportation Services,Road Operations,Contractor Complaint,5236,public_space
+Transportation Services,Right of Way (ROW),Illegal Off-Street Parking,5157,public_space
+Transportation Services,Road Operations,Boulevards - Damaged Asphalt,4640,public_space
+Transportation Services,Road Operations,Boulevard Plow Damage,4621,public_space
+Solid Waste Management Services,Collections,Litter / Bin / Overflow or Not Picked Up,4559,public_space
+Transportation Services,TMC,Traffic Signal Maintenance,4492,public_space
+Transportation Services,Road Operations,Icy Sidewalk Needs Salting,4474,public_space
+Solid Waste Management Services,Collections,Clean up Litter on Sidewalks and Boulevards,4392,public_space
+Transportation Services,Right of Way (ROW),Complaint/Investigation - Encroachment,4278,public_space
+Transportation Services,Road Operations,Boulevards-Grass Cutting,4184,public_space
+Transportation Services,TMC,Missing/Damaged/Faded/Relocating Street Name or Traffic Signs,4145,public_space
+Municipal Licensing & Standards,Waste Enforcement,Postering City Property / Structures,3928,public_space
+Toronto Water,District Ops,Sink Hole,3685,public_space
+Transportation Services,Road Operations,Maintenance Holes Lid Loose/Missing,3400,public_space
+Municipal Licensing & Standards,Parks Enforcement,Park Use,3328,public_space
+Transportation Services,Road Operations,Road Salting Request,3311,public_space
+Transportation Services,Traffic Ops,Investigate Regulatory Signs,3246,public_space
+Transportation Services,Road Operations,Walkway - Damaged or Uneven,3034,public_space
+Transportation Services,Right of Way (ROW),Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk,3021,public_space
+Transportation Services,TMC,Missing/Faded Pavement Markings,2703,public_space
+Transportation Services,Road Operations,Sidewalk - Damaged / Concrete,2565,public_space
+Transportation Services,Road Operations,Complaint regarding Contractor,2347,public_space
+Toronto Water,District Ops,Maintenance Hole-Damage,2206,public_space
+Transportation Services,Road Operations,Maintenance Holes -Damage / Repair,2119,public_space
+Transportation Services,Road Operations,Laneway Needs Salting,2118,public_space
+Transportation Services,Road Operations,Snow at Intersections - Impeded Mobility,2076,public_space
+Transportation Services,Road Operations,Complaint-Outcome of the Service,2024,public_space
+Solid Waste Management Services,Litter Operations,Clean up Needles or Syringes,2006,public_space
+Toronto Water,District Ops,Hydrant-Leaking,1987,public_space
+Transportation Services,Road Operations,Curb - Damaged,1972,public_space
+Transportation Services,Road Operations,Sidewalk - Graffiti Complaint,1944,public_space
+Solid Waste Management Services,Collections,Litter / Sidewalk & Blvd / Pick Up Request,1938,public_space
+Transportation Services,Right of Way (ROW),Long Grass and Weeds on the Boulevard,1906,public_space
+Transportation Services,Road Operations,Snow Removal - Sightline Problem,1875,public_space
+Transportation Services,Road Operations,Roadway Utility Cut - Settlement,1873,public_space
+Municipal Licensing & Standards,Waste Enforcement,Illegal Dumping on City Property,1861,public_space
+Toronto Water,District Ops,Sewer Odour,1828,public_space
+Municipal Licensing & Standards,Parks Enforcement,Dog Off-Leash in a City Park,1777,public_space
+Transportation Services,Road Operations,Boulevard - Plough Damage,1745,public_space
+Transportation Services,Road Operations,Bus Stops Snow Clearing Required,1735,public_space
+Transportation Services,TMC,Traffic Signal Equipment - Graffiti Complaint,1716,public_space
+Transportation Services,Road Operations,Laneway - Surface Damage,1702,public_space
+Toronto Water,District Ops,Hydrant-Damage,1666,public_space
+Transportation Services,Right of Way (ROW),Complaint / Investigation - Idling Enforcement,1645,public_space
+Transportation Services,Road Operations,Road - Graffiti Complaint,1630,public_space
+Transportation Services,Road Operations,School Zone Snow Clearing,1606,public_space
+Parks and Recreation,Parks,Park Litter and Garbage,1596,public_space
+Solid Waste Management Services,Collections,Clean up Overflowing Street Litter Bin,1563,public_space
+Municipal Licensing & Standards,Waste Enforcement,Postering City Property/Structures,1546,public_space
+Transportation Services,Road Operations,Catch Basin - Debris / Litter,1542,public_space
+Toronto Water,District Ops,Catch basin (Storm)-Overflowing,1540,public_space
+Transportation Services,Road Operations,Bike Lane Winter Maintenance Required,1530,public_space
+Transportation Services,Road Operations,Walkway Snow Clearing/Salting Request,1522,public_space
+Transportation Services,Right of Way (ROW),Illegal On-Street Parking,1520,public_space
+Solid Waste Management Services,Collections,Clean up Litter on Laneways,1517,public_space
+Transportation Services,Road Operations,Road Water Ponding,1485,public_space
+Transportation Services,Traffic Ops,Sight Line Obstruction,1468,public_space
+Transportation Services,TMC,Missing/Damaged/Faded Emergency Traffic Signs,1459,public_space
+Transportation Services,Road Operations,Boulevards - Weed Removal,1444,public_space
+Transportation Services,Traffic Ops,Investigate Temporary Condition Signs,1420,public_space
+Transportation Services,Road Operations,Clean up Illegal Dumping on Roadways and Bridge Underpass,1362,public_space
+Transportation Services,Right of Way (ROW),Investigate Mud or Water Discharge on the Street Allowance,1311,public_space
+Transportation Services,Road Operations,Sidewalk - Damaged /Brick/Interlock,1300,public_space
+Transportation Services,Road Operations,Illegal Dumping on Road,1300,public_space
+Transportation Services,Road Operations,Bridge - Graffiti Complaint,1283,public_space
+Transportation Services,Road Operations,Walkway - damaged,1264,public_space
+Toronto Water,District Ops,Pollution Spill & Illegal Dumping Response,1253,public_space
+Municipal Licensing & Standards,Parks Enforcement,Dogs off Leash,1239,public_space
+Transportation Services,Traffic Management,Vehicle Traffic Signal Issue,1233,public_space
+Transportation Services,Road Operations,Curb - Adjust Height (Too High/Low),1208,public_space
+Transportation Services,Right of Way (ROW),Complaint / Investigation - Grass and Weeds Enforcement,1158,public_space
+Transportation Services,Road Operations,Walkway-Weeds Need Cutting,1125,public_space
+Transportation Services,Traffic Ops,Intersection Safety Review,1107,public_space
+Solid Waste Management Services,Litter Operations,Litter/Needle Cleanup,1012,public_space
+Transportation Services,Right of Way (ROW),Complaint / Investigation - Leaves,976,public_space
+Solid Waste Management Services,Collections and Litter Operations,Biohazard Human Waste Removal,969,public_space
+Transportation Services,TMC,Pedestrian Crossover (PXO) Maintenance,963,public_space
+Transportation Services,Road Operations,Road - Damaged,962,public_space
+Parks and Recreation,Parks,Park Lighting Maintenance,953,public_space
+Transportation Services,Road Operations,Bicycle Stand (Post and Ring) Repair or Graffiti Removal,952,public_space
+Transportation Services,Road Operations,Expressway Requires Cleaning,942,public_space
+Solid Waste Management Services,Collections,Bike Removal and Lost Bike Inquiry,921,public_space
+Transportation Services,Traffic Ops,Investigate Pavement Markings,890,public_space
+Transportation Services,Road Operations,Complaint-Time Line of the Service,871,public_space
+Solid Waste Management Services,Collections,Litter / Laneway / Clean Up,868,public_space
+Transportation Services,Right of Way (ROW),Complaint / Investigation - Water Discharge,860,public_space
+Transportation Services,Traffic Ops,Disabled Persons' Parking Space,851,public_space
+Transportation Services,Road Operations,Pothole on Expressway,843,public_space
+Transportation Services,Road Operations,Illegal Dumping on Roadside,842,public_space
+Transportation Services,Traffic Ops,Investigate Warning Signs,833,public_space
+Parks and Recreation,Parks,Park Water Feature Repairs,825,public_space
+Transportation Services,Road Operations,Dead Animal On Expressway,789,public_space
+Transportation Services,TMC,Traffic Signal - Graffiti Complaint,747,public_space
+Toronto Water,District Ops,Catch basin (Storm) - Overflowing,734,public_space
+Transportation Services,Traffic Ops,General Parking Regulations,731,public_space
+Transportation Services,Traffic Ops,Traffic Calming Measures,718,public_space
+Transportation Services,Road Operations,Culverts - Blocked,702,public_space
+Parks and Recreation,Parks,Park Pathways and Trails Maintenance,677,public_space
+Toronto Water,District Ops,Maintenance Hole - Overflowing,675,public_space
+Transportation Services,Traffic Ops,New Traffic Control Signal Request,671,public_space
+Toronto Water,District Ops,Pollution Spill Response,657,public_space
+Parks and Recreation,Parks,Park General Maintenance,652,public_space
+Municipal Licensing & Standards,Parks Enforcement,Encroachments,651,public_space
+Transportation Services,TMC,Traffic or Street Name Sign - Graffiti Complaint,629,public_space
+Parks and Recreation,Parks,Grass and Sports Field Maintenance in Parks,615,public_space
+Transportation Services,Right of Way (ROW),Bylaw Enforcement: Excavation,598,public_space
+Transportation Services,Permits & Enforcement,Automated Speed Enforcement (ASE ) Camera Vandalism or Damage,593,public_space
+Transportation Services,Road Operations,Traffic Island-Grass Needs Cutting,592,public_space
+Solid Waste Management Services,Collections,Litter / Bike Removal Inquiry,589,public_space
+Transportation Services,Road Operations,Road - Sanding / Salting Required,573,public_space
+Transportation Services,Traffic Ops,New Pedestrian Crossover,560,public_space
+Transportation Services,Road Operations,Roadside Utility Cut - Settlement,557,public_space
+Transportation Services,Road Operations,Street furniture damaged,534,public_space
+Toronto Water,District Ops,Catch basin (Storm) - Damage,533,public_space
+Transportation Services,Road Operations,Fence - Damaged,505,public_space
+Transportation Services,Road Operations,Expressway requires cleaning.,503,public_space
+Parks and Recreation,Parks,Park Playground Repairs,496,public_space
+Transportation Services,Traffic Management,Pedestrian Signal Issue,493,public_space
+Transportation Services,TMC,Traffic Sign - Graffiti Complaint,478,public_space
+Transportation Services,Traffic Ops,Traffic Infiltration,468,public_space
+Transportation Services,Road Operations,Damaged Catch Basin on the Road,460,public_space
+Transportation Services,Traffic Ops,Pedestrian Crossing Protection,450,public_space
+Transportation Services,TMC,PXO Maintenance,446,public_space
+Toronto Water,District Ops,Catch basin (Storm)-Damage,441,public_space
+Transportation Services,Road Operations,Road Plow Damage,439,public_space
+Transportation Services,Road Operations,Complaint-Process and Procedures,432,public_space
+Transportation Services,Road Operations,Culverts-Damaged / Maintenance Requested,429,public_space
+Transportation Services,Road Operations,Ditch Maintenance Request,428,public_space
+Transportation Services,Road Operations,Catch Basin - Damaged Maintenance Requested,423,public_space
+Transportation Services,TMC,Missing/Damaged Flexible Bollards,419,public_space
+Transportation Services,Road Operations,Complaint-Staff Conduct,412,public_space
+Transportation Services,Road Operations,Sidewalk Icy|| Needs Sand/Salt,411,public_space
+Transportation Services,Traffic Ops,Road Design,411,public_space
+Municipal Licensing & Standards,Parks Enforcement,Park Conduct,410,public_space
+Transportation Services,Road Operations,Catch Basin -Cover Missing / Damaged / Loose,408,public_space
+Transportation Services,TMC,Missing/Damaged Watch Your Speed Boards,395,public_space
+Municipal Licensing & Standards,Parks Enforcement,Fireworks,394,public_space
+Transportation Services,Road Operations,Boulevard - Pick-Up Shopping Carts,387,public_space
+Transportation Services,Road Operations,Guardrail - Damaged,382,public_space
+Parks and Recreation,Parks,Park Graffiti Removal,372,public_space
+Toronto Water,District Ops,Hydrant-After Usage Test,368,public_space
+Transportation Services,Road Operations,West Nile Virus-Standing Water / Roadside,368,public_space
+Transportation Services,Traffic Ops,Lane Designation,366,public_space
+Parks and Recreation,Parks,Park Washroom Maintenance,351,public_space
+Transportation Services,Road Operations,Bridge - Damaged Structure,349,public_space
+Parks and Recreation,Parks,River and Ravine Dumping,347,public_space
+Transportation Services,Traffic Ops,All-Way Stop Control Sign,343,public_space
+Transportation Services,Traffic Management,Damaged Bike Lane Barrier,339,public_space
+Transportation Services,Traffic Management,Bike Lane Pothole,329,public_space
+Transportation Services,Road Operations,Bollard - Damaged,323,public_space
+Transportation Services,Road Operations,Road - Gravel Roads/Construction,321,public_space
+Transportation Services,Road Operations,Road damaged on Expressway,320,public_space
+Transportation Services,Road Operations,Sidewalk - Accessible Ramps & Tactile Pavers,312,public_space
+Transportation Services,Road Operations,Bridge - Debris / Litter,310,public_space
+Transportation Services,Traffic Ops,Speeding,307,public_space
+Transportation Services,Road Operations,Sidewalk-Water Ponding,303,public_space
+Transportation Services,Road Operations,Icy Bus Stop Needs Salting,291,public_space
+Transportation Services,Traffic Ops,Blocked Access By Parking,279,public_space
+Municipal Licensing & Standards,Parks Enforcement,Illegal Dumping in City Parks,274,public_space
+Transportation Services,Traffic Management,Damaged or Shifted Concrete or Planter Bike Lane Barrier,267,public_space
+Transportation Services,Road Operations,Damaged Catch Basin on the Roadside,255,public_space
+Transportation Services,Road Operations,Retaining Wall - Damage / Repair,253,public_space
+Transportation Services,Traffic Ops,Reserved Lane,241,public_space
+Transportation Services,District Ops,Missing or Damaged Bike Lane Flexible Bollards,239,public_space
+Transportation Services,Road Operations,Catch basin Maintenance and Repair,238,public_space
+Transportation Services,Traffic Ops,Investigate Vehicles Leaving Roadway,237,public_space
+Transportation Services,Road Operations,Sidewalk - Snow Clearing,235,public_space
+Municipal Licensing & Standards,Parks Enforcement,Vehicles,231,public_space
+Transportation Services,Road Operations,Pot hole on Expressway,228,public_space
+Transportation Services,Road Operations,Ditch Maintenance Requested,225,public_space
+Transportation Services,Road Operations,Icy Bridge Needs Salting,222,public_space
+Parks and Recreation,Parks,Ornamental Plant Maintenance in Parks,220,public_space
+Parks and Recreation,Parks,Park Property Snow and Ice Clearing,220,public_space
+Parks and Recreation,Parks,Dead Wildlife in a Park,219,public_space
+Transportation Services,Traffic Management,Bike Lane Pavement Damage,217,public_space
+Transportation Services,Traffic Ops,Pedestrian Crossover Operation,215,public_space
+Transportation Services,TMC,Sign Maintenance,205,public_space
+Transportation Services,Traffic Ops,School Zone Safety Review,199,public_space
+Parks and Recreation,Parks,Park Dog Off-leash Area Repair Request,198,public_space
+Toronto Water,District Ops,Catch basin (Storm) - Other,192,public_space
+Parks and Recreation,Parks,Park Seating Repairs,190,public_space
+Transportation Services,Road Operations,Traffic Island - Damaged,189,public_space
+Municipal Licensing & Standards,Parks Enforcement,Conduct,188,public_space
+Transportation Services,Road Operations,West Nile Virus - Standing Water / Roadway,188,public_space
+Toronto Water,District Ops,Maintenance Hole-Missing Cover,186,public_space
+Transportation Services,Traffic Ops,Time Limit or Excessive Duration Parking,184,public_space
+Transportation Services,Road Operations,Shoulder - Maintenance,180,public_space
+Transportation Services,Traffic Ops,Request for Special Parking Consideration,180,public_space
+Transportation Services,Right of Way (ROW),Ice and Snow Complaint,174,public_space
+Transportation Services,Traffic Ops,Heavy Trucks,173,public_space
+Transportation Services,Road Operations,Road Ploughing Required,168,public_space
+Parks and Recreation,Parks,Park Dog Off-leash Area Maintenance,162,public_space
+Parks and Recreation,Parks,Investigate Unauthorized Use of Permitted Park Facility,162,public_space
+Parks and Recreation,Parks,Suggestions about Signs in Parks,158,public_space
+Transportation Services,TMC,Missing/Damaged In Road Flexible Sign,158,public_space
+Municipal Licensing & Standards,Parks Enforcement,Illegal Dumping in Park,158,public_space
+Transportation Services,District Ops,Missing/Damaged Flexible Bollards,153,public_space
+Transportation Services,Right of Way (ROW),Complaint/Investigation -Abandoned Bikes,148,public_space
+Transportation Services,Traffic Ops,All-Way Stop Sign Controls,146,public_space
+Transportation Services,Traffic Safety,School Crossing Guard - No Show,135,public_space
+Municipal Licensing & Standards,Parks Enforcement,Disturbing/Injuring/Feeding Wildlife in a City Park,132,public_space
+Transportation Services,Road Operations,Bridge - Surface Repair,130,public_space
+Transportation Services,TMC,Flashing Beacon Maintenance,123,public_space
+Transportation Services,Traffic Ops,Investigate Temporary Condition Markings,119,public_space
+Transportation Services,Traffic Management,Traffic Signal Information Requests,116,public_space
+Transportation Services,Road Operations,Sidewalk - Paraplegic Ramps,114,public_space
+Parks and Recreation,Parks,Park Washroom Repairs,114,public_space
+Municipal Licensing & Standards,Parks Enforcement,Damage or Removal of Plants in City Parks,113,public_space
+Transportation Services,Traffic Ops,Corner Parking Prohibition,111,public_space
+Transportation Services,Road Operations,Bridge Falling Debris,107,public_space
+Parks and Recreation,Parks,Park Sign Maintenance,102,public_space
+Parks and Recreation,Parks,Dangerous or Trapped Wildlife in a Park,102,public_space
+Municipal Licensing & Standards,Parks Enforcement,Games,98,public_space
+Transportation Services,Traffic Ops,Speed Watch Programme,96,public_space
+Transportation Services,Road Operations,Walkway - Snow Clearing/ Salting required,95,public_space
+Solid Waste Management Services,Collections,Special Event Litter Pick-up Request,93,public_space
+Transportation Services,Right of Way (ROW),CaféTO Encroachment Complaint,90,public_space
+Transportation Services,Road Operations,Expressway Guide Rail Damaged,90,public_space
+Transportation Services,Road Operations,Road - Plough Damage,89,public_space
+Transportation Services,Traffic Ops,One-way Streets,83,public_space
+Transportation Services,TMC,Traffic Camera (RESCU) Maintenance,82,public_space
+Transportation Services,Traffic Ops,Speed Bumps in Laneway,82,public_space
+Municipal Licensing & Standards,Parks Enforcement,Trees and Plants,76,public_space
+Parks and Recreation,Recreation,Recreation Pool Issues,74,public_space
+Parks and Recreation,Parks,Dead Animal in a Park,72,public_space
+Transportation Services,District Ops,Graffiti on Temporary Condition Signs or Temporary Control Devices,70,public_space
+Parks and Recreation,Parks,Park Hazardous Plants and Weeds,70,public_space
+Municipal Licensing & Standards,Parks Enforcement,Commercial Enterprises,70,public_space
+Transportation Services,TMC,Missing/Damaged School Flashing Beacons,70,public_space
+Transportation Services,Traffic Ops,Parking in a Public Lane,69,public_space
+Municipal Licensing & Standards,Parks Enforcement,Stoop and Scoop,69,public_space
+Transportation Services,Road Operations,Bus Stop Icy Needs Sand/Salt,68,public_space
+Solid Waste Management Services,Collections,Spills/Cleanup/Litter Operations,63,public_space
+Municipal Licensing & Standards,Parks Enforcement,Animals,59,public_space
+Transportation Services,Traffic Ops,Disabled Loading Zone,57,public_space
+Parks and Recreation,Recreation,Recreation Cleaning and Tidiness,55,public_space
+Transportation Services,Traffic Ops,School-Related Warning Signs,54,public_space
+Parks and Recreation,Recreation,Recreation Heating and Cooling,52,public_space
+Transportation Services,Traffic Management,Bus/Streetcar Signal Issues,52,public_space
+Transportation Services,Traffic Ops,Alternate Side Parking,50,public_space
+Transportation Services,Road Operations,Bike Lane - Winter Maintenance Required,47,public_space
+Transportation Services,Road Operations,Expressway Fence - Damaged,46,public_space
+Municipal Licensing & Standards,Parks Enforcement,Commercial Dog Walkers,46,public_space
+Transportation Services,Road Operations,Boulevards - Snow Piled Too High / Too Much,45,public_space
+Parks and Recreation,Recreation,Recreation Washroom or Changeroom Cleanliness,44,public_space
+Solid Waste Management Services,Collections,Property Damaged/Litter Operations,42,public_space
+Parks and Recreation,Recreation,Recreation Facility Repair,41,public_space
+Transportation Services,Road Operations,Laneway - Salting / Sanding / Salt,41,public_space
+Transportation Services,Road Operations,Bridge Icy Needs Sand/Salt,41,public_space
+Transportation Services,Traffic Ops,Student Crossing Issues,40,public_space
+Municipal Licensing & Standards,Parks Enforcement,Stoop N Scoop,40,public_space
+Parks and Recreation,Recreation,Recreation Plumbing or Water Issue,39,public_space
+Solid Waste Management Services,Collections,Litter / Special Event / Pick Up Request,38,public_space
+Municipal Licensing & Standards,Parks Enforcement,Watercraft,36,public_space
+Transportation Services,District Ops,Hazardous Plant Removal on Boulevards,36,public_space
+Transportation Services,Traffic Ops,Commercial Loading Zone,36,public_space
+Parks and Recreation,Parks,Park Outdoor Rink and Skate Trail Maintenance,35,public_space
+Transportation Services,Traffic Ops,School Safety Programs,32,public_space
+Transportation Services,Road Operations,Catch basin on Expressway requires cleaning,29,public_space
+Transportation Services,Traffic Ops,School Crossing Guard Shift Time Change Request,28,public_space
+Transportation Services,Road Operations,Complaint-Access,28,public_space
+Transportation Services,TMC,RESCU Maintenance,27,public_space
+Parks and Recreation,Recreation,Recreation Lighting and Electrical,27,public_space
+Transportation Services,Traffic Ops,Student Pick-up/Drop-off Area,27,public_space
+Parks and Recreation,Parks,Park Community Garden Maintenance,26,public_space
+Parks and Recreation,Parks,Beach Sand Maintenance,25,public_space
+Transportation Services,Road Operations,Catch basin on Expressway damaged,23,public_space
+Transportation Services,Road Operations,Minor Road Damage,21,public_space
+Parks and Recreation,Parks,Park Stadium Maintenance,20,public_space
+Parks and Recreation,Recreation,Recreation Accessibility Issues,20,public_space
+Parks and Recreation,Recreation,Recreation Sports Equipment Issue,19,public_space
+Parks and Recreation,Recreation,Recreation Building Fixture Repair,19,public_space
+Transportation Services,Traffic Ops,Pedestrian Refuge Island,18,public_space
+Transportation Services,Road Operations,Boulevard Grass or Sod Damage,18,public_space
+Transportation Services,Traffic Ops,Streetcar Platforms,18,public_space
+Parks and Recreation,Recreation,Recreation Centre Garbage/Recycling Removal,17,public_space
+Transportation Services,Traffic Ops,Temporary Signal Timings,15,public_space
+Solid Waste Management Services,Collections and Litter Operations,Park Organic Bin Overflowing,15,public_space
+Transportation Services,Road Operations,Shoulder on Expressway Damaged,14,public_space
+Transportation Services,Traffic Management,Bicycle Signal Issue,14,public_space
+Transportation Services,Road Operations,Complaint-Disability,13,public_space
+Parks and Recreation,Recreation,Recreation Centre Fitness Equipment Issue,10,public_space
+Transportation Services,Traffic Ops,School Bus Loading Zone,10,public_space
+Parks and Recreation,Parks,Park Farm Animal Wellbeing,10,public_space
+Transportation Services,Traffic Ops,Taxicab Stand,10,public_space
+Solid Waste Management Services,Collections and Litter Operations,,8,public_space
+Parks and Recreation,Recreation,Recreation Facility Graffiti,7,public_space
+Transportation Services,Traffic Ops,Pedestrian Issues / Timing / Delays,7,public_space
+Transportation Services,Traffic Ops,Pedestrian Issues/Timing/Delays,6,public_space
+Toronto Water,District Ops,Watermain Valve - Turn Off,6,public_space
+Transportation Services,Traffic Ops,Left/Right Turn Signal Priority Features,6,public_space
+Toronto Water,District Ops,Catch basin (Storm) - Missing Cover,6,public_space
+Transportation Services,Traffic Ops,Investigate Guide and Information Signs,5,public_space
+Transportation Services,Traffic Ops,Signal Timing Review/Vehicle Delays,5,public_space
+Transportation Services,Traffic Ops,Motor Coach Parking,5,public_space
+Transportation Services,Road Operations,Snow Removal - School Zone,5,public_space
+Toronto Water,District Ops,Watermain Emergency Valve - Turn Off,5,public_space
+Parks and Recreation,Recreation,Other Recreation Facility Issues,5,public_space
+Solid Waste Management Services,Collections,Litter / Bin / Removal,4,public_space
+Solid Waste Management Services,Collections and Litter Operations,Non-compliance - Single-Use/Takeaway Items,4,public_space
+Solid Waste Management Services,Collections and Litter Operations,Park Organic Bin Relocate or Remove,3,public_space
+Toronto Water,District Ops,Watermain emergency Valve - Turn On,2,public_space
+Transportation Services,Traffic Ops,Special Parking Consideration,2,public_space
+Toronto Water,District Ops,Watermain Valve - Turn On,2,public_space
+Transportation Services,TMC,Respond to Locates Request,2,public_space
+Transportation Services,District Ops,King Liberty Pedestrian Bridge Elevator Repair,2,public_space
+Solid Waste Management Services,Collections,Litter / Bin / Reinstall|| Replace Missing,2,public_space
+Transportation Services,Traffic Ops,Community Traffic Study,1,public_space
+Parks and Recreation,Recreation,Recreation Arena Equipment Issue,1,public_space
+Solid Waste Management Services,Collections,Litter / Bin / Relocate,1,public_space
+Solid Waste Management Services,Collections and Litter Operations,Park Organic Bin Missing,1,public_space
+Transportation Services,Traffic Ops,Mode of Control of TCS,1,public_space
+Solid Waste Management Services,Collections,Litter / Bin / Graffiti on Bin,1,public_space
+Toronto Water,District Ops,Catch basin (Storm)-Missing Cover,1,public_space
+Transportation Services,Traffic Ops,Bicycle Signals,1,public_space

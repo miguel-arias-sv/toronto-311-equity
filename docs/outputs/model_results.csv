@@ -1,0 +1,24 @@
+model,formula,term,coef,se_hc3,p_value,n,r2
+A. Public space: income only,log_public_space ~ log_income,Intercept,-3.9583,9.7343,0.6843,25,0.0504
+A. Public space: income only,log_public_space ~ log_income,log_income,0.6805,0.856,0.4266,25,0.0504
+"B. Public space: + housing, downtown",log_public_space ~ log_income + houses_pct + core,Intercept,-14.0343,6.2778,0.0254,25,0.5102
+"B. Public space: + housing, downtown",log_public_space ~ log_income + houses_pct + core,log_income,1.6011,0.5614,0.0043,25,0.5102
+"B. Public space: + housing, downtown",log_public_space ~ log_income + houses_pct + core,houses_pct,-0.0106,0.0043,0.0148,25,0.5102
+"B. Public space: + housing, downtown",log_public_space ~ log_income + houses_pct + core,core,0.3197,0.2299,0.1644,25,0.5102
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,Intercept,-4.8665,3.7159,0.1903,25,0.8637
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,log_income,0.882,0.3272,0.007,25,0.8637
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,houses_pct,-0.0168,0.0035,0.0,25,0.8637
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,core,0.2322,0.1575,0.1403,25,0.8637
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,recent_immigrants_pct,-0.1019,0.0209,0.0,25,0.8637
+"C. Public space: + newcomers, language",log_public_space ~ log_income + houses_pct + core + recent_immigrants_pct + no_official_language_pct,no_official_language_pct,-0.0086,0.01,0.388,25,0.8637
+D. Public space: without downtown wards,log_public_space ~ log_income + houses_pct,Intercept,-18.624,6.0246,0.002,22,0.3929
+D. Public space: without downtown wards,log_public_space ~ log_income + houses_pct,log_income,2.0118,0.5369,0.0002,22,0.3929
+D. Public space: without downtown wards,log_public_space ~ log_income + houses_pct,houses_pct,-0.0123,0.0043,0.0043,22,0.3929
+E. Household services,log_household ~ log_income + houses_pct + core,Intercept,-10.1496,9.7483,0.2978,25,0.3654
+E. Household services,log_household ~ log_income + houses_pct + core,log_income,1.2612,0.8768,0.1503,25,0.3654
+E. Household services,log_household ~ log_income + houses_pct + core,houses_pct,0.0031,0.0074,0.6744,25,0.3654
+E. Household services,log_household ~ log_income + houses_pct + core,core,-0.3043,0.586,0.6035,25,0.3654
+F. Neighbour and bylaw complaints,log_neighbour_bylaw ~ log_income + houses_pct + core,Intercept,-0.3851,5.1423,0.9403,25,0.1889
+F. Neighbour and bylaw complaints,log_neighbour_bylaw ~ log_income + houses_pct + core,log_income,0.3294,0.4625,0.4763,25,0.1889
+F. Neighbour and bylaw complaints,log_neighbour_bylaw ~ log_income + houses_pct + core,houses_pct,-0.0054,0.0058,0.3537,25,0.1889
+F. Neighbour and bylaw complaints,log_neighbour_bylaw ~ log_income + houses_pct + core,core,0.171,0.2463,0.4876,25,0.1889

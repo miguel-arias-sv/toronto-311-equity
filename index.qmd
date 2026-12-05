@@ -1,0 +1,195 @@
+---
+title: "Who asks the city for help?"
+subtitle: "Toronto's 311 requests, ward by ward, and what they say about who gets heard"
+---
+
+::: {.lead-text}
+When a pothole opens, a streetlight goes out or someone dumps a mattress on the sidewalk, the City of Toronto
+usually learns about it because a resident calls or clicks **311**. Crews go where the reports are. So a simple
+question matters: **does every neighbourhood report at the same rate?**
+:::
+
+```{ojs}
+//| echo: false
+wardsRaw = FileAttachment("site/data/wards.csv").csv({typed: true})
+geo = FileAttachment("site/data/wards.geojson").json()
+monthly = FileAttachment("site/data/monthly.csv").csv({typed: true})
+key = FileAttachment("outputs/key_numbers.json").json()
+core = [10, 11, 13]
+wards = wardsRaw.map(d => ({...d, downtown: core.includes(d.ward) ? "Downtown" : "Rest of the city"}))
+fmt = d3.format(",")
+```
+
+```{ojs}
+//| echo: false
+html`<div class="stat-row">
+  <div class="stat"><div class="num">${(key.requests_total / 1e6).toFixed(1)} million</div>
+    <div class="lbl">311 requests, January 2024 to October 2026</div></div>
+  <div class="stat"><div class="num">${Math.round(key.public_space_per_1000.min[1])} vs ${Math.round(key.public_space_per_1000.max[1])}</div>
+    <div class="lbl">public-space reports per 1,000 residents a year: ${key.public_space_per_1000.min[0]} vs ${key.public_space_per_1000.max[0]}</div></div>
+  <div class="stat"><div class="num">about 10% fewer</div>
+    <div class="lbl">public-space reports for each extra point of recent immigrants in a ward, at similar income and housing</div></div>
+</div>`
+```
+
+## 1. The map
+
+Pick what to colour the wards by. Hover over a ward to see its numbers.
+
+```{ojs}
+//| echo: false
+measures = new Map([
+  ["Public-space problems reported (per 1,000 residents a year)", "public_space"],
+  ["Household-service requests (per 1,000 residents a year)", "household"],
+  ["Neighbour and bylaw complaints (per 1,000 residents a year)", "neighbour_bylaw"],
+  ["All 311 requests (per 1,000 residents a year)", "all_requests"],
+  ["Median household income, 2020 ($)", "median_hh_income"],
+  ["Residents who immigrated in 2016-2021 (%)", "recent_immigrants_pct"],
+  ["Homes that are houses, not apartments (%)", "houses_pct"],
+  ["Households that rent (%)", "renters_pct"]
+])
+viewof measure = Inputs.select(measures, {label: "Colour wards by", value: "public_space"})
+```
+
+```{ojs}
+//| echo: false
+measureLabel = [...measures].find(([k, v]) => v === measure)[0]
+Plot.plot({
+  width: 760, height: 520,
+  projection: {type: "mercator", domain: geo},
+  color: {type: "quantize", n: 5, scheme: measure === "median_hh_income" ? "greens" : "blues",
+          legend: true, label: measureLabel},
+  marks: [
+    Plot.geo(geo.features, {fill: d => d.properties[measure], stroke: "white", strokeWidth: 1}),
+    Plot.geo(geo.features, Plot.centroid({
+      tip: true,
+      title: d => `${d.properties.ward_name} (Ward ${d.properties.ward})
+Public-space reports: ${d.properties.public_space} per 1,000
+All requests: ${d.properties.all_requests} per 1,000
+Median household income: $${fmt(d.properties.median_hh_income)}
+Recent immigrants: ${d.properties.recent_immigrants_pct.toFixed(1)}%
+Homes that are houses: ${d.properties.houses_pct.toFixed(0)}%`
+    })),
+    Plot.text(geo.features, Plot.centroid({text: d => d.properties.ward, fontSize: 9, fill: "#222"}))
+  ]
+})
+```
+
+::: {.takeaway}
+**What to look for.** Switch between *Public-space problems* and *Residents who immigrated in 2016-2021*: the
+northern and eastern wards (Scarborough, North York, Etobicoke North) report the fewest public-space problems per
+resident, and many of them have the largest shares of recent newcomers. The old city and the waterfront report
+the most.
+:::
+
+## 2. What goes together with more reporting?
+
+Each dot is a ward. Choose what to put on the horizontal axis and which kind of request to count.
+
+```{ojs}
+//| echo: false
+xVars = new Map([
+  ["Median household income, 2020 ($)", "median_hh_income"],
+  ["Residents who immigrated in 2016-2021 (%)", "recent_immigrants_pct"],
+  ["Homes that are houses, not apartments (%)", "houses_pct"],
+  ["Households that rent (%)", "renters_pct"],
+  ["Residents in low income (%)", "low_income_pct"],
+  ["Speak neither English nor French (%)", "no_official_language_pct"]
+])
+yVars = new Map([
+  ["Public-space problems", "public_space"],
+  ["Household services", "household"],
+  ["Neighbour and bylaw complaints", "neighbour_bylaw"],
+  ["Animals", "animals"],
+  ["All requests", "all_requests"]
+])
+viewof xv = Inputs.select(xVars, {label: "Horizontal axis", value: "recent_immigrants_pct"})
+viewof yv = Inputs.select(yVars, {label: "Requests counted", value: "public_space"})
+viewof hideDowntown = Inputs.toggle({label: "Leave out the 3 downtown wards", value: false})
+```
+
+```{ojs}
+//| echo: false
+shown = hideDowntown ? wards.filter(d => d.downtown !== "Downtown") : wards
+xLabel = [...xVars].find(([k, v]) => v === xv)[0]
+yLabel = [...yVars].find(([k, v]) => v === yv)[0]
+r = {
+  const xs = shown.map(d => d[xv]), ys = shown.map(d => d[yv]);
+  const mx = d3.mean(xs), my = d3.mean(ys);
+  const cov = d3.sum(xs.map((x, i) => (x - mx) * (ys[i] - my)));
+  return cov / Math.sqrt(d3.sum(xs.map(x => (x - mx) ** 2)) * d3.sum(ys.map(y => (y - my) ** 2)));
+}
+Plot.plot({
+  width: 760, height: 480, grid: true, inset: 14, marginTop: 34, marginRight: 70,
+  x: {label: xLabel}, y: {label: `${yLabel}: requests per 1,000 residents a year`},
+  color: {domain: ["Downtown", "Rest of the city"], range: ["#c0392b", "#1f5f99"], legend: true},
+  marks: [
+    Plot.linearRegressionY(shown, {x: xv, y: yv, stroke: "#999", strokeDasharray: "4,3"}),
+    Plot.dot(shown, {x: xv, y: yv, fill: "downtown", r: 6, tip: true,
+      title: d => `${d.ward_name}\n${yLabel}: ${d[yv]} per 1,000\n${xLabel}: ${d[xv]}`}),
+    Plot.text(shown, {x: xv, y: yv, text: "ward_name", dy: -10, fontSize: 9, fill: "#444"})
+  ]
+})
+```
+
+```{ojs}
+//| echo: false
+md`Correlation across the ${shown.length} wards shown: **${r.toFixed(2)}** (from -1 to 1; 0 means no straight-line relation).`
+```
+
+::: {.takeaway}
+**Three things stand out** (models in [Data and method](method.qmd)):
+
+1. **Housing first.** Wards with more houses file far more *household* requests (bins, water service lines, trees)
+   but *fewer* public-space reports per resident. Comparing wards by income alone mixes the two.
+2. **Income, once housing is accounted for.** Among wards with a similar share of houses, 10% higher median income
+   goes with about 16% more public-space reports.
+3. **Newcomers report less.** At similar income and housing, each extra percentage point of residents who arrived
+   in 2016-2021 goes with about 10% fewer public-space reports. Speaking neither English nor French does *not*
+   add anything once that is included (311 answers in more than 180 languages), which points to **knowing that
+   311 exists** rather than language itself.
+:::
+
+## 3. The seasons of a city
+
+Requests per month across the whole city. Winter brings snow-clearing requests, spring and summer bring trees,
+noise and long grass.
+
+```{ojs}
+//| echo: false
+groupNames = ({public_space: "Public space", household: "Household services", neighbour_bylaw: "Neighbour and bylaw",
+               animals: "Animals", other: "Other"})
+Plot.plot({
+  width: 760, height: 360, grid: true,
+  x: {type: "utc", label: null}, y: {label: "Requests per month", tickFormat: "s"},
+  color: {legend: true, domain: Object.values(groupNames),
+          range: ["#1f5f99", "#e08214", "#7b3294", "#4dac26", "#999999"]},
+  marks: [
+    Plot.lineY(monthly, {x: d => new Date(d.month), y: "n_requests", stroke: d => groupNames[d.grp],
+                         strokeWidth: 2, tip: true}),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+## 4. Why it matters for a city
+
+- **Complaint-driven service can drift toward the neighbourhoods that complain.** If crews mostly follow 311,
+  wards that report less may wait longer for the same pothole, even if no one intends it.
+- **Low reporting is not the same as no problems.** The wards with the fewest public-space reports per resident
+  are among the city's largest and fastest-changing, with many newcomers.
+- **Practical options a city could test:** proactive inspection routes in low-reporting wards; 311 outreach through
+  settlement agencies, schools and community centres; and tracking report rates by ward as an equity indicator.
+
+## Read with care
+
+- **25 wards** is a small number. The results describe which ward traits go together with more or fewer reports;
+  they do not prove what causes them.
+- **Reports also reflect real conditions**: road length, traffic, weather and how many people work in or visit a
+  ward (downtown wards are shown in red for this reason).
+- **Census traits are from 2021**, the latest available by ward; requests are from 2024-2025.
+
+::: {.small-note}
+Built with Python, SQL (DuckDB) and Quarto from the City of Toronto's open data. Every number on this page is
+recomputed by one command, and checked automatically. See [Data and method](method.qmd).
+:::

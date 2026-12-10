@@ -106,7 +106,7 @@ def main(con):
 
     # Figure 1: public-space requests vs income
     fig, ax = plt.subplots(figsize=(8, 5.5))
-    colors = np.where(d.core == 1, "#c0392b", "#1f5f99")
+    colors = np.where(d.core == 1, "#8d1216", "#a8978f")
     ax.scatter(d.median_hh_income / 1000, d.public_space, c=colors, s=40)
     for _, r in d.iterrows():
         ax.annotate(r.ward_name, (r.median_hh_income / 1000, r.public_space), fontsize=7,
@@ -126,7 +126,7 @@ def main(con):
     x = np.arange(4)
     for i, (third, vals) in enumerate(g.iterrows()):
         ax.bar(x + (i - 1) * 0.27, vals.values, width=0.27, label=third,
-               color=["#9ecae1", "#4292c6", "#08519c"][i])
+               color=["#e3b4a8", "#ac4d36", "#821119"][i])
     ax.set_xticks(x, [GROUP_LABELS[k] for k in g.columns], fontsize=9)
     ax.set_ylabel("Requests per 1,000 residents per year")
     ax.set_title("311 requests by type and ward income, Toronto 2024-2025 (average of wards)", fontsize=10)

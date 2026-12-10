@@ -7,6 +7,7 @@ project:
     - method.qmd
   resources:
     - site/data/*
+    - site/*.svg
     - outputs/*.csv
     - outputs/*.json
     - outputs/figures/*.png
@@ -23,7 +24,10 @@ website:
   twitter-card:
     card-style: summary_large_image
   page-navigation: true
+  favicon: site/maple-leaf.svg
   navbar:
+    logo: site/maple-leaf-white.svg
+    logo-alt: ""
     left:
       - href: index.qmd
         text: The story
@@ -41,7 +45,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, site/theme.scss]
     css: site/style.css
     toc: false
     page-layout: article

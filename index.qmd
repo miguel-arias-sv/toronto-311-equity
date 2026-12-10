@@ -57,7 +57,7 @@ measureLabel = [...measures].find(([k, v]) => v === measure)[0]
 Plot.plot({
   width: 760, height: 520,
   projection: {type: "mercator", domain: geo},
-  color: {type: "quantize", n: 5, scheme: measure === "median_hh_income" ? "greens" : "blues",
+  color: {type: "quantize", n: 5, interpolate: d3.interpolateRgbBasis(["#f8ebe8", "#d9a091", "#ac4d36", "#8d1216"]),
           legend: true, label: measureLabel},
   marks: [
     Plot.geo(geo.features, {fill: d => d.properties[measure], stroke: "white", strokeWidth: 1}),
@@ -70,7 +70,7 @@ Median household income: $${fmt(d.properties.median_hh_income)}
 Recent immigrants: ${d.properties.recent_immigrants_pct.toFixed(1)}%
 Homes that are houses: ${d.properties.houses_pct.toFixed(0)}%`
     })),
-    Plot.text(geo.features, Plot.centroid({text: d => d.properties.ward, fontSize: 9, fill: "#222"}))
+    Plot.text(geo.features, Plot.centroid({text: d => d.properties.ward, fontSize: 9, fill: "#211a1a", stroke: "white", strokeWidth: 3}))
   ]
 })
 ```
@@ -122,7 +122,7 @@ r = {
 Plot.plot({
   width: 760, height: 480, grid: true, inset: 14, marginTop: 34, marginRight: 70,
   x: {label: xLabel}, y: {label: `${yLabel}: requests per 1,000 residents a year`},
-  color: {domain: ["Downtown", "Rest of the city"], range: ["#c0392b", "#1f5f99"], legend: true},
+  color: {domain: ["Downtown", "Rest of the city"], range: ["#8d1216", "#a8978f"], legend: true},
   marks: [
     Plot.linearRegressionY(shown, {x: xv, y: yv, stroke: "#999", strokeDasharray: "4,3"}),
     Plot.dot(shown, {x: xv, y: yv, fill: "downtown", r: 6, tip: true,
@@ -163,7 +163,7 @@ Plot.plot({
   width: 760, height: 360, grid: true,
   x: {type: "utc", label: null}, y: {label: "Requests per month", tickFormat: "s"},
   color: {legend: true, domain: Object.values(groupNames),
-          range: ["#1f5f99", "#e08214", "#7b3294", "#4dac26", "#999999"]},
+          range: ["#8d1216", "#d98a2b", "#4f5d75", "#2f7d6d", "#a8978f"]},
   marks: [
     Plot.lineY(monthly, {x: d => new Date(d.month), y: "n_requests", stroke: d => groupNames[d.grp],
                          strokeWidth: 2, tip: true}),

@@ -37,7 +37,7 @@ Plot.plot({
   width: 380, height: 380,
   projection: {type: "mercator", domain: geo},
   marks: [
-    Plot.geo(geo.features, {fill: d => d.properties.ward === wardNum ? "#c0392b" : "#d9e3ee", stroke: "white"}),
+    Plot.geo(geo.features, {fill: d => d.properties.ward === wardNum ? "#8d1216" : "#eadfdc", stroke: "white"}),
   ]
 })
 ```
@@ -56,7 +56,7 @@ Plot.plot({
   width: 760, height: 260, marginLeft: 150,
   x: {label: "Requests per 1,000 residents a year", grid: true, domain: [0, d3.max(wards, d => d.household) * 1.05]},
   y: {label: null, domain: Object.values(groupNames)},
-  color: {domain: [w.ward_name, "Typical ward (median)"], range: ["#c0392b", "#7f9cbf"], legend: true},
+  color: {domain: [w.ward_name, "Typical ward (median)"], range: ["#8d1216", "#a8978f"], legend: true},
   marks: [
     Plot.link(Object.keys(groupNames), {y1: k => groupNames[k], y2: k => groupNames[k],
               x1: k => w[k], x2: k => med(k), stroke: "#bbb", strokeWidth: 3}),

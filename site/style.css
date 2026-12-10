@@ -1,17 +1,17 @@
 .lead-text { font-size: 1.2rem; line-height: 1.55; color: #333; }
 .stat-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
-.stat { flex: 1 1 180px; background: #f3f7fb; border-left: 4px solid #1f5f99; padding: 0.8rem 1rem; border-radius: 4px; }
-.stat .num { font-size: 1.9rem; font-weight: 700; color: #1f5f99; line-height: 1.1; }
+.stat { flex: 1 1 180px; background: #faf6f4; border-left: 4px solid #8d1216; padding: 0.8rem 1rem; border-radius: 4px; }
+.stat .num { font-size: 1.9rem; font-weight: 700; color: #8d1216; line-height: 1.1; }
 .stat .lbl { font-size: 0.9rem; color: #444; }
-.takeaway { background: #fff8e6; border-left: 4px solid #e0a800; padding: 0.7rem 1rem; margin: 1rem 0; border-radius: 4px; }
+.takeaway { background: #f8ebe8; border-left: 4px solid #ac4d36; padding: 0.7rem 1rem; margin: 1rem 0; border-radius: 4px; }
 .small-note { font-size: 0.85rem; color: #666; }
-.ward-card { background: #f3f7fb; padding: 1rem 1.2rem; border-radius: 6px; margin: 1rem 0; }
+.ward-card { background: #faf6f4; padding: 1rem 1.2rem; border-radius: 6px; margin: 1rem 0; }
 .ward-card h3 { margin-top: 0; }
 
 /* Credits always visible: the footer stays pinned to the bottom of the window while reading */
 footer.footer {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 1030;
-  background: rgba(255, 255, 255, 0.96); border-top: 1px solid #dde3ea;
+  background: rgba(255, 255, 255, 0.96); border-top: 1px solid #e6dcd9;
   box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.04);
 }
 footer.footer .nav-footer { min-height: 0; padding: 0.35rem 1rem; font-size: 0.8rem; }
@@ -22,3 +22,6 @@ body { padding-bottom: 3.2rem; }
   body { padding-bottom: 4.5rem; }
 }
 footer.footer .nav-footer-left, footer.footer .nav-footer-right { flex: 1 1 auto; max-width: none; }
+
+/* Radio buttons, checkboxes and sliders follow the palette instead of the browser blue */
+:root { accent-color: #8d1216; }

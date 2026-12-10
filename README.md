@@ -1,3 +1,5 @@
+<p align="center"><img src="site/maple-leaf.svg" width="56" alt=""></p>
+
 <h1 align="center">Who asks the city for help?</h1>
 
 <p align="center">
@@ -5,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://miguel-arias-sv.github.io/toronto-311-equity/"><img src="https://img.shields.io/badge/%E2%96%B6%20Open%20the%20interactive%20website-1f5f99?style=for-the-badge" alt="Open the interactive website"></a>
+  <a href="https://miguel-arias-sv.github.io/toronto-311-equity/"><img src="https://img.shields.io/badge/%E2%96%B6%20Open%20the%20interactive%20website-8d1216?style=for-the-badge" alt="Open the interactive website"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/miguel-arias-sv/toronto-311-equity/actions/workflows/checks.yml"><img src="https://github.com/miguel-arias-sv/toronto-311-equity/actions/workflows/checks.yml/badge.svg" alt="Checks"></a>
-  <img src="https://img.shields.io/badge/data-City%20of%20Toronto%20Open%20Data-2b8a3e" alt="Data: City of Toronto Open Data">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/data-City%20of%20Toronto%20Open%20Data-ac4d36" alt="Data: City of Toronto Open Data">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-821119.svg" alt="License: MIT"></a>
 </p>
 
 <p align="center">

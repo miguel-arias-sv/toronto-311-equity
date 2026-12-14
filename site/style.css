@@ -25,3 +25,15 @@ footer.footer .nav-footer-left, footer.footer .nav-footer-right { flex: 1 1 auto
 
 /* Radio buttons, checkboxes and sliders follow the palette instead of the browser blue */
 :root { accent-color: #8d1216; }
+
+/* Dark theme (the switch in the top bar, or the system setting). Charts pick their colours in the pages. */
+body.quarto-dark { accent-color: #f0948a; }
+/* Observable Plot draws on white by default: let the charts sit on the page, tips on a dark card */
+body.quarto-dark svg[class^="plot-"] { --plot-background: #231d1c; background: transparent; }
+body.quarto-dark .lead-text { color: #d8cfcc; }
+body.quarto-dark .stat, body.quarto-dark .ward-card { background: #1d1817; }
+body.quarto-dark .stat { border-left-color: #f0948a; }
+body.quarto-dark .stat .num { color: #f0948a; }
+body.quarto-dark .stat .lbl, body.quarto-dark .small-note { color: #b4a9a6; }
+body.quarto-dark .takeaway { background: #2a1c1a; border-left-color: #e3a08d; }
+body.quarto-dark footer.footer { background: rgba(22, 18, 18, 0.96); border-top-color: #3a3130; }

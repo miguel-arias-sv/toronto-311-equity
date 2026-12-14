@@ -78,10 +78,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-274e2a78485cd1a81b5aa2a475bca8c1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-274e2a78485cd1a81b5aa2a475bca8c1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0c6f34a1f3d2d60dbead4a7da920b42a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-274e2a78485cd1a81b5aa2a475bca8c1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -130,7 +134,178 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="twitter:image-width" content="1200">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -173,6 +348,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -184,6 +360,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -217,7 +394,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>                               {<span class="dt">label</span><span class="op">:</span> <span class="st">"Ward"</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="dv">7</span>})</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>w <span class="op">=</span> wards<span class="op">.</span><span class="fu">find</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">ward</span> <span class="op">===</span> wardNum)</span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>med <span class="op">=</span> k <span class="kw">=&gt;</span> d3<span class="op">.</span><span class="fu">median</span>(wards<span class="op">,</span> d <span class="kw">=&gt;</span> d[k])</span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>rank <span class="op">=</span> k <span class="kw">=&gt;</span> wards<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> d[k] <span class="op">&gt;</span> w[k])<span class="op">.</span><span class="at">length</span> <span class="op">+</span> <span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>rank <span class="op">=</span> k <span class="kw">=&gt;</span> wards<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> d[k] <span class="op">&gt;</span> w[k])<span class="op">.</span><span class="at">length</span> <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>dark <span class="op">=</span> Generators<span class="op">.</span><span class="fu">observe</span>(notify <span class="kw">=&gt;</span> {</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> check <span class="op">=</span> () <span class="kw">=&gt;</span> <span class="fu">notify</span>(<span class="bu">document</span><span class="op">.</span><span class="at">body</span><span class="op">.</span><span class="at">classList</span><span class="op">.</span><span class="fu">contains</span>(<span class="st">"quarto-dark"</span>))<span class="op">;</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">check</span>()<span class="op">;</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> watch <span class="op">=</span> <span class="kw">new</span> <span class="bu">MutationObserver</span>(check)<span class="op">;</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>  watch<span class="op">.</span><span class="fu">observe</span>(<span class="bu">document</span><span class="op">.</span><span class="at">body</span><span class="op">,</span> {<span class="dt">attributes</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span> <span class="dt">attributeFilter</span><span class="op">:</span> [<span class="st">"class"</span>]})<span class="op">;</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> () <span class="kw">=&gt;</span> watch<span class="op">.</span><span class="fu">disconnect</span>()<span class="op">;</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>pal <span class="op">=</span> dark</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>  <span class="op">?</span> {<span class="dt">accent</span><span class="op">:</span> <span class="st">"#f0948a"</span><span class="op">,</span> <span class="dt">grey</span><span class="op">:</span> <span class="st">"#a8978f"</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"#d8cfcc"</span><span class="op">,</span> <span class="dt">trend</span><span class="op">:</span> <span class="st">"#8a7d78"</span><span class="op">,</span> <span class="dt">link</span><span class="op">:</span> <span class="st">"#5a4f4d"</span><span class="op">,</span> <span class="dt">other</span><span class="op">:</span> <span class="st">"#3a3130"</span><span class="op">,</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>     <span class="dt">edge</span><span class="op">:</span> <span class="st">"#161212"</span><span class="op">,</span> <span class="dt">series</span><span class="op">:</span> [<span class="st">"#f0948a"</span><span class="op">,</span> <span class="st">"#e8a64f"</span><span class="op">,</span> <span class="st">"#93a3c8"</span><span class="op">,</span> <span class="st">"#5fb3a1"</span><span class="op">,</span> <span class="st">"#a8978f"</span>]}</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>  <span class="op">:</span> {<span class="dt">accent</span><span class="op">:</span> <span class="st">"#8d1216"</span><span class="op">,</span> <span class="dt">grey</span><span class="op">:</span> <span class="st">"#a8978f"</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"#444"</span><span class="op">,</span> <span class="dt">trend</span><span class="op">:</span> <span class="st">"#999"</span><span class="op">,</span> <span class="dt">link</span><span class="op">:</span> <span class="st">"#bbb"</span><span class="op">,</span> <span class="dt">other</span><span class="op">:</span> <span class="st">"#eadfdc"</span><span class="op">,</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>     <span class="dt">edge</span><span class="op">:</span> <span class="st">"white"</span><span class="op">,</span> <span class="dt">series</span><span class="op">:</span> [<span class="st">"#8d1216"</span><span class="op">,</span> <span class="st">"#d98a2b"</span><span class="op">,</span> <span class="st">"#4f5d75"</span><span class="op">,</span> <span class="st">"#2f7d6d"</span><span class="op">,</span> <span class="st">"#a8978f"</span>]}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div>
@@ -275,18 +464,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-9" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-10" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
 </div>
 <div class="cell">
 <details class="code-fold hidden">
 <summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="23" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 22;"><span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;div class="ward-card"&gt;</span></span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;h3&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">ward_name</span><span class="sc">}</span><span class="vs"> (Ward </span><span class="sc">${</span>w<span class="op">.</span><span class="at">ward</span><span class="sc">}</span><span class="vs">)&lt;/h3&gt;</span></span>
-<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;&lt;b&gt;</span><span class="sc">${</span><span class="fu">fmt</span>(w<span class="op">.</span><span class="at">population</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt; residents in 2021 · median household income &lt;b&gt;$</span><span class="sc">${</span><span class="fu">fmt</span>(w<span class="op">.</span><span class="at">median_hh_income</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt;</span></span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a><span class="vs">  (Toronto's typical ward: $</span><span class="sc">${</span><span class="fu">fmt</span>(<span class="fu">med</span>(<span class="st">"median_hh_income"</span>))<span class="sc">}</span><span class="vs">) · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">recent_immigrants_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; arrived in</span></span>
-<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a><span class="vs">  2016-2021 · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">houses_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">0</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; of homes are houses · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">renters_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">0</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; of households rent.&lt;/p&gt;</span></span>
-<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;Public-space problems reported: &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">public_space</span><span class="sc">}</span><span class="vs">&lt;/b&gt; per 1,000 residents a year,</span></span>
-<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;b&gt;</span><span class="sc">${</span><span class="fu">rank</span>(<span class="st">"public_space"</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt; of 25 wards (1 = most reports).&lt;/p&gt;</span></span>
-<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="35" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 34;"><span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;div class="ward-card"&gt;</span></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;h3&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">ward_name</span><span class="sc">}</span><span class="vs"> (Ward </span><span class="sc">${</span>w<span class="op">.</span><span class="at">ward</span><span class="sc">}</span><span class="vs">)&lt;/h3&gt;</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;&lt;b&gt;</span><span class="sc">${</span><span class="fu">fmt</span>(w<span class="op">.</span><span class="at">population</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt; residents in 2021 · median household income &lt;b&gt;$</span><span class="sc">${</span><span class="fu">fmt</span>(w<span class="op">.</span><span class="at">median_hh_income</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt;</span></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="vs">  (Toronto's typical ward: $</span><span class="sc">${</span><span class="fu">fmt</span>(<span class="fu">med</span>(<span class="st">"median_hh_income"</span>))<span class="sc">}</span><span class="vs">) · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">recent_immigrants_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; arrived in</span></span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a><span class="vs">  2016-2021 · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">houses_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">0</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; of homes are houses · &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">renters_pct</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">0</span>)<span class="sc">}</span><span class="vs">%&lt;/b&gt; of households rent.&lt;/p&gt;</span></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;Public-space problems reported: &lt;b&gt;</span><span class="sc">${</span>w<span class="op">.</span><span class="at">public_space</span><span class="sc">}</span><span class="vs">&lt;/b&gt; per 1,000 residents a year,</span></span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;b&gt;</span><span class="sc">${</span><span class="fu">rank</span>(<span class="st">"public_space"</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt; of 25 wards (1 = most reports).&lt;/p&gt;</span></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-2" data-nodetype="expression">
@@ -297,13 +500,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details class="code-fold hidden">
 <summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="35" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 34;"><span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> <span class="dv">380</span><span class="op">,</span> <span class="dt">height</span><span class="op">:</span> <span class="dv">380</span><span class="op">,</span></span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>  <span class="dt">projection</span><span class="op">:</span> {<span class="dt">type</span><span class="op">:</span> <span class="st">"mercator"</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> geo}<span class="op">,</span></span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">geo</span>(geo<span class="op">.</span><span class="at">features</span><span class="op">,</span> {<span class="dt">fill</span><span class="op">:</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">properties</span><span class="op">.</span><span class="at">ward</span> <span class="op">===</span> wardNum <span class="op">?</span> <span class="st">"#8d1216"</span> <span class="op">:</span> <span class="st">"#eadfdc"</span><span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> <span class="st">"white"</span>})<span class="op">,</span></span>
-<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>  ]</span>
-<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="47" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 46;"><span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> <span class="dv">380</span><span class="op">,</span> <span class="dt">height</span><span class="op">:</span> <span class="dv">380</span><span class="op">,</span></span>
+<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a>  <span class="dt">projection</span><span class="op">:</span> {<span class="dt">type</span><span class="op">:</span> <span class="st">"mercator"</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> geo}<span class="op">,</span></span>
+<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">geo</span>(geo<span class="op">.</span><span class="at">features</span><span class="op">,</span> {<span class="dt">fill</span><span class="op">:</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">properties</span><span class="op">.</span><span class="at">ward</span> <span class="op">===</span> wardNum <span class="op">?</span> pal<span class="op">.</span><span class="at">accent</span> <span class="op">:</span> pal<span class="op">.</span><span class="at">other</span><span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> pal<span class="op">.</span><span class="at">edge</span>})<span class="op">,</span></span>
+<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a>  ]</span>
+<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-3" data-nodetype="expression">
@@ -316,23 +519,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details class="code-fold hidden">
 <summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="49" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 48;"><span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a>groupNames <span class="op">=</span> ({<span class="dt">public_space</span><span class="op">:</span> <span class="st">"Public space"</span><span class="op">,</span> <span class="dt">household</span><span class="op">:</span> <span class="st">"Household services"</span><span class="op">,</span> <span class="dt">neighbour_bylaw</span><span class="op">:</span> <span class="st">"Neighbour and bylaw"</span><span class="op">,</span></span>
-<span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a>               <span class="dt">animals</span><span class="op">:</span> <span class="st">"Animals"</span><span class="op">,</span> <span class="dt">other</span><span class="op">:</span> <span class="st">"Other"</span>})</span>
-<span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a>compare <span class="op">=</span> <span class="bu">Object</span><span class="op">.</span><span class="fu">keys</span>(groupNames)<span class="op">.</span><span class="fu">flatMap</span>(k <span class="kw">=&gt;</span> [</span>
-<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">group</span><span class="op">:</span> groupNames[k]<span class="op">,</span> <span class="dt">who</span><span class="op">:</span> w<span class="op">.</span><span class="at">ward_name</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> w[k]}<span class="op">,</span></span>
-<span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">group</span><span class="op">:</span> groupNames[k]<span class="op">,</span> <span class="dt">who</span><span class="op">:</span> <span class="st">"Typical ward (median)"</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="fu">med</span>(k)}</span>
-<span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a>])</span>
-<span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a>Plot<span class="op">.</span><span class="fu">plot</span>({</span>
-<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> <span class="dv">760</span><span class="op">,</span> <span class="dt">height</span><span class="op">:</span> <span class="dv">260</span><span class="op">,</span> <span class="dt">marginLeft</span><span class="op">:</span> <span class="dv">150</span><span class="op">,</span></span>
-<span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a>  <span class="dt">x</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Requests per 1,000 residents a year"</span><span class="op">,</span> <span class="dt">grid</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> [<span class="dv">0</span><span class="op">,</span> d3<span class="op">.</span><span class="fu">max</span>(wards<span class="op">,</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">household</span>) <span class="op">*</span> <span class="fl">1.05</span>]}<span class="op">,</span></span>
-<span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>  <span class="dt">y</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> <span class="bu">Object</span><span class="op">.</span><span class="fu">values</span>(groupNames)}<span class="op">,</span></span>
-<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>  <span class="dt">color</span><span class="op">:</span> {<span class="dt">domain</span><span class="op">:</span> [w<span class="op">.</span><span class="at">ward_name</span><span class="op">,</span> <span class="st">"Typical ward (median)"</span>]<span class="op">,</span> <span class="dt">range</span><span class="op">:</span> [<span class="st">"#8d1216"</span><span class="op">,</span> <span class="st">"#a8978f"</span>]<span class="op">,</span> <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span>}<span class="op">,</span></span>
-<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
-<span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">link</span>(<span class="bu">Object</span><span class="op">.</span><span class="fu">keys</span>(groupNames)<span class="op">,</span> {<span class="dt">y1</span><span class="op">:</span> k <span class="kw">=&gt;</span> groupNames[k]<span class="op">,</span> <span class="dt">y2</span><span class="op">:</span> k <span class="kw">=&gt;</span> groupNames[k]<span class="op">,</span></span>
-<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>              <span class="dt">x1</span><span class="op">:</span> k <span class="kw">=&gt;</span> w[k]<span class="op">,</span> <span class="dt">x2</span><span class="op">:</span> k <span class="kw">=&gt;</span> <span class="fu">med</span>(k)<span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> <span class="st">"#bbb"</span><span class="op">,</span> <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">3</span>})<span class="op">,</span></span>
-<span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">dot</span>(compare<span class="op">,</span> {<span class="dt">y</span><span class="op">:</span> <span class="st">"group"</span><span class="op">,</span> <span class="dt">x</span><span class="op">:</span> <span class="st">"value"</span><span class="op">,</span> <span class="dt">fill</span><span class="op">:</span> <span class="st">"who"</span><span class="op">,</span> <span class="dt">r</span><span class="op">:</span> <span class="dv">7</span><span class="op">,</span> <span class="dt">tip</span><span class="op">:</span> <span class="kw">true</span>})</span>
-<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>  ]</span>
-<span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="61" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 60;"><span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a>groupNames <span class="op">=</span> ({<span class="dt">public_space</span><span class="op">:</span> <span class="st">"Public space"</span><span class="op">,</span> <span class="dt">household</span><span class="op">:</span> <span class="st">"Household services"</span><span class="op">,</span> <span class="dt">neighbour_bylaw</span><span class="op">:</span> <span class="st">"Neighbour and bylaw"</span><span class="op">,</span></span>
+<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>               <span class="dt">animals</span><span class="op">:</span> <span class="st">"Animals"</span><span class="op">,</span> <span class="dt">other</span><span class="op">:</span> <span class="st">"Other"</span>})</span>
+<span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a>compare <span class="op">=</span> <span class="bu">Object</span><span class="op">.</span><span class="fu">keys</span>(groupNames)<span class="op">.</span><span class="fu">flatMap</span>(k <span class="kw">=&gt;</span> [</span>
+<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">group</span><span class="op">:</span> groupNames[k]<span class="op">,</span> <span class="dt">who</span><span class="op">:</span> w<span class="op">.</span><span class="at">ward_name</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> w[k]}<span class="op">,</span></span>
+<span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">group</span><span class="op">:</span> groupNames[k]<span class="op">,</span> <span class="dt">who</span><span class="op">:</span> <span class="st">"Typical ward (median)"</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="fu">med</span>(k)}</span>
+<span id="cb4-66"><a href="#cb4-66" aria-hidden="true" tabindex="-1"></a>])</span>
+<span id="cb4-67"><a href="#cb4-67" aria-hidden="true" tabindex="-1"></a>Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> <span class="dv">760</span><span class="op">,</span> <span class="dt">height</span><span class="op">:</span> <span class="dv">260</span><span class="op">,</span> <span class="dt">marginLeft</span><span class="op">:</span> <span class="dv">150</span><span class="op">,</span></span>
+<span id="cb4-69"><a href="#cb4-69" aria-hidden="true" tabindex="-1"></a>  <span class="dt">x</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Requests per 1,000 residents a year"</span><span class="op">,</span> <span class="dt">grid</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> [<span class="dv">0</span><span class="op">,</span> d3<span class="op">.</span><span class="fu">max</span>(wards<span class="op">,</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">household</span>) <span class="op">*</span> <span class="fl">1.05</span>]}<span class="op">,</span></span>
+<span id="cb4-70"><a href="#cb4-70" aria-hidden="true" tabindex="-1"></a>  <span class="dt">y</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> <span class="bu">Object</span><span class="op">.</span><span class="fu">values</span>(groupNames)}<span class="op">,</span></span>
+<span id="cb4-71"><a href="#cb4-71" aria-hidden="true" tabindex="-1"></a>  <span class="dt">color</span><span class="op">:</span> {<span class="dt">domain</span><span class="op">:</span> [w<span class="op">.</span><span class="at">ward_name</span><span class="op">,</span> <span class="st">"Typical ward (median)"</span>]<span class="op">,</span> <span class="dt">range</span><span class="op">:</span> [pal<span class="op">.</span><span class="at">accent</span><span class="op">,</span> pal<span class="op">.</span><span class="at">grey</span>]<span class="op">,</span> <span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span>}<span class="op">,</span></span>
+<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb4-73"><a href="#cb4-73" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">link</span>(<span class="bu">Object</span><span class="op">.</span><span class="fu">keys</span>(groupNames)<span class="op">,</span> {<span class="dt">y1</span><span class="op">:</span> k <span class="kw">=&gt;</span> groupNames[k]<span class="op">,</span> <span class="dt">y2</span><span class="op">:</span> k <span class="kw">=&gt;</span> groupNames[k]<span class="op">,</span></span>
+<span id="cb4-74"><a href="#cb4-74" aria-hidden="true" tabindex="-1"></a>              <span class="dt">x1</span><span class="op">:</span> k <span class="kw">=&gt;</span> w[k]<span class="op">,</span> <span class="dt">x2</span><span class="op">:</span> k <span class="kw">=&gt;</span> <span class="fu">med</span>(k)<span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> pal<span class="op">.</span><span class="at">link</span><span class="op">,</span> <span class="dt">strokeWidth</span><span class="op">:</span> <span class="dv">3</span>})<span class="op">,</span></span>
+<span id="cb4-75"><a href="#cb4-75" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">dot</span>(compare<span class="op">,</span> {<span class="dt">y</span><span class="op">:</span> <span class="st">"group"</span><span class="op">,</span> <span class="dt">x</span><span class="op">:</span> <span class="st">"value"</span><span class="op">,</span> <span class="dt">fill</span><span class="op">:</span> <span class="st">"who"</span><span class="op">,</span> <span class="dt">r</span><span class="op">:</span> <span class="dv">7</span><span class="op">,</span> <span class="dt">tip</span><span class="op">:</span> <span class="kw">true</span>})</span>
+<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>  ]</span>
+<span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div>
@@ -362,10 +565,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details class="code-fold hidden">
 <summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="72" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 71;"><span id="cb5-72"><a href="#cb5-72" aria-hidden="true" tabindex="-1"></a>viewof grp <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">radio</span>(<span class="kw">new</span> <span class="bu">Map</span>(<span class="bu">Object</span><span class="op">.</span><span class="fu">entries</span>(groupNames)<span class="op">.</span><span class="fu">map</span>(([k<span class="op">,</span> v]) <span class="kw">=&gt;</span> [v<span class="op">,</span> k]))<span class="op">,</span></span>
-<span id="cb5-73"><a href="#cb5-73" aria-hidden="true" tabindex="-1"></a>                          {<span class="dt">label</span><span class="op">:</span> <span class="st">"Kind of request"</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="st">"public_space"</span>})</span>
-<span id="cb5-74"><a href="#cb5-74" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(top<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">ward</span> <span class="op">===</span> wardNum <span class="op">&amp;&amp;</span> d<span class="op">.</span><span class="at">grp</span> <span class="op">===</span> grp)<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> ({<span class="st">"Request type"</span><span class="op">:</span> d<span class="op">.</span><span class="at">request_type</span><span class="op">,</span> <span class="st">"Requests"</span><span class="op">:</span> d<span class="op">.</span><span class="at">n</span>}))<span class="op">,</span></span>
-<span id="cb5-75"><a href="#cb5-75" aria-hidden="true" tabindex="-1"></a>             {<span class="dt">sort</span><span class="op">:</span> <span class="st">"Requests"</span><span class="op">,</span> <span class="dt">reverse</span><span class="op">:</span> <span class="kw">true</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="84" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 83;"><span id="cb5-84"><a href="#cb5-84" aria-hidden="true" tabindex="-1"></a>viewof grp <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">radio</span>(<span class="kw">new</span> <span class="bu">Map</span>(<span class="bu">Object</span><span class="op">.</span><span class="fu">entries</span>(groupNames)<span class="op">.</span><span class="fu">map</span>(([k<span class="op">,</span> v]) <span class="kw">=&gt;</span> [v<span class="op">,</span> k]))<span class="op">,</span></span>
+<span id="cb5-85"><a href="#cb5-85" aria-hidden="true" tabindex="-1"></a>                          {<span class="dt">label</span><span class="op">:</span> <span class="st">"Kind of request"</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="st">"public_space"</span>})</span>
+<span id="cb5-86"><a href="#cb5-86" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(top<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">ward</span> <span class="op">===</span> wardNum <span class="op">&amp;&amp;</span> d<span class="op">.</span><span class="at">grp</span> <span class="op">===</span> grp)<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> ({<span class="st">"Request type"</span><span class="op">:</span> d<span class="op">.</span><span class="at">request_type</span><span class="op">,</span> <span class="st">"Requests"</span><span class="op">:</span> d<span class="op">.</span><span class="at">n</span>}))<span class="op">,</span></span>
+<span id="cb5-87"><a href="#cb5-87" aria-hidden="true" tabindex="-1"></a>             {<span class="dt">sort</span><span class="op">:</span> <span class="st">"Requests"</span><span class="op">,</span> <span class="dt">reverse</span><span class="op">:</span> <span class="kw">true</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div>
@@ -388,7 +591,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 </main> <!-- /main -->
 <script type="ojs-module-contents">
-eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IndhcmRzID0gRmlsZUF0dGFjaG1lbnQoXCJzaXRlL2RhdGEvd2FyZHMuY3N2XCIpLmNzdih7dHlwZWQ6IHRydWV9KVxuZ2VvID0gRmlsZUF0dGFjaG1lbnQoXCJzaXRlL2RhdGEvd2FyZHMuZ2VvanNvblwiKS5qc29uKClcbnRvcCA9IEZpbGVBdHRhY2htZW50KFwic2l0ZS9kYXRhL3RvcF90eXBlcy5jc3ZcIikuY3N2KHt0eXBlZDogdHJ1ZX0pXG5mbXQgPSBkMy5mb3JtYXQoXCIsXCIpXG52aWV3b2Ygd2FyZE51bSA9IElucHV0cy5zZWxlY3QobmV3IE1hcCh3YXJkcy5tYXAoZCA9PiBbYCR7ZC53YXJkfS4gJHtkLndhcmRfbmFtZX1gLCBkLndhcmRdKSksXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAge2xhYmVsOiBcIldhcmRcIiwgdmFsdWU6IDd9KVxudyA9IHdhcmRzLmZpbmQoZCA9PiBkLndhcmQgPT09IHdhcmROdW0pXG5tZWQgPSBrID0+IGQzLm1lZGlhbih3YXJkcywgZCA9PiBkW2tdKVxucmFuayA9IGsgPT4gd2FyZHMuZmlsdGVyKGQgPT4gZFtrXSA+IHdba10pLmxlbmd0aCArIDFcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Imh0bWxgPGRpdiBjbGFzcz1cIndhcmQtY2FyZFwiPlxuICA8aDM+JHt3LndhcmRfbmFtZX0gKFdhcmQgJHt3LndhcmR9KTwvaDM+XG4gIDxwPjxiPiR7Zm10KHcucG9wdWxhdGlvbil9PC9iPiByZXNpZGVudHMgaW4gMjAyMSDCtyBtZWRpYW4gaG91c2Vob2xkIGluY29tZSA8Yj4kJHtmbXQody5tZWRpYW5faGhfaW5jb21lKX08L2I+XG4gIChUb3JvbnRvJ3MgdHlwaWNhbCB3YXJkOiAkJHtmbXQobWVkKFwibWVkaWFuX2hoX2luY29tZVwiKSl9KSDCtyA8Yj4ke3cucmVjZW50X2ltbWlncmFudHNfcGN0LnRvRml4ZWQoMSl9JTwvYj4gYXJyaXZlZCBpblxuICAyMDE2LTIwMjEgwrcgPGI+JHt3LmhvdXNlc19wY3QudG9GaXhlZCgwKX0lPC9iPiBvZiBob21lcyBhcmUgaG91c2VzIMK3IDxiPiR7dy5yZW50ZXJzX3BjdC50b0ZpeGVkKDApfSU8L2I+IG9mIGhvdXNlaG9sZHMgcmVudC48L3A+XG4gIDxwPlB1YmxpYy1zcGFjZSBwcm9ibGVtcyByZXBvcnRlZDogPGI+JHt3LnB1YmxpY19zcGFjZX08L2I+IHBlciAxLDAwMCByZXNpZGVudHMgYSB5ZWFyLFxuICA8Yj4ke3JhbmsoXCJwdWJsaWNfc3BhY2VcIil9PC9iPiBvZiAyNSB3YXJkcyAoMSA9IG1vc3QgcmVwb3J0cykuPC9wPlxuPC9kaXY+YFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0zIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiUGxvdC5wbG90KHtcbiAgd2lkdGg6IDM4MCwgaGVpZ2h0OiAzODAsXG4gIHByb2plY3Rpb246IHt0eXBlOiBcIm1lcmNhdG9yXCIsIGRvbWFpbjogZ2VvfSxcbiAgbWFya3M6IFtcbiAgICBQbG90LmdlbyhnZW8uZmVhdHVyZXMsIHtmaWxsOiBkID0+IGQucHJvcGVydGllcy53YXJkID09PSB3YXJkTnVtID8gXCIjOGQxMjE2XCIgOiBcIiNlYWRmZGNcIiwgc3Ryb2tlOiBcIndoaXRlXCJ9KSxcbiAgXVxufSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Imdyb3VwTmFtZXMgPSAoe3B1YmxpY19zcGFjZTogXCJQdWJsaWMgc3BhY2VcIiwgaG91c2Vob2xkOiBcIkhvdXNlaG9sZCBzZXJ2aWNlc1wiLCBuZWlnaGJvdXJfYnlsYXc6IFwiTmVpZ2hib3VyIGFuZCBieWxhd1wiLFxuICAgICAgICAgICAgICAgYW5pbWFsczogXCJBbmltYWxzXCIsIG90aGVyOiBcIk90aGVyXCJ9KVxuY29tcGFyZSA9IE9iamVjdC5rZXlzKGdyb3VwTmFtZXMpLmZsYXRNYXAoayA9PiBbXG4gIHtncm91cDogZ3JvdXBOYW1lc1trXSwgd2hvOiB3LndhcmRfbmFtZSwgdmFsdWU6IHdba119LFxuICB7Z3JvdXA6IGdyb3VwTmFtZXNba10sIHdobzogXCJUeXBpY2FsIHdhcmQgKG1lZGlhbilcIiwgdmFsdWU6IG1lZChrKX1cbl0pXG5QbG90LnBsb3Qoe1xuICB3aWR0aDogNzYwLCBoZWlnaHQ6IDI2MCwgbWFyZ2luTGVmdDogMTUwLFxuICB4OiB7bGFiZWw6IFwiUmVxdWVzdHMgcGVyIDEsMDAwIHJlc2lkZW50cyBhIHllYXJcIiwgZ3JpZDogdHJ1ZSwgZG9tYWluOiBbMCwgZDMubWF4KHdhcmRzLCBkID0+IGQuaG91c2Vob2xkKSAqIDEuMDVdfSxcbiAgeToge2xhYmVsOiBudWxsLCBkb21haW46IE9iamVjdC52YWx1ZXMoZ3JvdXBOYW1lcyl9LFxuICBjb2xvcjoge2RvbWFpbjogW3cud2FyZF9uYW1lLCBcIlR5cGljYWwgd2FyZCAobWVkaWFuKVwiXSwgcmFuZ2U6IFtcIiM4ZDEyMTZcIiwgXCIjYTg5NzhmXCJdLCBsZWdlbmQ6IHRydWV9LFxuICBtYXJrczogW1xuICAgIFBsb3QubGluayhPYmplY3Qua2V5cyhncm91cE5hbWVzKSwge3kxOiBrID0+IGdyb3VwTmFtZXNba10sIHkyOiBrID0+IGdyb3VwTmFtZXNba10sXG4gICAgICAgICAgICAgIHgxOiBrID0+IHdba10sIHgyOiBrID0+IG1lZChrKSwgc3Ryb2tlOiBcIiNiYmJcIiwgc3Ryb2tlV2lkdGg6IDN9KSxcbiAgICBQbG90LmRvdChjb21wYXJlLCB7eTogXCJncm91cFwiLCB4OiBcInZhbHVlXCIsIGZpbGw6IFwid2hvXCIsIHI6IDcsIHRpcDogdHJ1ZX0pXG4gIF1cbn0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTUiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZ3JwID0gSW5wdXRzLnJhZGlvKG5ldyBNYXAoT2JqZWN0LmVudHJpZXMoZ3JvdXBOYW1lcykubWFwKChbaywgdl0pID0+IFt2LCBrXSkpLFxuICAgICAgICAgICAgICAgICAgICAgICAgICB7bGFiZWw6IFwiS2luZCBvZiByZXF1ZXN0XCIsIHZhbHVlOiBcInB1YmxpY19zcGFjZVwifSlcbklucHV0cy50YWJsZSh0b3AuZmlsdGVyKGQgPT4gZC53YXJkID09PSB3YXJkTnVtICYmIGQuZ3JwID09PSBncnApLm1hcChkID0+ICh7XCJSZXF1ZXN0IHR5cGVcIjogZC5yZXF1ZXN0X3R5cGUsIFwiUmVxdWVzdHNcIjogZC5ufSkpLFxuICAgICAgICAgICAgIHtzb3J0OiBcIlJlcXVlc3RzXCIsIHJldmVyc2U6IHRydWV9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCd3YXJkTnVtJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2dycCcpIn1dfQ==
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IndhcmRzID0gRmlsZUF0dGFjaG1lbnQoXCJzaXRlL2RhdGEvd2FyZHMuY3N2XCIpLmNzdih7dHlwZWQ6IHRydWV9KVxuZ2VvID0gRmlsZUF0dGFjaG1lbnQoXCJzaXRlL2RhdGEvd2FyZHMuZ2VvanNvblwiKS5qc29uKClcbnRvcCA9IEZpbGVBdHRhY2htZW50KFwic2l0ZS9kYXRhL3RvcF90eXBlcy5jc3ZcIikuY3N2KHt0eXBlZDogdHJ1ZX0pXG5mbXQgPSBkMy5mb3JtYXQoXCIsXCIpXG52aWV3b2Ygd2FyZE51bSA9IElucHV0cy5zZWxlY3QobmV3IE1hcCh3YXJkcy5tYXAoZCA9PiBbYCR7ZC53YXJkfS4gJHtkLndhcmRfbmFtZX1gLCBkLndhcmRdKSksXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAge2xhYmVsOiBcIldhcmRcIiwgdmFsdWU6IDd9KVxudyA9IHdhcmRzLmZpbmQoZCA9PiBkLndhcmQgPT09IHdhcmROdW0pXG5tZWQgPSBrID0+IGQzLm1lZGlhbih3YXJkcywgZCA9PiBkW2tdKVxucmFuayA9IGsgPT4gd2FyZHMuZmlsdGVyKGQgPT4gZFtrXSA+IHdba10pLmxlbmd0aCArIDFcbmRhcmsgPSBHZW5lcmF0b3JzLm9ic2VydmUobm90aWZ5ID0+IHtcbiAgY29uc3QgY2hlY2sgPSAoKSA9PiBub3RpZnkoZG9jdW1lbnQuYm9keS5jbGFzc0xpc3QuY29udGFpbnMoXCJxdWFydG8tZGFya1wiKSk7XG4gIGNoZWNrKCk7XG4gIGNvbnN0IHdhdGNoID0gbmV3IE11dGF0aW9uT2JzZXJ2ZXIoY2hlY2spO1xuICB3YXRjaC5vYnNlcnZlKGRvY3VtZW50LmJvZHksIHthdHRyaWJ1dGVzOiB0cnVlLCBhdHRyaWJ1dGVGaWx0ZXI6IFtcImNsYXNzXCJdfSk7XG4gIHJldHVybiAoKSA9PiB3YXRjaC5kaXNjb25uZWN0KCk7XG59KVxucGFsID0gZGFya1xuICA/IHthY2NlbnQ6IFwiI2YwOTQ4YVwiLCBncmV5OiBcIiNhODk3OGZcIiwgbGFiZWw6IFwiI2Q4Y2ZjY1wiLCB0cmVuZDogXCIjOGE3ZDc4XCIsIGxpbms6IFwiIzVhNGY0ZFwiLCBvdGhlcjogXCIjM2EzMTMwXCIsXG4gICAgIGVkZ2U6IFwiIzE2MTIxMlwiLCBzZXJpZXM6IFtcIiNmMDk0OGFcIiwgXCIjZThhNjRmXCIsIFwiIzkzYTNjOFwiLCBcIiM1ZmIzYTFcIiwgXCIjYTg5NzhmXCJdfVxuICA6IHthY2NlbnQ6IFwiIzhkMTIxNlwiLCBncmV5OiBcIiNhODk3OGZcIiwgbGFiZWw6IFwiIzQ0NFwiLCB0cmVuZDogXCIjOTk5XCIsIGxpbms6IFwiI2JiYlwiLCBvdGhlcjogXCIjZWFkZmRjXCIsXG4gICAgIGVkZ2U6IFwid2hpdGVcIiwgc2VyaWVzOiBbXCIjOGQxMjE2XCIsIFwiI2Q5OGEyYlwiLCBcIiM0ZjVkNzVcIiwgXCIjMmY3ZDZkXCIsIFwiI2E4OTc4ZlwiXX1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Imh0bWxgPGRpdiBjbGFzcz1cIndhcmQtY2FyZFwiPlxuICA8aDM+JHt3LndhcmRfbmFtZX0gKFdhcmQgJHt3LndhcmR9KTwvaDM+XG4gIDxwPjxiPiR7Zm10KHcucG9wdWxhdGlvbil9PC9iPiByZXNpZGVudHMgaW4gMjAyMSDCtyBtZWRpYW4gaG91c2Vob2xkIGluY29tZSA8Yj4kJHtmbXQody5tZWRpYW5faGhfaW5jb21lKX08L2I+XG4gIChUb3JvbnRvJ3MgdHlwaWNhbCB3YXJkOiAkJHtmbXQobWVkKFwibWVkaWFuX2hoX2luY29tZVwiKSl9KSDCtyA8Yj4ke3cucmVjZW50X2ltbWlncmFudHNfcGN0LnRvRml4ZWQoMSl9JTwvYj4gYXJyaXZlZCBpblxuICAyMDE2LTIwMjEgwrcgPGI+JHt3LmhvdXNlc19wY3QudG9GaXhlZCgwKX0lPC9iPiBvZiBob21lcyBhcmUgaG91c2VzIMK3IDxiPiR7dy5yZW50ZXJzX3BjdC50b0ZpeGVkKDApfSU8L2I+IG9mIGhvdXNlaG9sZHMgcmVudC48L3A+XG4gIDxwPlB1YmxpYy1zcGFjZSBwcm9ibGVtcyByZXBvcnRlZDogPGI+JHt3LnB1YmxpY19zcGFjZX08L2I+IHBlciAxLDAwMCByZXNpZGVudHMgYSB5ZWFyLFxuICA8Yj4ke3JhbmsoXCJwdWJsaWNfc3BhY2VcIil9PC9iPiBvZiAyNSB3YXJkcyAoMSA9IG1vc3QgcmVwb3J0cykuPC9wPlxuPC9kaXY+YFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0zIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiUGxvdC5wbG90KHtcbiAgd2lkdGg6IDM4MCwgaGVpZ2h0OiAzODAsXG4gIHByb2plY3Rpb246IHt0eXBlOiBcIm1lcmNhdG9yXCIsIGRvbWFpbjogZ2VvfSxcbiAgbWFya3M6IFtcbiAgICBQbG90LmdlbyhnZW8uZmVhdHVyZXMsIHtmaWxsOiBkID0+IGQucHJvcGVydGllcy53YXJkID09PSB3YXJkTnVtID8gcGFsLmFjY2VudCA6IHBhbC5vdGhlciwgc3Ryb2tlOiBwYWwuZWRnZX0pLFxuICBdXG59KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC00IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZ3JvdXBOYW1lcyA9ICh7cHVibGljX3NwYWNlOiBcIlB1YmxpYyBzcGFjZVwiLCBob3VzZWhvbGQ6IFwiSG91c2Vob2xkIHNlcnZpY2VzXCIsIG5laWdoYm91cl9ieWxhdzogXCJOZWlnaGJvdXIgYW5kIGJ5bGF3XCIsXG4gICAgICAgICAgICAgICBhbmltYWxzOiBcIkFuaW1hbHNcIiwgb3RoZXI6IFwiT3RoZXJcIn0pXG5jb21wYXJlID0gT2JqZWN0LmtleXMoZ3JvdXBOYW1lcykuZmxhdE1hcChrID0+IFtcbiAge2dyb3VwOiBncm91cE5hbWVzW2tdLCB3aG86IHcud2FyZF9uYW1lLCB2YWx1ZTogd1trXX0sXG4gIHtncm91cDogZ3JvdXBOYW1lc1trXSwgd2hvOiBcIlR5cGljYWwgd2FyZCAobWVkaWFuKVwiLCB2YWx1ZTogbWVkKGspfVxuXSlcblBsb3QucGxvdCh7XG4gIHdpZHRoOiA3NjAsIGhlaWdodDogMjYwLCBtYXJnaW5MZWZ0OiAxNTAsXG4gIHg6IHtsYWJlbDogXCJSZXF1ZXN0cyBwZXIgMSwwMDAgcmVzaWRlbnRzIGEgeWVhclwiLCBncmlkOiB0cnVlLCBkb21haW46IFswLCBkMy5tYXgod2FyZHMsIGQgPT4gZC5ob3VzZWhvbGQpICogMS4wNV19LFxuICB5OiB7bGFiZWw6IG51bGwsIGRvbWFpbjogT2JqZWN0LnZhbHVlcyhncm91cE5hbWVzKX0sXG4gIGNvbG9yOiB7ZG9tYWluOiBbdy53YXJkX25hbWUsIFwiVHlwaWNhbCB3YXJkIChtZWRpYW4pXCJdLCByYW5nZTogW3BhbC5hY2NlbnQsIHBhbC5ncmV5XSwgbGVnZW5kOiB0cnVlfSxcbiAgbWFya3M6IFtcbiAgICBQbG90LmxpbmsoT2JqZWN0LmtleXMoZ3JvdXBOYW1lcyksIHt5MTogayA9PiBncm91cE5hbWVzW2tdLCB5MjogayA9PiBncm91cE5hbWVzW2tdLFxuICAgICAgICAgICAgICB4MTogayA9PiB3W2tdLCB4MjogayA9PiBtZWQoayksIHN0cm9rZTogcGFsLmxpbmssIHN0cm9rZVdpZHRoOiAzfSksXG4gICAgUGxvdC5kb3QoY29tcGFyZSwge3k6IFwiZ3JvdXBcIiwgeDogXCJ2YWx1ZVwiLCBmaWxsOiBcIndob1wiLCByOiA3LCB0aXA6IHRydWV9KVxuICBdXG59KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIGdycCA9IElucHV0cy5yYWRpbyhuZXcgTWFwKE9iamVjdC5lbnRyaWVzKGdyb3VwTmFtZXMpLm1hcCgoW2ssIHZdKSA9PiBbdiwga10pKSxcbiAgICAgICAgICAgICAgICAgICAgICAgICAge2xhYmVsOiBcIktpbmQgb2YgcmVxdWVzdFwiLCB2YWx1ZTogXCJwdWJsaWNfc3BhY2VcIn0pXG5JbnB1dHMudGFibGUodG9wLmZpbHRlcihkID0+IGQud2FyZCA9PT0gd2FyZE51bSAmJiBkLmdycCA9PT0gZ3JwKS5tYXAoZCA9PiAoe1wiUmVxdWVzdCB0eXBlXCI6IGQucmVxdWVzdF90eXBlLCBcIlJlcXVlc3RzXCI6IGQubn0pKSxcbiAgICAgICAgICAgICB7c29ydDogXCJSZXF1ZXN0c1wiLCByZXZlcnNlOiB0cnVlfSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnd2FyZE51bScpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdncnAnKSJ9XX0=
 </script>
 <script type="module">
 if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
@@ -400,6 +603,19 @@ window._ojs.runtime.interpretFromScriptTags();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

@@ -17,6 +17,18 @@ viewof wardNum = Inputs.select(new Map(wards.map(d => [`${d.ward}. ${d.ward_name
 w = wards.find(d => d.ward === wardNum)
 med = k => d3.median(wards, d => d[k])
 rank = k => wards.filter(d => d[k] > w[k]).length + 1
+dark = Generators.observe(notify => {
+  const check = () => notify(document.body.classList.contains("quarto-dark"));
+  check();
+  const watch = new MutationObserver(check);
+  watch.observe(document.body, {attributes: true, attributeFilter: ["class"]});
+  return () => watch.disconnect();
+})
+pal = dark
+  ? {accent: "#f0948a", grey: "#a8978f", label: "#d8cfcc", trend: "#8a7d78", link: "#5a4f4d", other: "#3a3130",
+     edge: "#161212", series: ["#f0948a", "#e8a64f", "#93a3c8", "#5fb3a1", "#a8978f"]}
+  : {accent: "#8d1216", grey: "#a8978f", label: "#444", trend: "#999", link: "#bbb", other: "#eadfdc",
+     edge: "white", series: ["#8d1216", "#d98a2b", "#4f5d75", "#2f7d6d", "#a8978f"]}
 ```
 
 ```{ojs}
@@ -37,7 +49,7 @@ Plot.plot({
   width: 380, height: 380,
   projection: {type: "mercator", domain: geo},
   marks: [
-    Plot.geo(geo.features, {fill: d => d.properties.ward === wardNum ? "#8d1216" : "#eadfdc", stroke: "white"}),
+    Plot.geo(geo.features, {fill: d => d.properties.ward === wardNum ? pal.accent : pal.other, stroke: pal.edge}),
   ]
 })
 ```
@@ -56,10 +68,10 @@ Plot.plot({
   width: 760, height: 260, marginLeft: 150,
   x: {label: "Requests per 1,000 residents a year", grid: true, domain: [0, d3.max(wards, d => d.household) * 1.05]},
   y: {label: null, domain: Object.values(groupNames)},
-  color: {domain: [w.ward_name, "Typical ward (median)"], range: ["#8d1216", "#a8978f"], legend: true},
+  color: {domain: [w.ward_name, "Typical ward (median)"], range: [pal.accent, pal.grey], legend: true},
   marks: [
     Plot.link(Object.keys(groupNames), {y1: k => groupNames[k], y2: k => groupNames[k],
-              x1: k => w[k], x2: k => med(k), stroke: "#bbb", strokeWidth: 3}),
+              x1: k => w[k], x2: k => med(k), stroke: pal.link, strokeWidth: 3}),
     Plot.dot(compare, {y: "group", x: "value", fill: "who", r: 7, tip: true})
   ]
 })

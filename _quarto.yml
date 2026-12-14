@@ -45,7 +45,10 @@ website:
 
 format:
   html:
-    theme: [cosmo, site/theme.scss]
+    theme:
+      light: [cosmo, site/theme.scss]
+      dark: [darkly, site/theme-dark.scss]
+    respect-user-color-scheme: true
     css: site/style.css
     toc: false
     page-layout: article

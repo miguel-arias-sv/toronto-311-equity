@@ -18,6 +18,18 @@ key = FileAttachment("outputs/key_numbers.json").json()
 core = [10, 11, 13]
 wards = wardsRaw.map(d => ({...d, downtown: core.includes(d.ward) ? "Downtown" : "Rest of the city"}))
 fmt = d3.format(",")
+dark = Generators.observe(notify => {
+  const check = () => notify(document.body.classList.contains("quarto-dark"));
+  check();
+  const watch = new MutationObserver(check);
+  watch.observe(document.body, {attributes: true, attributeFilter: ["class"]});
+  return () => watch.disconnect();
+})
+pal = dark
+  ? {accent: "#f0948a", grey: "#a8978f", label: "#d8cfcc", trend: "#8a7d78", link: "#5a4f4d", other: "#3a3130",
+     edge: "#161212", series: ["#f0948a", "#e8a64f", "#93a3c8", "#5fb3a1", "#a8978f"]}
+  : {accent: "#8d1216", grey: "#a8978f", label: "#444", trend: "#999", link: "#bbb", other: "#eadfdc",
+     edge: "white", series: ["#8d1216", "#d98a2b", "#4f5d75", "#2f7d6d", "#a8978f"]}
 ```
 
 ```{ojs}
@@ -60,7 +72,7 @@ Plot.plot({
   color: {type: "quantize", n: 5, interpolate: d3.interpolateRgbBasis(["#f8ebe8", "#d9a091", "#ac4d36", "#8d1216"]),
           legend: true, label: measureLabel},
   marks: [
-    Plot.geo(geo.features, {fill: d => d.properties[measure], stroke: "white", strokeWidth: 1}),
+    Plot.geo(geo.features, {fill: d => d.properties[measure], stroke: pal.edge, strokeWidth: 1}),
     Plot.geo(geo.features, Plot.centroid({
       tip: true,
       title: d => `${d.properties.ward_name} (Ward ${d.properties.ward})
@@ -122,12 +134,12 @@ r = {
 Plot.plot({
   width: 760, height: 480, grid: true, inset: 14, marginTop: 34, marginRight: 70,
   x: {label: xLabel}, y: {label: `${yLabel}: requests per 1,000 residents a year`},
-  color: {domain: ["Downtown", "Rest of the city"], range: ["#8d1216", "#a8978f"], legend: true},
+  color: {domain: ["Downtown", "Rest of the city"], range: [pal.accent, pal.grey], legend: true},
   marks: [
-    Plot.linearRegressionY(shown, {x: xv, y: yv, stroke: "#999", strokeDasharray: "4,3"}),
+    Plot.linearRegressionY(shown, {x: xv, y: yv, stroke: pal.trend, strokeDasharray: "4,3"}),
     Plot.dot(shown, {x: xv, y: yv, fill: "downtown", r: 6, tip: true,
       title: d => `${d.ward_name}\n${yLabel}: ${d[yv]} per 1,000\n${xLabel}: ${d[xv]}`}),
-    Plot.text(shown, {x: xv, y: yv, text: "ward_name", dy: -10, fontSize: 9, fill: "#444"})
+    Plot.text(shown, {x: xv, y: yv, text: "ward_name", dy: -10, fontSize: 9, fill: pal.label})
   ]
 })
 ```
@@ -163,7 +175,7 @@ Plot.plot({
   width: 760, height: 360, grid: true,
   x: {type: "utc", label: null}, y: {label: "Requests per month", tickFormat: "s"},
   color: {legend: true, domain: Object.values(groupNames),
-          range: ["#8d1216", "#d98a2b", "#4f5d75", "#2f7d6d", "#a8978f"]},
+          range: pal.series},
   marks: [
     Plot.lineY(monthly, {x: d => new Date(d.month), y: "n_requests", stroke: d => groupNames[d.grp],
                          strokeWidth: 2, tip: true}),
